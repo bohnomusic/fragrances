@@ -54,6 +54,12 @@ button{font:inherit;color:inherit}
 .glance i{width:10px;height:10px;border-radius:3px;flex:none}
 .glance span:last-child{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .spacer{flex:1;min-height:18px}
+.authbar{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;padding:14px 16px;margin:-4px 0 26px}
+.authbar .atxt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.authbar .atxt b{font-size:14px}
+.authbar .atxt span{font-size:13px;color:var(--muted)}
+.authbar .amsg{color:var(--blue)!important}
+.authbar .amsg:empty{display:none}
 .ov{display:flex;flex-direction:column;gap:34px}
 .sec .sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .sec .sh h2{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:18px;margin:0}
@@ -421,6 +427,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   <main class="main">
     <section class="page" id="p-overview" hidden>
       <div class="phead"><div><h1>Overview</h1><p>Everything Paul wants, all in one place. Start with the top picks, or jump into a category.</p></div></div>
+      <div class="authbar glass own" id="authBar"></div>
       <div class="ov" id="ov"></div>
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
@@ -911,7 +918,56 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const BOOKMARKS = [['Desk lamp from a TikTok', 'TikTok', 'Today'], ['Record crate', 'iPhone Share Sheet', 'Yesterday'], ['Linen shirt', 'Chrome extension', '3 days ago'], ['Ceramic mug set', 'TikTok', '2 months ago'], ['Camera strap', 'iPhone Share Sheet', '3 months ago']];
   const PV = 'pfw-ov';
   let OV = (() => { try { return JSON.parse(localStorage.getItem(PV)) || {}; } catch (e) { return {}; } })();
-  const saveOV = () => { try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} };
+  /* Saving to Firestore. Anyone can read site/ov. Only Paul's Google account can write it (Firestore rules). */
+  const OVDOC = FSU + '/site/ov';
+  const FBV = '10.14.1', FBCFG = {apiKey: 'AIzaSyDmkURgYFGE_9V4dv3u03IXJutinYTJXAE', authDomain: 'paul-fragrance-wantlist.firebaseapp.com', projectId: 'paul-fragrance-wantlist', appId: '1:1069753173103:web:8726ecb9e1c6b44862399a'};
+  let fbUser = null, saveT = null, syncMsg = '';
+  async function loadOVRemote() {
+    try { const r = await fetch(OVDOC, {cache: 'no-store'}); if (!r.ok) return null; const j = await r.json(); const v = j.fields && j.fields.json && j.fields.json.stringValue; return v ? JSON.parse(v) : null; } catch (e) { return null; }
+  }
+  async function pushOV() {
+    if (!fbUser) return;
+    setSync('Saving');
+    try {
+      const tok = await fbUser.getIdToken();
+      const r = await fetch(OVDOC + '?updateMask.fieldPaths=json&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(OV)}, at: {timestampValue: new Date().toISOString()}}})});
+      setSync(r.ok ? 'Saved on every device' : 'Could not save. This Google account is not allowed to edit');
+    } catch (e) { setSync('Could not save. Check your connection'); }
+  }
+  const saveOV = () => { try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (fbUser) { clearTimeout(saveT); saveT = setTimeout(pushOV, 500); } };
+  function setSync(m) { syncMsg = m; const e = $('authMsg'); if (e) e.textContent = m; }
+  function renderAuth() {
+    const b = $('authBar'); if (!b) return; b.replaceChildren();
+    const t = el('div', 'atxt');
+    if (fbUser) {
+      t.append(el('b', null, 'Signed in'), el('span', null, 'Your edits save on every device.'));
+      const m = el('span', 'amsg', syncMsg); m.id = 'authMsg'; t.append(m);
+      const o = el('button', 'dbtn', 'Sign out'); o.type = 'button'; o.addEventListener('click', () => firebase.auth().signOut());
+      b.append(t, o);
+    } else {
+      t.append(el('b', null, 'Not signed in'), el('span', null, 'Your edits only save on this device right now. Sign in to save them on every device.'));
+      const m = el('span', 'amsg', syncMsg); m.id = 'authMsg'; t.append(m);
+      const i = el('button', 'dbtn pri', 'Sign in with Google'); i.type = 'button';
+      i.addEventListener('click', async () => {
+        if (!window.firebase || !firebase.auth) { setSync('Sign-in is still loading. Try again in a moment'); return; }
+        try { await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()); } catch (e) { setSync(e && e.code === 'auth/popup-closed-by-user' ? 'Sign-in was closed before it finished' : 'Sign-in did not work. Try again'); }
+      });
+      b.append(t, i);
+    }
+  }
+  function loadScript(src) { return new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = no; document.head.append(sc); }); }
+  async function initAuth() {
+    await loadScript('https://www.gstatic.com/firebasejs/' + FBV + '/firebase-app-compat.js');
+    await loadScript('https://www.gstatic.com/firebasejs/' + FBV + '/firebase-auth-compat.js');
+    firebase.initializeApp(FBCFG);
+    firebase.auth().onAuthStateChanged(async (u) => {
+      fbUser = u || null; setSync('');
+      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} renderOverview(); } else pushOV(); }
+      renderAuth();
+    });
+  }
+  loadOVRemote().then((r) => { if (r) { OV = r; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (P.length) renderOverview(); } });
+  if (OWNER) initAuth().catch(() => setSync('Sign-in could not load. Refresh the page'));
   const ED = {};
   function items() {
     const fr = listP().filter((r) => !taken(r)).sort(byWant).map((r) => ({id: 'f-' + r.id, fid: r.id, cat: 'fragrances', name: r.fragrance, sub: r.house, price: +r.price || +r.retail || 0, site: r.site, img: r.img, age: 20 + (+r.want || 99), want: r.want}));
@@ -1028,7 +1084,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     };
     box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
   }
-  if (!OWNER) document.body.classList.add('visitor');
+  if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
   Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought()]).then(([p, s, rr, oo]) => {
     P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
     renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();

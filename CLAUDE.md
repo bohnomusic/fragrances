@@ -37,7 +37,9 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Edit mode works like Fragrantica's cog wheel. Owner-only cog on each section turns Bohno blue. Items get a star, a red ×, and can be dragged (pointer events, press and hold on iPhone, cards set draggable=false). Top picks edit mode has the star only, no ×.
 - The × asks "Are you sure you want to remove X from your wantlist?" with No and Yes, remove. No timed undo (Paul said no).
 - Tech, Books, Clothes, Home Things and Bookmarks show labeled sample items until real ones are added. Category pages #/fragrances #/tech #/books #/clothes #/home #/bookmarks are placeholders.
-- Stars, order and removals save ONLY in that browser's localStorage key pfw-ov for now.
+- Stars, order and removals save in localStorage key pfw-ov AND, when Paul is signed in, to Firestore doc site/ov (one field json with the whole object, plus at). Everyone reads site/ov on load, so visitors see Paul's real top picks.
+- Google sign-in (Firebase Auth, Google provider, compat SDK 10.14.1 from gstatic, loaded only in owner mode). Owner-only bar at the top of Overview shows Signed in or Not signed in with a Sign in with Google button (popup). bohnoswantlist.com is an authorized domain. Web app config is in index.html (public by design).
+- Firestore rules add isPaul() (signed in with Paul's Google account, email verified). site/{doc} and items/{id} are public read, Paul-only write. bookmarks/{id} is Paul-only read and write.
 
 ## Owner mode
 - https://bohnoswantlist.com/?owner=on sets localStorage pfw-owner. ?owner=off clears it. It is ON in Paul's laptop Chrome and on his iPhone.
@@ -51,7 +53,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Honor system. Paul won't peek in Firebase.
 
 ## Decided, not built yet (build in this order)
-1. Google sign-in for Paul only, with Firestore saving (Option A, recommended, confirm with Paul first). Stars, order, removals and new items save to Firestore so they match on every device and visitors see Paul's real top picks. Firestore rules must let only Paul's Google account write. Without sign-in there is no safe way to save.
+1. DONE Dec 12 2026. Google sign-in for Paul only, with Firestore saving (see What is live now).
 2. Chrome extension (built from scratch, ours). On a product page it grabs name, photo, price and link. Paul picks a category or Bookmarks. Paul loads it unpacked in Chrome.
 3. iPhone Share Sheet shortcut named "Add to Wantlist" (Apple Shortcuts app, Show in Share Sheet on). Sends the shared link to a Bookmarks inbox tagged "needs details" and shows "Added to Bookmarks". Paul installs it once from an iCloud link. TikTok hides the iPhone Share Sheet behind More in its own share panel, fallback is Copy link then run the shortcut. Test in TikTok and Safari. The shortcut carries a key that can only add to the inbox. Sorting the inbox happens in a chat with Claude.
 4. One time imports. Everything in Paul's GiftHero lists (then he leaves GiftHero, no public GiftHero API was found), his TikTok saved collection (test whether it can be read) and his bookmarks.
