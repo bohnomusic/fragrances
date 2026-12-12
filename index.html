@@ -317,7 +317,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const img = (src, cls, alt) => { const i = document.createElement('img'); i.src = src; i.alt = alt || ''; i.loading = 'lazy'; if (cls) i.className = cls; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.remove(); return i; };
   const link = (href, cls, text) => { const a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
-  const kind = (r) => (+r.price > 0 && r.stock === 'ok') ? (+r.retail > 0 && +r.price >= +r.retail ? 'full' : 'disc') : (+r.price > 0 ? 'sold' : 'retail');
+  const kind = (r) => (+r.price > 0 && r.stock === 'ok') ? (+r.retail > 0 && +r.price >= +r.retail ? 'full' : 'disc') : (+r.price > 0 && r.stock === 'warn') ? 'unconf' : (+r.price > 0 ? 'sold' : 'retail');
   const saving = (r) => +r.retail > +r.price && +r.price > 0 ? +r.retail - +r.price : 0;
   const sizeNum = (v) => { const m = String(v || '').match(/[\d.]+/); return m ? +m[0] : null; };
   const budgetOn = () => +st.min > 0 || +st.max < BUDGET_MAX;
@@ -343,6 +343,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   function pill(k) {
     if (k === 'disc' || k === 'full') return el('span', 'pill ok', 'In stock');
     if (k === 'sold') return el('span', 'pill bad', 'Sold out');
+    if (k === 'unconf') return el('span', 'pill warn', 'Not confirmed');
     return el('span', 'pill warn', 'Retail only');
   }
   function stockPill(r) { return el('span', 'pill ' + (r.stock === 'ok' ? 'ok' : r.stock === 'bad' ? 'bad' : 'warn'), r.status || ''); }
@@ -400,7 +401,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
         if (inStock) {
           if (okUrl(r.link)) { const a = stop(link(r.link, 'pbtn', money(r.price))); a.title = 'Buy at ' + r.site; dv.append(a); }
           else dv.append(el('span', 'pblue', money(r.price)));
-        } else { dv.append(el('span', 'pill bad', 'Sold out')); if (+r.price > 0) dv.append(el('span', 'was', money(r.price))); }
+        } else { dv.append(k === 'unconf' ? el('span', 'pill warn', 'Not confirmed') : el('span', 'pill bad', 'Sold out')); if (+r.price > 0) dv.append(el('span', 'was', money(r.price))); }
         const rv = el('div', 'lv');
         if (+r.retail > 0) {
           if (!inStock && okUrl(r.retailLink)) { const a = stop(link(r.retailLink, 'pbtn', money(r.retail))); a.title = 'Buy at ' + (r.retailSite || 'retail'); rv.append(a); }
@@ -420,7 +421,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
         head.append(ht, cl); c.append(head);
         const pr = el('div', 'xprices');
         if (+r.price > 0) {
-          const a = el('div'); a.append(el('div', 'k', k === 'disc' ? 'Discount price' : k === 'full' ? 'Retail price' : 'Last discount price'));
+          const a = el('div'); a.append(el('div', 'k', k === 'disc' ? 'Discount price' : k === 'full' ? 'Retail price' : k === 'unconf' ? 'Discount price, not confirmed' : 'Last discount price'));
           const b = el('div', 'big' + (k === 'disc' ? ' ok' : ''), money(r.price));
           if (k === 'disc' && sv > 0 && +r.retail > 0) b.append(el('span', 'save', 'save ' + money(Math.round(sv)) + ' · ' + Math.round(sv / r.retail * 100) + '% off'));
           a.append(b); pr.append(a);
