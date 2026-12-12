@@ -140,11 +140,18 @@ select{font:inherit;font-size:13px;color:var(--fg);background:var(--bg);border:1
 .xnote{font-size:12.5px;color:var(--muted);margin:0}
 .close{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:var(--r);padding:5px 10px;cursor:pointer;flex:none}
 .opts{border:1px solid var(--line);border-radius:var(--r)}
-.opt{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:8px 12px;border-top:1px solid var(--line);font-size:13px}
+.opt{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--fg);text-decoration:none;transition:background .12s,box-shadow .12s}
+.opt:hover,.opt:focus-visible{background:color-mix(in srgb,var(--blue) 9%,transparent);box-shadow:inset 3px 0 0 var(--blue);outline:none}
+.opt.sold:hover,.opt.sold:focus-visible{background:color-mix(in srgb,var(--orange) 7%,transparent);box-shadow:inset 3px 0 0 var(--orange)}
+.oright{display:flex;align-items:center;gap:12px;flex:none}
+.opt .p{color:var(--muted)}
+.opt .go{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:var(--r);padding:5px 9px;min-width:64px;text-align:center;transition:color .12s,border-color .12s}
+.opt:hover .go{color:var(--blue);border-color:var(--blue)}
+.opt.sold:hover .go{color:var(--fg);border-color:var(--fg)}
 .opt:first-child{border-top:0}
 .opt .site{font-weight:600}
 .opt .sub,td .sub{font-family:var(--mono);color:var(--muted);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;font-weight:400}
-.opt .p{font-weight:600;text-align:right;white-space:nowrap}.opt .p.ok{color:var(--blue)}
+.opt .p{font-weight:600;text-align:right;white-space:nowrap}.opt .p.ok{color:var(--blue)!important}
 .bsm{text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--blue);border:1px solid var(--blue);border-radius:var(--r);padding:6px 10px;white-space:nowrap}
 .bsm:hover{background:color-mix(in srgb,var(--blue) 14%,transparent)}
 .legend{display:flex;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
@@ -434,17 +441,23 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
         if (okUrl(r.retailLink)) acts.append(link(r.retailLink, 'buy rt', 'Buy at retail' + (r.retailSite ? ' at ' + r.retailSite : '') + ' ↗'));
         acts.append(el('span', 'xnote', k === 'retail' ? 'Not at a trusted discount site yet.' : (r.status || '') + (r.checked ? ' · checked ' + r.checked : '')));
         c.append(acts);
-        const opts = (r.options || []).filter((o) => o && o.site && o.stock === 'ok' && +o.price > 0 && okUrl(o.link)).sort((x, y) => x.price - y.price).slice(0, 5);
+        const opts = (r.options || []).filter((o) => o && o.site && +o.price > 0 && okUrl(o.link))
+          .sort((x, y) => (x.stock === 'ok' ? 0 : 1) - (y.stock === 'ok' ? 0 : 1) || x.price - y.price);
         if (opts.length) {
-          const ob = el('div'); ob.append(el('div', 'optk', 'Also in stock at'));
+          const ob = el('div'); ob.append(el('div', 'optk', 'Other discount sites'));
           const list = el('div', 'opts');
           opts.forEach((o) => {
-            const row = el('div', 'opt'), left = el('div');
+            const ok = o.stock === 'ok';
+            const row = link(o.link, 'opt' + (ok ? '' : ' sold'));
+            const left = el('div');
             left.append(el('div', 'site', o.site));
             const meta = [o.size, o.bottle].filter(Boolean).join(' · '); if (meta) left.append(el('div', 'sub', meta));
-            const full = +r.retail > 0 && +o.price >= +r.retail;
-            const p = el('div', 'p' + (full ? '' : ' ok'), money(o.price)); if (full) p.append(el('div', 'sub', 'Retail price'));
-            row.append(left, p, link(o.link, 'bsm', 'Buy ↗')); list.append(row);
+            const right = el('div', 'oright');
+            if (!ok) right.append(el('span', 'pill bad', 'Sold out'));
+            const full = ok && +r.retail > 0 && +o.price >= +r.retail;
+            right.append(el('span', 'p' + (ok && !full ? ' ok' : ''), money(o.price)));
+            right.append(el('span', 'go', (ok ? 'Buy' : 'View') + ' ↗'));
+            row.append(left, right); list.append(row);
           });
           ob.append(list); c.append(ob);
         }
