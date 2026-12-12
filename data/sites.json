@@ -33,7 +33,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "Lots of pre-orders, 1 to 4 week shipping",
-"icon": "https://fragrance-nevaeh.com/cdn/shop/files/FRAGRANCE_NEVAEH_LOGO_1_.pdf_1.png?crop=center&height=32&v=1729825385&width=32"
+"icon": "https://fragrance-nevaeh.com/cdn/shop/files/FRAGRANCE_NEVAEH_LOGO_1_.pdf_1.png?crop=center&height=180&v=1729825385&width=180"
 },
 {
 "id": "s04",
@@ -57,7 +57,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "Often lowest on niche testers",
-"icon": ""
+"icon": "https://www.google.com/s2/favicons?sz=64&domain=olfactoryfactoryllc.com"
 },
 {
 "id": "s06",
@@ -93,7 +93,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "US sister of FragranceBuy",
-"icon": "https://fragflex.com/favicon.ico"
+"icon": "https://fragflex.com/cdn/shop/files/FragFlexLogo.png?crop=center&height=32&v=1686553539&width=32"
 },
 {
 "id": "s11",
@@ -117,7 +117,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "Ships fast",
-"icon": ""
+"icon": "https://www.fragrancex.com/favicon.ico"
 },
 {
 "id": "s15",
@@ -141,7 +141,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "Daily deals expire fast",
-"icon": ""
+"icon": "https://www.google.com/s2/favicons?sz=64&domain=maxaroma.com"
 },
 {
 "id": "s17",
@@ -153,7 +153,7 @@
 "trust": "Check first",
 "group": "Your list",
 "note": "Little review history found",
-"icon": ""
+"icon": "https://beautyhouse.com/cdn/shop/files/Beauty_House_Logo_icon_e36228b0-0bd3-49dc-807a-ab021c717e7a.png?v=1726697404&width=180"
 },
 {
 "id": "s19",
@@ -177,7 +177,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "",
-"icon": ""
+"icon": "https://www.giftexpress.com/media/favicon/stores/1/favicon.png"
 },
 {
 "id": "s22",
@@ -201,7 +201,7 @@
 "trust": "Trusted",
 "group": "Your list",
 "note": "Mostly designer, Trustpilot 4.1",
-"icon": ""
+"icon": "https://www.google.com/s2/favicons?sz=64&domain=foreverlux.com"
 },
 {
 "id": "s26",
@@ -225,7 +225,7 @@
 "trust": "Check first",
 "group": "Your list",
 "note": "Little review history found",
-"icon": ""
+"icon": "https://fragrancemarket.com/cdn/shop/files/FM_BLK.png?crop=center&height=32&v=1777561433&width=32"
 },
 {
 "id": "s31",
@@ -237,7 +237,7 @@
 "trust": "Trusted",
 "group": "Added earlier",
 "note": "Can take 2 to 4 weeks to ship",
-"icon": ""
+"icon": "https://www.jomashop.com/assets/joma/icons/apple-touch-icon.png"
 },
 {
 "id": "s32",
@@ -297,6 +297,6 @@
 "trust": "Trusted",
 "group": "New from research",
 "note": "Same company as FragranceX",
-"icon": ""
+"icon": "https://www.perfume.com/favicon.ico"
 }
 ]

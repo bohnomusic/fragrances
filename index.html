@@ -81,7 +81,9 @@ button{font:inherit;color:inherit}
 .chip.on{background:var(--bluegrad);color:#08161c;border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 18px rgba(93,177,209,.3)}
 .btn{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 13px;cursor:pointer}
 .btn:hover{color:var(--fg);border-color:var(--blue)}
-select{font:inherit;font-size:13px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:10px;padding:8px 12px;outline:0}
+select{font:inherit;font-size:13px;color:var(--fg);background:rgba(0,0,0,.3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%2394949b' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center/11px;border:1px solid var(--line);border-radius:10px;padding:8px 34px 8px 12px;outline:0;-webkit-appearance:none;appearance:none;cursor:pointer}
+select:hover,select:focus{border-color:rgba(255,255,255,.2)}
+select option{background:#18181c;color:var(--fg)}
 .range{position:relative;width:260px;height:40px}
 .rtrack{position:absolute;left:9px;right:9px;top:25px;height:4px;border-radius:2px;background:rgba(255,255,255,.08)}
 .rfill{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:2px;box-shadow:0 0 10px rgba(93,177,209,.5)}
@@ -188,7 +190,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .nm{display:flex;gap:12px;align-items:center}
 .thumb{width:32px;height:42px;object-fit:contain;flex:none}
 .fav{width:20px;height:20px;object-fit:contain;flex:none;border-radius:4px}
-.fav.empty{display:inline-block;border:1px solid var(--line)}
+.fav0{display:block;width:20px;height:20px;min-height:20px;align-self:center;border:1px solid var(--line);border-radius:4px}
 .sub{font-family:var(--mono);color:var(--muted);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;font-weight:400}
 
 .deals{display:flex;flex-direction:column;gap:12px}
@@ -319,7 +321,17 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
 
     <section class="page" id="p-compare" hidden>
-      <div class="phead"><div><h1>Discount vs retail</h1><p>How much each one saves off full price. Biggest savings at the top. Tap a bar to open it.</p></div></div>
+      <div class="phead"><div><h1>Discount vs retail</h1><p>How much each one saves off full price. Tap a bar to open it.</p></div>
+        <label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="cq" placeholder="Search name or brand" aria-label="Search the chart"></label></div>
+      <div class="fbar glass">
+        <div class="fsec"><span class="mono">Sort</span>
+          <select id="csort" aria-label="Sort the chart"><option value="az">Name A to Z</option><option value="pct">Biggest % off</option><option value="save">Biggest $ saving</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="want">Most wanted</option><option value="house">Brand A to Z</option></select>
+        </div>
+        <span class="fdiv"></span>
+        <div class="fsec"><span class="mono">Show</span>
+          <div class="chips" id="cchips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="ok">In stock</button><button class="chip" data-f="bad">Sold out</button></div>
+        </div>
+      </div>
       <div class="chart glass"><div class="legend mono"><span><i class="sw" style="background:var(--blue)"></i>In stock</span><span><i class="sw" style="background:var(--mustard)"></i>Not confirmed</span><span><i class="sw" style="background:var(--orange)"></i>Sold out</span><span><i class="sw" style="background:#4a4a52"></i>Retail</span></div><div id="chart"></div></div>
     </section>
 
@@ -341,7 +353,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 <script>
 (function () {
   const BUDGET_MAX = 1000, NO_BIGGEST = ['blue-sapphire', 'blue-sapphire-supercharged'];
-  const st = {filter: 'all', sort: 'want', q: '', min: 0, max: BUDGET_MAX, tsort: {}};
+  const st = {filter: 'all', sort: 'want', q: '', min: 0, max: BUDGET_MAX, tsort: {}, cq: '', csort: 'az', cf: 'all'};
   let P = [], S = [], R = [], SICON = {};
   const $ = (id) => document.getElementById(id);
   const money = (v) => v == null || v === '' ? '—' : '$' + (+v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}).replace(/\.00$/, '');
@@ -479,7 +491,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       const ns = tr.insertCell(); ns.className = 'num mono'; ns.textContent = listings(r).length;
     });
   }
-  function siteName(td, r) { const nm = el('div', 'nm'); nm.append(r.icon && /^(https:\/\/|data:image\/)/.test(r.icon) ? img(r.icon, 'fav') : el('span', 'fav empty')); const tx = el('div'); if (okUrl(r.url)) tx.append(stop(ext(r.url, null, r.name)), el('div', 'sub', r.url.replace(/^https:\/\/(www\.)?/, ''))); else tx.textContent = r.name; nm.append(tx); td.append(nm); }
+  function favImg(src) { if (!(src && /^(https:\/\/|data:image\/)/.test(src))) return el('span', 'fav0'); const i = el('img', 'fav'); i.src = src; i.alt = ''; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.replaceWith(el('span', 'fav0')); return i; }
+  function siteName(td, r) { const nm = el('div', 'nm'); nm.append(favImg(r.icon)); const tx = el('div'); if (okUrl(r.url)) tx.append(stop(ext(r.url, null, r.name)), el('div', 'sub', r.url.replace(/^https:\/\/(www\.)?/, ''))); else tx.textContent = r.name; nm.append(tx); td.append(nm); }
   function renderSites() {
     const tb = $('siterows'); tb.replaceChildren();
     sortBy([...S].sort((a, b) => a.rank - b.rank), 'sites', {rank: (r) => +r.rank, core: (r) => (r.core ? 1 : 0)}).forEach((r) => {
@@ -506,7 +519,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const NS = 'http://www.w3.org/2000/svg', svgEl = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
   function renderChart() {
     const box = $('chart'); box.replaceChildren();
-    const rows = P.filter((r) => +r.price > 0).map((r) => ({...r, pct: +r.retail > 0 ? 1 - r.price / r.retail : -1})).sort((a, b) => b.pct - a.pct);
+    const cq = st.cq.trim().toLowerCase();
+    const CS = {az: (a, b) => a.fragrance.localeCompare(b.fragrance), pct: (a, b) => b.pct - a.pct, save: (a, b) => saving(b) - saving(a), low: (a, b) => a.price - b.price, high: (a, b) => b.price - a.price, want: byWant, house: (a, b) => a.house.localeCompare(b.house) || a.fragrance.localeCompare(b.fragrance)};
+    const rows = P.filter((r) => +r.price > 0).map((r) => ({...r, price: +r.price, pct: +r.retail > 0 ? 1 - r.price / r.retail : -1}))
+      .filter((r) => (!cq || (r.fragrance + ' ' + r.house).toLowerCase().includes(cq)) && (st.cf === 'all' || (st.cf === 'ok' ? r.stock === 'ok' : r.stock !== 'ok')))
+      .sort(CS[st.csort] || CS.az);
+    if (!rows.length) { box.append(el('p', 'empty', 'Nothing matches.')); return; }
     const W = box.clientWidth || 800, rowH = 44, left = 4, right = 76, top = 6, H = top + rows.length * rowH + 24;
     const max = Math.max(...rows.map((r) => Math.max(+r.price, +r.retail || 0)), 1), x = (v) => left + (W - right - left) * v / max;
     const svg = svgEl('svg', {viewBox: `0 0 ${W} ${H}`, height: H, role: 'img', 'aria-label': 'Discount price compared with retail for each fragrance'});
@@ -536,7 +554,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail'].includes(page) ? page : 'wantlist';
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg)));
-    if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; document.querySelectorAll('.chip').forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
+    if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
     if (pg === 'detail') renderDetail(decodeURIComponent(parts[1] || '')); else document.title = 'Paul\'s Fragrance Wantlist';
     if (pg === 'compare') renderChart();
     window.scrollTo({top: 0});
@@ -554,7 +572,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   mn.addEventListener('input', () => { if (+mn.value > +mx.value - 50) mn.value = +mx.value - 50; st.min = +mn.value; drawRange(); renderGrid(); });
   mx.addEventListener('input', () => { if (+mx.value < +mn.value + 50) mx.value = +mn.value + 50; st.max = +mx.value; drawRange(); renderGrid(); });
   drawRange();
-  const chips = document.querySelectorAll('.chip');
+  $('cq').addEventListener('input', (e) => { st.cq = e.target.value; renderChart(); });
+  $('csort').addEventListener('change', (e) => { st.csort = e.target.value; renderChart(); });
+  const cchips = document.querySelectorAll('#cchips .chip');
+  cchips.forEach((c) => c.addEventListener('click', () => { st.cf = c.dataset.f; cchips.forEach((o) => o.classList.toggle('on', o === c)); renderChart(); }));
+  const chips = document.querySelectorAll('.fbar .chips:not(#cchips) .chip');
   chips.forEach((c) => c.addEventListener('click', () => { st.filter = c.dataset.f; chips.forEach((o) => o.classList.toggle('on', o === c)); renderGrid(); }));
   $('sort').addEventListener('change', (e) => { st.sort = e.target.value; renderGrid(); });
   $('reset').addEventListener('click', () => { Object.assign(st, {q: '', min: 0, max: BUDGET_MAX, filter: 'all'}); q.value = ''; mn.value = 0; mx.value = BUDGET_MAX; drawRange(); chips.forEach((o) => o.classList.toggle('on', o.dataset.f === 'all')); renderGrid(); });
