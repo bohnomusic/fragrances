@@ -45,6 +45,7 @@ button{font:inherit;color:inherit}
 .nav a:hover{background:rgba(255,255,255,.04);color:#fff}
 .nav a.on{background:var(--bluegrad);color:#08161c;font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px rgba(93,177,209,.35)}
 .nav a .cnt{margin-left:auto;font-size:11px;font-family:var(--mono);padding:1px 8px;border-radius:999px;background:rgba(255,255,255,.06);color:var(--muted)}
+.nav a .cnt:empty{display:none}
 .nav a.on .cnt{background:#0c1d24;color:#cdeaf4}
 .glance{display:flex;flex-direction:column;gap:2px}
 .glance a{display:flex;align-items:center;gap:12px;padding:8px 12px;border-radius:10px;text-decoration:none;color:#cfcfd4;font-size:13.5px}
@@ -235,14 +236,26 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .tip{position:absolute;pointer-events:none;background:#202026;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12px;max-width:260px;line-height:1.45;z-index:2;box-shadow:var(--lift)}
 .tip strong{display:block}.tip span{display:block;color:var(--muted)}
 
+.mbar,.scrim,.sclose{display:none}
+.mbtn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);cursor:pointer;flex:none}
+.mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.mbtn:hover{border-color:var(--blue)}
 @media (max-width:980px){
-  .app{grid-template-columns:minmax(0,1fr);padding:12px;gap:12px}
-  .side{position:relative;top:0;height:auto;padding:14px;border-radius:18px}
-  .side .navk,.side .glance,.side .spacer,.side .savecard,.side .foot{display:none}
-  .brand{padding-bottom:12px}
-  .nav{flex-direction:row;overflow-x:auto;gap:6px;scrollbar-width:none}
-  .nav a{white-space:nowrap;padding:8px 12px}
-  .nav a .cnt{display:none}
+  .mbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:40;margin:10px 10px 0;padding:8px 8px 8px 12px;border-radius:18px}
+  .mbar .brand{padding:0}
+  .mbar .brand img{width:38px;height:38px}
+  .mbar .brand b{font-size:11px}.mbar .brand b span{font-size:13.5px}
+  .app{grid-template-columns:minmax(0,1fr);padding:14px 12px;gap:0}
+  .side{position:fixed;top:0;left:0;bottom:0;z-index:60;width:min(86vw,320px);height:auto;border-radius:0 22px 22px 0;padding:18px 14px;transform:translateX(-104%);transition:transform .28s cubic-bezier(.2,.8,.2,1);overscroll-behavior:contain}
+  .side.open{transform:none}
+  .side .brand{padding-right:52px}
+  .sclose{display:inline-flex;position:absolute;top:18px;right:14px}
+  .scrim{display:block;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);opacity:0;transition:opacity .25s}
+  .scrim.on{opacity:1}
+  .scrim[hidden]{display:none}
+  body.locked{overflow:hidden}
+  .nav a{padding:12px}
+  .phead{margin:4px 0 16px}
   .detail{grid-template-columns:minmax(0,1fr)}
   .hero{min-height:0}
   .search{min-width:0;width:100%}
@@ -250,11 +263,40 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   .deal{grid-template-columns:32px 44px minmax(0,1fr) auto;gap:12px}.deal .ds{display:none}
   .srow{grid-template-columns:minmax(0,1fr) auto}.srow .act{display:none}
 }
+@media (max-width:600px){
+  .phead p{font-size:13.5px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{padding:12px 12px 14px;border-radius:16px}
+  .card .stage{height:128px;margin:4px 0 8px}
+  .card .fname{font-size:13.5px}
+  .card .house{font-size:9.5px}
+  .card .top .pill{font-size:9px;padding:2px 7px}
+  .lines{column-gap:8px;row-gap:6px;padding-top:10px}
+  .fname+.lines{margin-top:10px}
+  .lines .lk{font-size:8.5px}
+  .lv{gap:6px;min-height:22px;font-size:12.5px;flex-wrap:wrap}
+  .lv .pill{font-size:8.5px;padding:2px 6px}
+  .pbtn{font-size:12.5px;padding:3px 8px}
+  .fbar{padding:14px;gap:12px}
+  .fsec{flex-wrap:wrap;gap:10px;width:100%}
+  .hero{padding:20px}
+  .showcase{min-height:260px}
+  .bigstat .num{font-size:44px}
+  .srow{padding:14px 16px;gap:12px}
+  .srow .sp{font-size:18px}
+  .gform input{flex-basis:100%}
+}
 </style>
 </head>
 <body>
+<header class="mbar glass">
+  <a class="brand" href="#/wantlist"><img src="assets/paul.jpg" alt="Paul"><b>Paul's Fragrance <span>Wantlist</span></b></a>
+  <button class="mbtn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<div class="scrim" id="scrim" hidden></div>
 <div class="app">
-  <aside class="side glass" aria-label="Site navigation">
+  <aside class="side glass" id="side" aria-label="Site navigation">
+    <button class="mbtn sclose" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <a class="brand" href="#/wantlist"><img src="assets/paul.jpg" alt="Paul"><b>Paul's Fragrance <span>Wantlist</span></b></a>
     <div class="navk mono">Browse</div>
     <nav class="nav" id="nav">
@@ -711,6 +753,17 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   mx.addEventListener('input', () => { if (+mx.value < +mn.value + 50) mx.value = +mn.value + 50; st.max = +mx.value; drawRange(); renderGrid(); });
   drawRange();
   $('oq').addEventListener('input', renderOwned);
+  const side = $('side'), scrim = $('scrim'), mb = $('menuBtn');
+  function menu(open) {
+    side.classList.toggle('open', open); document.body.classList.toggle('locked', open); mb.setAttribute('aria-expanded', open);
+    if (open) { scrim.hidden = false; requestAnimationFrame(() => scrim.classList.add('on')); $('menuClose').focus(); }
+    else { scrim.classList.remove('on'); setTimeout(() => { if (!side.classList.contains('open')) scrim.hidden = true; }, 250); }
+  }
+  mb.addEventListener('click', () => menu(true));
+  $('menuClose').addEventListener('click', () => { menu(false); mb.focus(); });
+  scrim.addEventListener('click', () => menu(false));
+  side.addEventListener('click', (e) => { if (e.target.closest('a')) menu(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && side.classList.contains('open')) { menu(false); mb.focus(); } });
   $('cq').addEventListener('input', (e) => { st.cq = e.target.value; renderChart(); });
   $('csort').addEventListener('change', (e) => { st.csort = e.target.value; renderChart(); });
   const cchips = document.querySelectorAll('#cchips .chip');
