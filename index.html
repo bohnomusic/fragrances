@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paul's Fragrance Wantlist</title>
+<title>Bohno's Wantlist</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +54,88 @@ button{font:inherit;color:inherit}
 .glance i{width:10px;height:10px;border-radius:3px;flex:none}
 .glance span:last-child{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .spacer{flex:1;min-height:18px}
+.ov{display:flex;flex-direction:column;gap:34px}
+.sec .sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.sec .sh h2{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:18px;margin:0}
+.sec .sh .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.sec .sh .sp{flex:1}
+.sec .sh .all{font-size:13px;color:var(--blue);text-decoration:none}
+.sec .sh .all:hover{text-decoration:underline}
+.cog{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--muted);cursor:pointer}
+.cog:hover{color:#fff;border-color:rgba(255,255,255,.2)}
+.cog svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sec.ed .cog{background:var(--bluegrad);color:#08161c;border-color:transparent}
+.edhint{display:none;font-size:13px;color:var(--blue);margin:-6px 0 12px}
+.sec.ed .edhint{display:block}
+.tgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.oc .stg{height:96px!important}.trow>.oc{flex-basis:160px}.sec.ed .trow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.trow{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.trow>.oc{flex:0 0 190px;scroll-snap-align:start}
+.sec.ed .trow{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));overflow:visible}
+.oc{position:relative;display:flex;flex-direction:column;padding:12px 12px 14px;text-decoration:none;min-width:0}
+.oc .stg{height:120px;display:flex;align-items:center;justify-content:center;margin:2px 0 10px}
+.oc .stg img{max-width:78%;max-height:100%;object-fit:contain}
+.oc .stg svg{width:46px;height:46px;fill:none;stroke:var(--dim);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.oc .fname{font-size:14px}
+.oc .meta{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+.oc .meta .at{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.oc .cat{position:absolute;top:10px;left:12px}
+.oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.oc .rk{position:absolute;top:10px;left:12px;font-family:var(--mono);font-size:11px;color:var(--blue)}
+.ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
+.ob svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ob.x{left:8px;background:#2a1712;color:var(--orange);box-shadow:inset 0 0 0 1px rgba(240,83,28,.4)}
+.ob.st{right:8px;background:#1d1d22;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
+.ob.st.on{color:var(--mustard);box-shadow:inset 0 0 0 1px rgba(242,179,61,.5)}
+.ob.st.on svg{fill:var(--mustard)}
+.sec.ed .ob{display:grid}
+.sec.ed .oc .rk,.sec.ed .oc .cat,.sec.ed .oc .smp{display:none}
+.sec.ed .oc{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.sec.ed .oc .stg img{pointer-events:none}
+.oc.drag{opacity:.55;box-shadow:var(--edge),0 0 0 1px var(--blue)}
+.oc.flash{box-shadow:var(--edge),var(--lift),0 0 0 2px var(--mustard)}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.stat{padding:14px 16px}
+.stat b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:800;font-size:26px;margin-top:4px}
+.stat.lk{text-decoration:none}
+.blist{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+.blist .glass{padding:14px 16px}
+.blist ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.blist li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
+.blist li span:last-child{color:var(--muted);font-size:12px;white-space:nowrap}
+.smpnote{font-size:12px;color:var(--dim);margin-top:-8px}
+.dlg{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.6)}
+.dlg[hidden]{display:none}
+.dbox{width:min(440px,100%);padding:22px}
+.dbox h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:17px;margin:0 0 8px}
+.dbox p{margin:0 0 16px;color:var(--muted);font-size:14px}
+.dbox .btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.dbtn{font-weight:600;font-size:14px;border-radius:10px;padding:10px 18px;cursor:pointer;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--fg);min-height:44px}
+.dbtn:hover{border-color:rgba(255,255,255,.25)}
+.dbtn.pri{background:var(--bluegrad);color:#08161c;border-color:transparent}
+.dbtn.red{background:var(--orange);color:#1a0a04;border-color:transparent}
+.swap[hidden]{display:none}
+.swap{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-direction:column;gap:6px;max-height:320px;overflow:auto}
+.swap li{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:10px;background:rgba(0,0,0,.25)}
+.swap li span{flex:1;font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.swap .dbtn{min-height:36px;padding:6px 12px;font-size:12.5px}
+body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!important}
+
+.grp .ghead{display:flex;align-items:center;gap:2px}
+.grp .ghead a{flex:1}
+.garr{flex:none;width:34px;height:38px;display:grid;place-items:center;background:none;border:0;border-radius:10px;cursor:pointer;color:var(--muted)}
+.garr:hover{color:#fff;box-shadow:inset 0 0 0 1px var(--line)}
+.garr svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.grp.openg .garr svg{transform:rotate(90deg)}
+.grp .gsub{display:none;flex-direction:column;gap:2px;margin:2px 0 6px 21px;padding-left:12px;border-left:1px solid var(--line)}
+.grp.openg .gsub{display:flex}
+.grp .gsub a{padding:7px 10px;font-family:var(--body);font-size:13px;letter-spacing:0;text-transform:none;color:#cfcfd4}
+.grp .gsub a.on{color:#08161c}
+.nav a .tag{margin-left:auto;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mustard);border:1px solid rgba(242,179,61,.35);padding:1px 7px;border-radius:999px}
+.nav a.on .tag{color:#08161c;border-color:rgba(8,22,28,.4)}
+.soon{padding:28px;max-width:640px}
+.soon p{margin:8px 0 0;color:var(--muted)}
+
 .savecard{display:block;text-decoration:none;padding:16px 16px 14px;border-radius:16px;transition:transform .18s}
 .savecard:hover{transform:translateY(-2px)}
 .savecard .mono{color:#a9d6e7}
@@ -292,26 +374,37 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 </head>
 <body>
 <header class="mbar glass">
-  <a class="brand" href="#/wantlist"><img src="assets/paul.jpg" alt="Paul"><b>Paul's Fragrance <span>Wantlist</span></b></a>
+  <a class="brand" href="#/overview"><img src="assets/paul.jpg" alt="Paul"><b>Bohno's <span>Wantlist</span></b></a>
   <button class="mbtn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 <div class="scrim" id="scrim" hidden></div>
 <div class="app">
   <aside class="side glass" id="side" aria-label="Site navigation">
     <button class="mbtn sclose" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <a class="brand" href="#/wantlist"><img src="assets/paul.jpg" alt="Paul"><b>Paul's Fragrance <span>Wantlist</span></b></a>
+    <a class="brand" href="#/overview"><img src="assets/paul.jpg" alt="Paul"><b>Bohno's <span>Wantlist</span></b></a>
     <div class="navk mono">Browse</div>
     <nav class="nav" id="nav">
-      <a href="#/wantlist" data-p="wantlist"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Wantlist<span class="cnt" id="cWant"></span></a>
-      <a href="#/deals" data-p="deals"><svg viewBox="0 0 24 24"><path d="M20 12 12 20 4 12V4h8z"/><circle cx="8.5" cy="8.5" r="1.3"/></svg>Best deals<span class="cnt" id="cDeals"></span></a>
-      <a href="#/details" data-p="details"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Details</a>
-      <a href="#/compare" data-p="compare"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Discount vs retail</a>
-      <a href="#/sites" data-p="sites"><svg viewBox="0 0 24 24"><path d="M4 10h16l-1.5-5h-13z"/><path d="M5 10v9h14v-9M10 19v-5h4v5"/></svg>Discount sites<span class="cnt" id="cSites"></span></a>
-      <a href="#/retail" data-p="retail"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Retail sites<span class="cnt" id="cRetail"></span></a>
-      <a href="#/bought" data-p="bought"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11"/><path d="M12 9c-2.5 0-4.5-1-4.5-3s2.5-2 4.5 3c2-5 4.5-5 4.5-3s-2 3-4.5 3"/></svg>Bought for me<span class="cnt" id="cBought"></span></a>
-      <a href="#/owned" data-p="owned"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/></svg>Already own<span class="cnt" id="cOwned"></span></a>
+      <a href="#/overview" data-p="overview"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></svg>Overview</a>
+      <div class="grp" id="gFrag">
+        <div class="ghead"><a href="#/fragrances" data-p="fragrances"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/></svg>Fragrances</a><button class="garr" type="button" aria-label="Show or hide pages" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+        <div class="gsub">
+        <a href="#/wantlist" data-p="wantlist">Wantlist<span class="cnt" id="cWant"></span></a>
+        <a href="#/deals" data-p="deals">Best deals<span class="cnt" id="cDeals"></span></a>
+        <a href="#/details" data-p="details">Details</a>
+        <a href="#/compare" data-p="compare">Discount vs retail</a>
+        <a href="#/sites" data-p="sites">Discount sites<span class="cnt" id="cSites"></span></a>
+        <a href="#/retail" data-p="retail">Retail sites<span class="cnt" id="cRetail"></span></a>
+        <a href="#/bought" data-p="bought">Bought for me<span class="cnt" id="cBought"></span></a>
+        <a href="#/owned" data-p="owned">Already own<span class="cnt" id="cOwned"></span></a>
+        </div>
+      </div>
+      <a href="#/tech" data-p="tech"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>Tech</a>
+      <a href="#/books" data-p="books"><svg viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></svg>Books</a>
+      <a href="#/clothes" data-p="clothes"><svg viewBox="0 0 24 24"><path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/></svg>Clothes</a>
+      <a href="#/home" data-p="home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>Home Things</a>
+      <a href="#/bookmarks" data-p="bookmarks" class="own"><svg viewBox="0 0 24 24"><path d="M7 4h10v17l-5-4-5 4z"/></svg>Bookmarks<span class="tag">Only you</span></a>
     </nav>
-    <div class="navk mono">At a glance</div>
+    <div class="navk mono">Fragrances at a glance</div>
     <div class="glance">
       <a href="#/wantlist?show=disc"><i style="background:var(--blue)"></i><span>In stock</span><span id="gIn"></span></a>
       <a href="#/wantlist?show=out"><i style="background:var(--orange)"></i><span>Sold out or full price</span><span id="gOut"></span></a>
@@ -319,13 +412,24 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </div>
     <div class="spacer"></div>
     <a class="savecard lit" id="saveCard" href="#/wantlist">
-      <div class="mono">Biggest saving</div>
+      <div class="mono">Biggest fragrance saving</div>
       <div class="row"><div><div class="amt" id="sAmt">—</div><div class="on" id="sOn"></div></div><span id="sImg"></span></div>
     </a>
     <div class="foot"><span class="dot"></span><span class="mono" id="upd"></span></div>
   </aside>
 
   <main class="main">
+    <section class="page" id="p-overview" hidden>
+      <div class="phead"><div><h1>Overview</h1><p>Everything Paul wants, all in one place. Start with the top picks, or jump into a category.</p></div></div>
+      <div class="ov" id="ov"></div>
+    </section>
+    <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
+    <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>The Fragrances home page. Use the arrow next to Fragrances to see all of its pages.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-tech" hidden><div class="phead"><div><h1>Tech</h1><p>Tech and music gear wants.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-books" hidden><div class="phead"><div><h1>Books</h1><p>Book wants. Buy links split into Deals and Retail.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-clothes" hidden><div class="phead"><div><h1>Clothes</h1><p>Clothes wants. Mostly discount links, Depop included.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-home" hidden><div class="phead"><div><h1>Home Things</h1><p>Things for the home.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday. Saved from TikTok, the iPhone Share Sheet and the Chrome extension. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
       <div class="phead">
         <div><h1>Wantlist</h1><p>Most wanted first. Tap a fragrance for every price and where to buy. Discount sites are the way to go. Only pay full retail if the price still feels right.</p></div>
@@ -477,7 +581,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (res.ok) store.del('pfw-undo-' + id);
     return res.ok;
   }
-  function renderAll() { renderSide(); renderGrid(); renderDeals(); renderRows(); renderBought(); if (!$('p-compare').hidden) renderChart(); if (location.hash.startsWith('#/f/')) renderDetail(decodeURIComponent(location.hash.slice(4).split('?')[0])); }
+  function renderAll() { renderOverview(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderBought(); if (!$('p-compare').hidden) renderChart(); if (location.hash.startsWith('#/f/')) renderDetail(decodeURIComponent(location.hash.slice(4).split('?')[0])); }
   const $ = (id) => document.getElementById(id);
   const money = (v) => v == null || v === '' ? '—' : '$' + (+v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}).replace(/\.00$/, '');
   const okUrl = (u) => typeof u === 'string' && /^https:\/\//.test(u);
@@ -584,7 +688,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     });
     $('dNote').textContent = r.note || '';
     renderGift(r);
-    document.title = r.fragrance + ' · Paul\'s Fragrance Wantlist';
+    document.title = r.fragrance + ' · Bohno\'s Wantlist';
   }
 
   function renderGift(r) {
@@ -729,15 +833,19 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     });
   }
 
+  const gF = $('gFrag'), gA = gF.querySelector('.garr');
+  function gOpen(o) { gF.classList.toggle('openg', o); gA.setAttribute('aria-expanded', o); }
+  gA.addEventListener('click', (e) => { e.stopPropagation(); gOpen(!gF.classList.contains('openg')); });
   function route() {
-    const h = location.hash.replace(/^#\/?/, '') || 'wantlist';
+    const h = location.hash.replace(/^#\/?/, '') || 'overview';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' ? 'detail' : parts[0];
-    const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'wantlist';
+    const pg = ['overview', 'fragrances', 'tech', 'books', 'clothes', 'home', 'bookmarks', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
+    const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg)));
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
-    if (pg === 'detail') renderDetail(decodeURIComponent(parts[1] || '')); else document.title = 'Paul\'s Fragrance Wantlist';
+    if (pg === 'detail') renderDetail(decodeURIComponent(parts[1] || '')); else document.title = 'Bohno\'s Wantlist';
     if (pg === 'compare') renderChart();
     window.scrollTo({top: 0});
   }
@@ -791,9 +899,139 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   window.addEventListener('hashchange', route);
 
   const get = (u) => fetch(u, {cache: 'no-cache'}).then((r) => r.json());
+  /* ===== Overview preview ===== */
+  const CATS = [{k: 'fragrances', n: 'Fragrances'}, {k: 'tech', n: 'Tech'}, {k: 'books', n: 'Books'}, {k: 'clothes', n: 'Clothes'}, {k: 'home', n: 'Home Things'}];
+  const CICON = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
+  const SAMPLES = [
+    ['tech', 'Studio headphones', 'Audio', 199, 'Deals', 1], ['tech', 'Portable DJ controller', 'DJ gear', 449, 'Retail', 3], ['tech', 'Mechanical keyboard', 'Desk', 129, 'Deals', 6], ['tech', 'Wireless earbuds', 'Audio', 179, 'Retail', 9],
+    ['books', 'Design history hardcover', 'Design', 55, 'Retail', 2], ['books', 'Type specimen book', 'Design', 42, 'Retail', 7], ['books', 'Classic novel paperback', 'Used OK', 6, 'Deals', 4], ['books', 'Sci-fi paperback', 'Used OK', 5, 'Deals', 11],
+    ['clothes', 'Wool overshirt', 'Tops', 88, 'Deals', 5], ['clothes', 'Vintage denim jacket', 'Depop', 70, 'Deals', 8], ['clothes', 'Running shoes', 'Shoes', 95, 'Deals', 12], ['clothes', 'Knit beanie', 'Hats', 24, 'Deals', 14],
+    ['home', 'Espresso grinder', 'Kitchen', 199, 'Retail', 10], ['home', 'Floor lamp', 'Lighting', 120, 'Deals', 13], ['home', 'Cast iron pan', 'Kitchen', 45, 'Deals', 15], ['home', 'Linen sheets', 'Bedroom', 140, 'Retail', 16]
+  ].map(([c, name, sub, price, grp, age], i) => ({id: 's-' + c + '-' + i, cat: c, name, sub, price, grp, age, sample: true}));
+  const BOOKMARKS = [['Desk lamp from a TikTok', 'TikTok', 'Today'], ['Record crate', 'iPhone Share Sheet', 'Yesterday'], ['Linen shirt', 'Chrome extension', '3 days ago'], ['Ceramic mug set', 'TikTok', '2 months ago'], ['Camera strap', 'iPhone Share Sheet', '3 months ago']];
+  const PV = 'pfw-ov';
+  let OV = (() => { try { return JSON.parse(localStorage.getItem(PV)) || {}; } catch (e) { return {}; } })();
+  const saveOV = () => { try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} };
+  const ED = {};
+  function items() {
+    const fr = listP().filter((r) => !taken(r)).sort(byWant).map((r) => ({id: 'f-' + r.id, fid: r.id, cat: 'fragrances', name: r.fragrance, sub: r.house, price: +r.price || +r.retail || 0, site: r.site, img: r.img, age: 20 + (+r.want || 99), want: r.want}));
+    return fr.concat(SAMPLES).filter((x) => !(OV.removed || []).includes(x.id));
+  }
+  function catList(k) {
+    const all = items().filter((x) => x.cat === k), ord = (OV.order || {})[k] || [];
+    return all.sort((a, b) => { const ia = ord.indexOf(a.id), ib = ord.indexOf(b.id); return (ia < 0 ? 1e6 : ia) - (ib < 0 ? 1e6 : ib); });
+  }
+  function stars() {
+    if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(['tech', 'books', 'clothes', 'home'].map((c) => catList(c)[0].id)); }
+    const ids = items().map((x) => x.id); OV.stars = OV.stars.filter((i) => ids.includes(i)); return OV.stars;
+  }
+  const byId = (id) => items().find((x) => x.id === id);
+  const SV = (d) => '<svg viewBox="0 0 24 24">' + d + '</svg>';
+  const COG = SV('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>');
+  const STAR = '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>';
+  function card(x, opts) {
+    const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
+    c.href = x.fid ? '#/f/' + x.fid : '#/' + x.cat;
+    const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
+    if (opts.rank) c.append(el('span', 'rk', '#' + opts.rank));
+    else if (opts.cat) c.append(el('span', 'pill ok cat', CATS.find((k) => k.k === x.cat).n));
+    if (x.sample) c.append(el('span', 'smp', 'Sample'));
+    c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
+    const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); m.append(el('span', 'at', x.sample ? x.grp + ' site' : (x.site || ''))); c.append(m);
+    const on = stars().includes(x.id);
+    const st = el('button', 'ob st' + (on ? ' on' : '')); st.type = 'button'; st.innerHTML = SV(STAR); st.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + x.name); st.setAttribute('aria-pressed', on);
+    st.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); toggleStar(x); }); c.append(st);
+    if (opts.x) { const xb = el('button', 'ob x'); xb.type = 'button'; xb.innerHTML = SV('<path d="M6 6l12 12M18 6 6 18"/>'); xb.setAttribute('aria-label', 'Remove ' + x.name); xb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); askRemove(x); }); c.append(xb); }
+    c.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); });
+    return c;
+  }
+  function section(key, title, n, link, body, cog, hint) {
+    const s = el('section', 'sec' + (ED[key] ? ' ed' : '')); s.dataset.k = key;
+    const h = el('div', 'sh'); h.append(el('h2', null, title)); if (n != null) h.append(el('span', 'n', n)); h.append(el('span', 'sp'));
+    if (link) { const a = el('a', 'all', 'See all'); a.href = link; h.append(a); }
+    if (cog) { const b = el('button', 'cog'); b.type = 'button'; b.innerHTML = COG; b.setAttribute('aria-label', 'Edit ' + title); b.setAttribute('aria-pressed', !!ED[key]); b.title = ED[key] ? 'Done editing' : 'Edit'; b.addEventListener('click', () => { ED[key] = !ED[key]; renderOverview(); }); h.append(b); }
+    s.append(h); if (hint) s.append(el('p', 'edhint', hint)); s.append(body); return s;
+  }
+  function renderOverview() {
+    const ov = $('ov'); if (!ov) return; ov.replaceChildren();
+    const S8 = stars();
+    const tg = el('div', 'tgrid'); tg.dataset.list = 'stars';
+    S8.forEach((id, i) => { const x = byId(id); if (x) tg.append(card(x, {rank: i + 1})); });
+    ov.append(section('stars', 'Top picks', S8.length + ' of 8', null, tg, true, 'Drag to reorder your top picks. Tap a star to take one out.'));
+    const rec = items().slice().sort((a, b) => a.age - b.age).slice(0, 10), rr = el('div', 'trow');
+    rec.forEach((x) => rr.append(card(x, {cat: true})));
+    ov.append(section('recent', 'Recently added', null, null, rr, false));
+    ov.append(el('p', 'smpnote', 'Tech, Books, Clothes and Home Things show sample items until real ones are added.'));
+    CATS.forEach((c) => {
+      const L = catList(c.k), row = el('div', 'trow'); row.dataset.list = c.k;
+      (ED[c.k] ? L : L.slice(0, 8)).forEach((x) => row.append(card(x, {x: true})));
+      ov.append(section(c.k, c.n, L.length + ' items', '#/' + (c.k === 'fragrances' ? 'wantlist' : c.k), row, true, 'Drag to reorder. Star up to 8 top picks. Tap the × to remove an item.'));
+    });
+    const sg = el('div', 'stats');
+    CATS.forEach((c) => { const a = el('a', 'stat glass hov lk'); a.href = '#/' + (c.k === 'fragrances' ? 'wantlist' : c.k); a.append(el('span', 'mono', c.n), el('b', null, String(catList(c.k).length))); sg.append(a); });
+    const bm = el('a', 'stat glass hov lk'); bm.href = '#/bookmarks'; bm.append(el('span', 'mono', 'Bookmarks'), el('b', null, String(BOOKMARKS.length))); sg.append(bm);
+    const tp = el('div', 'stat glass'); tp.append(el('span', 'mono', 'Top picks'), el('b', null, S8.length + ' of 8')); sg.append(tp);
+    const bl = el('div', 'blist');
+    [['Newest Bookmarks', BOOKMARKS.slice(0, 3)], ['Not looked at in a while', BOOKMARKS.slice(3)]].forEach(([t, L]) => { const g = el('div', 'glass'); g.append(el('span', 'mono', t)); const ul = el('ul'); L.forEach(([n, src, when]) => { const li = el('li'); li.append(el('span', null, n), el('span', null, src + ' · ' + when)); ul.append(li); }); g.append(ul); bl.append(g); });
+    const wn = el('p', 'smpnote', 'Sample Bookmarks until real ones are added.'); wn.style.marginTop = '10px'; const wrap = el('div'); wrap.append(sg, bl, wn);
+    const ss = section('statsx', 'Your stats', null, null, wrap, false); ss.id = 'secStats'; ss.classList.add('own');
+    const tag = el('span', 'tag', 'Only you'); tag.style.cssText = 'font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mustard);border:1px solid rgba(242,179,61,.35);padding:1px 7px;border-radius:999px'; ss.querySelector('.sh h2').after(tag);
+    ov.append(ss);
+    ov.querySelectorAll('.sec.ed [data-list]').forEach(sortable);
+  }
+  function toggleStar(x) {
+    const S8 = stars(), i = S8.indexOf(x.id);
+    if (i >= 0) { S8.splice(i, 1); saveOV(); renderOverview(); return; }
+    if (S8.length < 8) { S8.push(x.id); saveOV(); renderOverview(); return; }
+    document.querySelectorAll('#ov .oc').forEach((c) => c.classList.toggle('flash', S8.includes(c.dataset.id)));
+    const L = $('dlgL'); L.replaceChildren(); L.hidden = false;
+    S8.forEach((id) => { const y = byId(id); if (!y) return; const li = el('li'); li.append(el('span', null, y.name)); const b = el('button', 'dbtn', 'Replace'); b.type = 'button'; b.addEventListener('click', () => { S8[S8.indexOf(id)] = x.id; saveOV(); closeDlg(); renderOverview(); }); li.append(b); L.append(li); });
+    openDlg('Top picks are full', 'You already have 8 top picks. Unstar one first, or pick one below to replace with ' + x.name + '.', [['Cancel', '', () => { closeDlg(); document.querySelectorAll('#ov .oc.flash').forEach((c) => c.classList.remove('flash')); }]]);
+  }
+  function askRemove(x) {
+    $('dlgL').hidden = true;
+    openDlg('Remove this item', 'Are you sure you want to remove ' + x.name + ' from your wantlist?', [['No', '', closeDlg], ['Yes, remove', 'red', () => { (OV.removed = OV.removed || []).push(x.id); OV.stars = stars().filter((i) => i !== x.id); saveOV(); closeDlg(); renderOverview(); }]]);
+  }
+  let dlgBack = null;
+  function openDlg(t, p, btns) {
+    $('dlgT').textContent = t; $('dlgP').textContent = p; const B = $('dlgB'); B.replaceChildren();
+    btns.forEach(([n, c, f]) => { const b = el('button', 'dbtn ' + c, n); b.type = 'button'; b.addEventListener('click', f); B.append(b); });
+    dlgBack = document.activeElement; $('dlg').hidden = false; B.lastChild.focus();
+  }
+  function closeDlg() { $('dlg').hidden = true; if (dlgBack && dlgBack.focus) dlgBack.focus(); }
+  $('dlg').addEventListener('click', (e) => { if (e.target.id === 'dlg') closeDlg(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('dlg').hidden) closeDlg(); });
+  function sortable(box) {
+    let drag = null, sx = 0, sy = 0, moved = false;
+    box.addEventListener('dragstart', (e) => e.preventDefault());
+    box.addEventListener('pointerdown', (e) => {
+      const c = e.target.closest('.oc'); if (!c || e.target.closest('.ob') || e.button > 0) return;
+      drag = c; sx = e.clientX; sy = e.clientY; moved = false; c.setPointerCapture(e.pointerId);
+    });
+    box.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      if (!moved && Math.hypot(e.clientX - sx, e.clientY - sy) < 6) return;
+      moved = true; drag.classList.add('drag');
+      const over = document.elementFromPoint(e.clientX, e.clientY), t = over && over.closest('.oc');
+      if (!t || t === drag || t.parentNode !== box) return;
+      const r = t.getBoundingClientRect(), after = (e.clientX - r.left) > r.width / 2;
+      box.insertBefore(drag, after ? t.nextSibling : t);
+    });
+    const end = () => {
+      if (!drag) return; drag.classList.remove('drag');
+      if (moved) {
+        const ids = [...box.querySelectorAll('.oc')].map((c) => c.dataset.id), k = box.dataset.list;
+        if (k === 'stars') OV.stars = ids; else { OV.order = OV.order || {}; OV.order[k] = ids; }
+        saveOV(); setTimeout(renderOverview, 0);
+      }
+      drag = null;
+    };
+    box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
+  }
+  if (!OWNER) document.body.classList.add('visitor');
   Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought()]).then(([p, s, rr, oo]) => {
     P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
-    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); route();
+    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
