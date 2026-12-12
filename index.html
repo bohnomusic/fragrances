@@ -110,6 +110,23 @@ select option{background:#18181c;color:var(--fg)}
 .lv{display:flex;align-items:center;gap:8px;white-space:nowrap;min-height:26px}
 .pbtn{display:inline-block;text-decoration:none;font-weight:600;font-size:13.5px;border-radius:9px;padding:3px 10px;background:var(--bluegrad);color:#08161c;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(93,177,209,.25)}
 .pbtn:hover{filter:brightness(1.08)}
+.card.taken .stage img{filter:grayscale(1);opacity:.45}
+.card.taken .fname,.card.taken .house{opacity:.55}
+.lv.gifted{color:var(--muted);font-size:13px;white-space:normal}
+.pill.gift{color:var(--green);background:rgba(91,191,126,.1);border-color:rgba(91,191,126,.25)}
+.giftbox{margin-top:18px;border-top:1px solid var(--line);padding-top:18px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.giftbox[hidden]{display:none}
+.giftbox .gt{font-weight:600;font-size:15px}
+.giftbox.on .gt{color:var(--green)}
+.giftbox .gs{color:var(--muted);font-size:13px;line-height:1.45;max-width:440px}
+.giftbox .gerr{color:var(--orange);font-size:13px}
+.giftbox .btn,.giftbox .giftbtn{margin-top:8px}
+.giftbtn{font:inherit;font-weight:600;font-size:13.5px;border:0;border-radius:10px;padding:9px 16px;cursor:pointer;background:var(--bluegrad);color:#08161c;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(93,177,209,.25)}
+.giftbtn:hover{filter:brightness(1.08)}.giftbtn:disabled{opacity:.6;cursor:default}
+.gform{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:4px;width:100%;max-width:460px}
+.gform input{font:inherit;font-size:14px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:10px;padding:9px 12px;outline:0;flex:1 1 170px;min-width:0}
+.gform input:focus{border-color:var(--blue)}
+.gform .giftbtn,.gform .btn{margin-top:0}
 .owngrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 .owngrid .card .stage{height:150px}
 .owngrid .card .fname{font-size:14px}
@@ -247,6 +264,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       <a href="#/compare" data-p="compare"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Discount vs retail</a>
       <a href="#/sites" data-p="sites"><svg viewBox="0 0 24 24"><path d="M4 10h16l-1.5-5h-13z"/><path d="M5 10v9h14v-9M10 19v-5h4v5"/></svg>Discount sites<span class="cnt" id="cSites"></span></a>
       <a href="#/retail" data-p="retail"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Retail sites<span class="cnt" id="cRetail"></span></a>
+      <a href="#/bought" data-p="bought"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11"/><path d="M12 9c-2.5 0-4.5-1-4.5-3s2.5-2 4.5 3c2-5 4.5-5 4.5-3s-2 3-4.5 3"/></svg>Bought for me<span class="cnt" id="cBought"></span></a>
       <a href="#/owned" data-p="owned"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/></svg>Already own<span class="cnt" id="cOwned"></span></a>
     </nav>
     <div class="navk mono">At a glance</div>
@@ -301,6 +319,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
             <div><div class="num" id="dNum"></div><div class="lbl" id="dLbl"></div></div>
             <div class="retailbox"><div class="mono">Retail</div><div class="v" id="dRet"></div><span id="dRetBtn"></span></div>
           </div>
+          <div class="giftbox" id="dGift"></div>
         </div>
         <div class="sites">
           <div class="shead"><h3>Discount sites</h3><span class="live"><i></i><span id="dChecked"></span></span></div>
@@ -347,6 +366,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         <tbody id="siterows"></tbody></table></div></div>
     </section>
 
+    <section class="page" id="p-bought" hidden>
+      <div class="phead"><div><h1>Bought for me</h1><p>Gifts people picked up for Paul. Each one shows up here 30 days after it is marked as bought.</p></div></div>
+      <div class="grid owngrid" id="bgrid"></div>
+    </section>
+
     <section class="page" id="p-owned" hidden>
       <div class="phead">
         <div><h1>Already own</h1><p>Bottles Paul already has. Please skip these when picking a gift.</p></div>
@@ -367,7 +391,49 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 (function () {
   const BUDGET_MAX = 1000, NO_BIGGEST = ['blue-sapphire', 'blue-sapphire-supercharged'];
   const st = {filter: 'all', sort: 'want', q: '', min: 0, max: BUDGET_MAX, tsort: {}, cq: '', csort: 'az', cf: 'all'};
-  let P = [], S = [], R = [], O = [], SICON = {};
+  let P = [], S = [], R = [], O = [], SICON = {}, B = {};
+  const FS = 'projects/paul-fragrance-wantlist/databases/(default)/documents', FSU = 'https://firestore.googleapis.com/v1/' + FS;
+  const REVEAL_DAYS = 30, DAY = 864e5;
+  const store = {get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }, del(k) { try { localStorage.removeItem(k); } catch (e) {} }};
+  (() => { const m = new URLSearchParams(location.search).get('owner'); if (m === 'on') store.set('pfw-owner', '1'); if (m === 'off') store.del('pfw-owner'); })();
+  const OWNER = store.get('pfw-owner') === '1';
+  const revealed = (b) => b && Date.now() - b.at >= REVEAL_DAYS * DAY;
+  const gone = (r) => revealed(B[r.id]);
+  const taken = (r) => !OWNER && !!B[r.id] && !gone(r);
+  const listP = () => P.filter((r) => !gone(r));
+  const live = () => P.filter((r) => !gone(r) && !taken(r));
+  const boughtForMe = () => P.filter(gone).sort((a, b) => B[b.id].at - B[a.id].at);
+  const myKey = (id) => { try { return JSON.parse(store.get('pfw-undo-' + id) || 'null'); } catch (e) { return null; } };
+  const dstr = (t) => new Date(t).toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  async function loadBought() {
+    const nb = {}; let tok = '';
+    try {
+      do {
+        const res = await fetch(FSU + '/bought?pageSize=300' + (tok ? '&pageToken=' + encodeURIComponent(tok) : ''), {cache: 'no-store'});
+        if (!res.ok) break; const j = await res.json();
+        (j.documents || []).forEach((d) => { const id = d.name.split('/').pop(), f = d.fields || {}; nb[id] = {at: Date.parse(f.at && f.at.timestampValue) || Date.now(), name: f.name ? f.name.stringValue : ''}; });
+        tok = j.nextPageToken || '';
+      } while (tok);
+      B = nb;
+    } catch (e) {}
+  }
+  const commit = (writes) => fetch('https://firestore.googleapis.com/v1/' + FS + ':commit', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({writes})});
+  async function markBought(id, name) {
+    const k = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g, '') + Math.random().toString(36).slice(2, 8);
+    const fields = {}; if (name) fields.name = {stringValue: name.slice(0, 40)};
+    const res = await commit([
+      {update: {name: FS + '/bought/' + id, fields}, updateTransforms: [{fieldPath: 'at', setToServerValue: 'REQUEST_TIME'}], currentDocument: {exists: false}},
+      {update: {name: FS + '/undo/' + id, fields: {k: {stringValue: k}, used: {booleanValue: false}}}}]);
+    if (res.ok) store.set('pfw-undo-' + id, JSON.stringify({k, at: Date.now()}));
+    return res.ok;
+  }
+  async function undoBought(id) {
+    const m = myKey(id); if (!m) return false;
+    const res = await commit([{update: {name: FS + '/undo/' + id, fields: {k: {stringValue: m.k}, used: {booleanValue: true}}}, currentDocument: {exists: true}}, {delete: FS + '/bought/' + id}]);
+    if (res.ok) store.del('pfw-undo-' + id);
+    return res.ok;
+  }
+  function renderAll() { renderSide(); renderGrid(); renderDeals(); renderRows(); renderBought(); if (!$('p-compare').hidden) renderChart(); if (location.hash.startsWith('#/f/')) renderDetail(decodeURIComponent(location.hash.slice(4).split('?')[0])); }
   const $ = (id) => document.getElementById(id);
   const money = (v) => v == null || v === '' ? '—' : '$' + (+v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}).replace(/\.00$/, '');
   const okUrl = (u) => typeof u === 'string' && /^https:\/\//.test(u);
@@ -383,9 +449,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function passes(r) {
     const k = kind(r), q = st.q.trim().toLowerCase();
     if (q && !(r.fragrance + ' ' + r.house).toLowerCase().includes(q)) return false;
+    if (st.filter !== 'all' && taken(r)) return false;
     if (st.filter === 'disc' && k !== 'disc') return false;
     if (st.filter === 'out' && (k === 'disc' || k === 'unconf')) return false;
     if (st.filter === 'unconf' && k !== 'unconf') return false;
+    if (budgetOn() && taken(r)) return false;
     if (budgetOn() && !(k === 'disc' && +r.price >= +st.min && +r.price <= +st.max)) return false;
     return true;
   }
@@ -403,19 +471,19 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
 
   function renderSide() {
-    const disc = P.filter((r) => kind(r) === 'disc'), un = P.filter((r) => kind(r) === 'unconf');
-    $('cWant').textContent = P.length; $('cSites').textContent = S.length; $('cRetail').textContent = R.length;
-    $('gIn').textContent = disc.length; $('gUn').textContent = un.length; $('gOut').textContent = P.length - disc.length - un.length;
+    const A = live(), disc = A.filter((r) => kind(r) === 'disc'), un = A.filter((r) => kind(r) === 'unconf');
+    $('cWant').textContent = listP().length; $('cBought').textContent = boughtForMe().length || ''; $('cSites').textContent = S.length; $('cRetail').textContent = R.length;
+    $('gIn').textContent = disc.length; $('gUn').textContent = un.length; $('gOut').textContent = A.length - disc.length - un.length;
     $('cDeals').textContent = Math.min(10, disc.filter((r) => +r.retail > 0).length);
     const best = disc.filter((r) => +r.retail > 0 && !NO_BIGGEST.includes(r.id)).sort((a, b) => saving(b) - saving(a))[0];
     if (best) { $('sAmt').textContent = money(Math.round(saving(best))); $('sOn').textContent = 'off ' + best.fragrance; $('saveCard').href = '#/f/' + best.id; $('sImg').replaceChildren(okUrl(best.img) ? img(best.img, null, best.fragrance) : ''); }
     const ds = [...new Set(P.map((r) => r.checked).filter((d) => /^\w{3} \d+$/.test(d || '')))].sort();
-    $('upd').textContent = ds.length ? 'Prices checked ' + ds[ds.length - 1] : '';
+    $('upd').textContent = (ds.length ? 'Prices checked ' + ds[ds.length - 1] : '') + (OWNER ? ' · Surprise mode on' : '');
   }
 
   function wishRows() {
     const big = 1e9, s = {want: byWant, save: (a, b) => saving(b) - saving(a) || byWant(a, b), low: (a, b) => (+a.price || +a.retail || big) - (+b.price || +b.retail || big), high: (a, b) => (+b.price || +b.retail || 0) - (+a.price || +a.retail || 0), az: (a, b) => a.fragrance.localeCompare(b.fragrance), house: (a, b) => a.house.localeCompare(b.house) || a.fragrance.localeCompare(b.fragrance)};
-    return P.filter(passes).sort(s[st.sort] || byWant);
+    const f = s[st.sort] || byWant; return listP().filter(passes).sort((a, b) => (taken(a) - taken(b)) || f(a, b));
   }
   function renderGrid() {
     const g = $('grid'); g.replaceChildren();
@@ -423,10 +491,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (!rows.length) { g.append(el('p', 'empty', 'Nothing matches. Try a wider budget or tap Reset.')); return; }
     rows.forEach((r) => {
       const k = kind(r), inStock = k === 'disc' || k === 'full';
-      const c = el('a', 'card glass hov'); c.href = '#/f/' + r.id;
-      const top = el('div', 'top'); top.append(el('span', 'rank', r.onlist ? '#' + r.want : ''), pill(k)); c.append(top);
+      const tk = taken(r);
+      const c = el('a', 'card glass hov' + (tk ? ' taken' : '')); c.href = '#/f/' + r.id;
+      const top = el('div', 'top'); top.append(el('span', 'rank', r.onlist ? '#' + r.want : ''), tk ? el('span', 'pill gift', 'Bought') : pill(k)); c.append(top);
       const stg = el('div', 'stage'); if (okUrl(r.img)) stg.append(img(r.img, null, r.fragrance)); c.append(stg);
       c.append(el('div', 'house', r.house), el('div', 'fname', r.fragrance));
+      if (tk) { const ln = el('div', 'lines'); ln.append(el('span', 'lk', 'Status'), el('div', 'lv gifted', 'Someone already got this')); c.append(ln); g.append(c); return; }
       const lines = el('div', 'lines'), dv = el('div', 'lv'), rv = el('div', 'lv');
       if (inStock) { if (okUrl(r.link)) { const a = stop(ext(r.link, 'pbtn', money(r.price))); a.title = 'Buy at ' + r.site; dv.append(a); } else dv.append(el('span', 'pblue', money(r.price))); }
       else { dv.append(k === 'unconf' ? el('span', 'pill warn', 'Not confirmed') : el('span', 'pill bad', 'Sold out')); if (+r.price > 0) dv.append(el('span', 'was', money(r.price))); }
@@ -438,7 +508,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
 
   function renderDetail(id) {
-    const order = [...P].sort(byWant), i = order.findIndex((r) => r.id === id), r = order[i];
+    const order = listP().sort(byWant); let i = order.findIndex((r) => r.id === id); if (i < 0) { const g = P.find((x) => x.id === id); if (g) { order.push(g); i = order.length - 1; } } const r = order[i];
     if (!r) { location.hash = '#/wantlist'; return; }
     const k = kind(r), inStock = k === 'disc' || k === 'full';
     $('dHouse').textContent = r.house; $('dName').textContent = r.fragrance;
@@ -469,10 +539,53 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       box.append(a);
     });
     $('dNote').textContent = r.note || '';
+    renderGift(r);
     document.title = r.fragrance + ' · Paul\'s Fragrance Wantlist';
   }
 
-  function dealList() { return P.filter((r) => kind(r) === 'disc' && +r.retail > 0).map((r) => ({...r, save: saving(r), pct: Math.round(saving(r) / r.retail * 100)})).sort((a, b) => b.save - a.save).slice(0, 10); }
+  function renderGift(r) {
+    const box = $('dGift'); box.replaceChildren(); box.hidden = false;
+    const b = B[r.id], mine = myKey(r.id);
+    if (OWNER && !gone(r)) { box.hidden = true; return; }
+    if (gone(r)) { box.append(el('div', 'gt', 'Bought for Paul' + (b.name ? ' by ' + b.name : '')), el('div', 'gs', 'Marked ' + dstr(b.at))); return; }
+    if (b) {
+      box.classList.add('on');
+      box.append(el('div', 'gt', mine ? 'You marked this as bought' : 'Someone already bought this'), el('div', 'gs', mine ? 'Thank you. Paul sees it ' + REVEAL_DAYS + ' days after you marked it.' : 'Please pick a different fragrance from the wantlist.'));
+      if (mine && Date.now() - b.at < DAY - 6e4) {
+        const u = el('button', 'btn', 'Undo'); u.type = 'button';
+        u.onclick = async () => { u.disabled = true; u.textContent = 'Undoing'; const ok = await undoBought(r.id); await loadBought(); renderAll(); if (!ok) alertLine(box, 'Undo did not go through. Try again.'); };
+        box.append(u);
+      }
+      return;
+    }
+    box.classList.remove('on');
+    const go = el('button', 'giftbtn', 'I bought this'); go.type = 'button';
+    box.append(el('div', 'gt', 'Getting this for Paul?'), el('div', 'gs', 'Mark it here so nobody else buys it. Paul will not see it for ' + REVEAL_DAYS + ' days.'), go);
+    go.onclick = () => {
+      box.replaceChildren(el('div', 'gt', 'Mark ' + r.fragrance + ' as bought'));
+      const f = el('form', 'gform'), inp = el('input'); inp.type = 'text'; inp.maxLength = 40; inp.placeholder = 'Your first name (optional)'; inp.setAttribute('aria-label', 'Your first name');
+      const ok = el('button', 'giftbtn', 'Confirm'); ok.type = 'submit';
+      const no = el('button', 'btn', 'Cancel'); no.type = 'button'; no.onclick = () => renderGift(r);
+      f.append(inp, ok, no); box.append(el('div', 'gs', 'Paul sees your name after ' + REVEAL_DAYS + ' days. You can undo for 24 hours on this device.'), f);
+      inp.focus();
+      f.onsubmit = async (e) => { e.preventDefault(); ok.disabled = true; ok.textContent = 'Saving'; await loadBought(); if (B[r.id]) { renderAll(); return; } const done = await markBought(r.id, inp.value.trim()); await loadBought(); renderAll(); if (!done) alertLine($('dGift'), 'That did not save. Check your connection and try again.'); };
+    };
+  }
+  function alertLine(box, t) { box.append(el('div', 'gerr', t)); }
+
+  function renderBought() {
+    const g = $('bgrid'); if (!g) return; g.replaceChildren();
+    const rows = boughtForMe();
+    if (!rows.length) { g.append(el('p', 'empty', 'Nothing here yet. Gifts show up here ' + REVEAL_DAYS + ' days after someone marks them as bought.')); return; }
+    rows.forEach((r) => {
+      const b = B[r.id], c = el('a', 'card glass hov'); c.href = '#/f/' + r.id;
+      const s = el('div', 'stage'); if (okUrl(r.img)) s.append(img(r.img, null, r.fragrance));
+      c.append(s, el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'ownk', (b.name ? 'From ' + b.name : 'From someone') + ' · ' + dstr(b.at)));
+      g.append(c);
+    });
+  }
+
+  function dealList() { return live().filter((r) => kind(r) === 'disc' && +r.retail > 0).map((r) => ({...r, save: saving(r), pct: Math.round(saving(r) / r.retail * 100)})).sort((a, b) => b.save - a.save).slice(0, 10); }
   function renderDeals() {
     const box = $('deals'); box.replaceChildren();
     const d = dealList(), max = Math.max(...d.map((x) => x.pct), 1);
@@ -490,7 +603,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const ORDER = {ok: 0, warn: 1, bad: 2};
   function renderRows() {
     const tb = $('rows'); tb.replaceChildren();
-    sortBy([...P].sort(byWant), 'rows', {want: (r) => +r.want || null, size: (r) => sizeNum(r.size), price: (r) => (+r.price > 0 ? +r.price : null), retail: (r) => (+r.retail > 0 ? +r.retail : null), save: (r) => saving(r) || null, stockorder: (r) => (r.stock in ORDER ? 2 - ORDER[r.stock] : null), nsites: (r) => listings(r).length}).forEach((r) => {
+    sortBy(live().sort(byWant), 'rows', {want: (r) => +r.want || null, size: (r) => sizeNum(r.size), price: (r) => (+r.price > 0 ? +r.price : null), retail: (r) => (+r.retail > 0 ? +r.retail : null), save: (r) => saving(r) || null, stockorder: (r) => (r.stock in ORDER ? 2 - ORDER[r.stock] : null), nsites: (r) => listings(r).length}).forEach((r) => {
       const tr = tb.insertRow(), k = kind(r); tr.onclick = () => { location.hash = '#/f/' + r.id; };
       const w = tr.insertCell(); w.className = 'num mono'; w.textContent = r.onlist ? r.want : '';
       const n = tr.insertCell(); n.className = 'strong'; nameCell(n, r);
@@ -534,7 +647,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const box = $('chart'); box.replaceChildren();
     const cq = st.cq.trim().toLowerCase();
     const CS = {az: (a, b) => a.fragrance.localeCompare(b.fragrance), pct: (a, b) => b.pct - a.pct, save: (a, b) => saving(b) - saving(a), low: (a, b) => a.price - b.price, high: (a, b) => b.price - a.price, want: byWant, house: (a, b) => a.house.localeCompare(b.house) || a.fragrance.localeCompare(b.fragrance)};
-    const rows = P.filter((r) => +r.price > 0).map((r) => ({...r, price: +r.price, pct: +r.retail > 0 ? 1 - r.price / r.retail : -1}))
+    const rows = live().filter((r) => +r.price > 0).map((r) => ({...r, price: +r.price, pct: +r.retail > 0 ? 1 - r.price / r.retail : -1}))
       .filter((r) => (!cq || (r.fragrance + ' ' + r.house).toLowerCase().includes(cq)) && (st.cf === 'all' || (st.cf === 'ok' ? r.stock === 'ok' : r.stock !== 'ok')))
       .sort(CS[st.csort] || CS.az);
     if (!rows.length) { box.append(el('p', 'empty', 'Nothing matches.')); return; }
@@ -576,7 +689,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const h = location.hash.replace(/^#\/?/, '') || 'wantlist';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' ? 'detail' : parts[0];
-    const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned'].includes(page) ? page : 'wantlist';
+    const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'wantlist';
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg)));
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
@@ -623,9 +736,10 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   window.addEventListener('hashchange', route);
 
   const get = (u) => fetch(u, {cache: 'no-cache'}).then((r) => r.json());
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => [])]).then(([p, s, rr, oo]) => {
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought()]).then(([p, s, rr, oo]) => {
     P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
-    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); route();
+    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); route();
+    document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
 </script>
