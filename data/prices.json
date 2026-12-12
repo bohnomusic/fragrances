@@ -3381,85 +3381,8 @@
 "fid": 84109
 },
 {
-"id": "haltane",
-"want": 78,
-"onlist": false,
-"fragrance": "Haltane",
-"house": "Parfums de Marly",
-"size": "125 ml",
-"site": "Olfactory Factory LLC",
-"price": 199.0,
-"retail": 430,
-"bottle": "Tester with cap",
-"status": "In stock",
-"stock": "ok",
-"checked": "Dec 12",
-"link": "https://www.olfactoryfactoryllc.com/products/parfums-de-marly-haltane?variant=41704543486011",
-"note": "",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.70776.webp",
-"options": [
-{
-"site": "Aromatrail",
-"price": 219.0,
-"size": "125 ml",
-"bottle": "Tester with cap",
-"stock": "ok",
-"link": "https://www.aromatrail.com/products/parfums-de-marly-haltane-eau-de-parfum-4-2oz?variant=46237919576288",
-"status": "In stock"
-},
-{
-"site": "Fragrance Nevaeh",
-"price": 219.0,
-"size": "125 ml",
-"bottle": "Tester with cap, pre-order",
-"stock": "ok",
-"link": "https://fragrance-nevaeh.com/products/parfums-de-marly-haltane?variant=67884468240691",
-"status": "In stock"
-},
-{
-"site": "AuraFragrance",
-"price": 229.98,
-"size": "125 ml",
-"bottle": "Boxed",
-"stock": "ok",
-"link": "https://www.aurafragrance.com/products/haltane-parfums-de-marly-for-men-edp?variant=39704950571071",
-"status": "In stock"
-},
-{
-"site": "Fragrance Flex",
-"price": 243.89,
-"size": "125 ml",
-"bottle": "Boxed",
-"stock": "ok",
-"link": "https://fragflex.com/products/parfumsdemarlyhaltane-man?variant=51261672161337",
-"status": "In stock"
-},
-{
-"site": "Arvella Fragrance",
-"price": 320.0,
-"size": "125 ml",
-"bottle": "Boxed",
-"stock": "bad",
-"link": "https://arvellafragrance.com/products/parfums-de-marly-haltane-edp-4-2-oz-125ml?variant=45167090729151",
-"status": "Sold out"
-},
-{
-"site": "FragranceLord",
-"price": 460.0,
-"size": "125 ml",
-"bottle": "Boxed",
-"stock": "bad",
-"link": "https://fragrancelord.com/products/parfums-de-marly-haltane-eau-de-parfum-spray-2?variant=51541346812202",
-"status": "Sold out"
-}
-],
-"retailSite": "",
-"retailLink": "",
-"fid": 70776
-},
-{
 "id": "bal-dafrique",
-"want": 79,
+"want": 78,
 "onlist": false,
 "fragrance": "Bal d'Afrique",
 "house": "Byredo",
@@ -3554,7 +3477,7 @@
 },
 {
 "id": "bal-dafrique-absolu",
-"want": 80,
+"want": 79,
 "onlist": false,
 "fragrance": "Bal d'Afrique Absolu",
 "house": "Byredo",
@@ -3613,7 +3536,7 @@
 },
 {
 "id": "br540-extrait",
-"want": 81,
+"want": 80,
 "onlist": false,
 "fragrance": "Baccarat Rouge 540 Extrait",
 "house": "Maison Francis Kurkdjian",
@@ -3696,91 +3619,5 @@
 "retailSite": "",
 "retailLink": "",
 "fid": 46066
-},
-{
-"id": "ingenious-ginger",
-"want": 82,
-"onlist": false,
-"fragrance": "Ingenious Ginger",
-"house": "Goldfield & Banks",
-"size": "100 ml",
-"site": "Olfactory Factory LLC",
-"price": 125.0,
-"retail": 240,
-"bottle": "Tester with cap",
-"status": "In stock",
-"stock": "ok",
-"checked": "Dec 12",
-"link": "https://www.olfactoryfactoryllc.com/products/goldfield-banks-ingenious-ginger-edp?variant=42091965448251",
-"note": "",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81895.webp",
-"options": [
-{
-"site": "Fragrance Nevaeh",
-"price": 135.0,
-"size": "100 ml",
-"bottle": "Tester with cap",
-"stock": "ok",
-"link": "https://fragrance-nevaeh.com/products/ingenious-ginger?variant=67780513792307",
-"status": "In stock"
-},
-{
-"site": "Scents Angel",
-"price": 193.0,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "ok",
-"link": "https://www.scentsangel.com/products/goldfield-banks-ingenious-ginger-eau-de-parfum?variant=43772236955906",
-"status": "In stock"
-},
-{
-"site": "FragranceLord",
-"price": 240.0,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "ok",
-"link": "https://fragrancelord.com/products/goldfield-banks-australia-ingenious-ginger-parfum-spray?variant=50943844483370",
-"status": "In stock"
-},
-{
-"site": "ZGO Perfumery",
-"price": 240.0,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "ok",
-"link": "https://zgoperfumery.com/products/goldfield-banks-australia-ingenious-ginger-perfume-concentrate?variant=48018383143215",
-"status": "In stock"
-},
-{
-"site": "AuraFragrance",
-"price": 149.98,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "bad",
-"link": "https://www.aurafragrance.com/products/ingenious-ginger-goldfield-banks-unisex-edp?variant=40776706490431",
-"status": "Sold out"
-},
-{
-"site": "Aromatrail",
-"price": 165.0,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "bad",
-"link": "https://www.aromatrail.com/products/goldfield-banks-ingenious-ginger-eau-de-parfum",
-"status": "Sold out"
-},
-{
-"site": "Arvella Fragrance",
-"price": 200.0,
-"size": "100 ml",
-"bottle": "Boxed",
-"stock": "bad",
-"link": "https://arvellafragrance.com/products/goldfield-banks-ingenious-ginger-edp-3-4-oz-100ml?variant=45167086305471",
-"status": "Sold out"
-}
-],
-"retailSite": "",
-"retailLink": "",
-"fid": 81895
 }
 ]
