@@ -103,6 +103,8 @@ button{font:inherit;color:inherit}
 .blist ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
 .blist li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
 .blist li span:last-child{color:var(--muted);font-size:12px;white-space:nowrap}
+.empty0{color:var(--muted);font-size:14px;margin:4px 0}
+.cgrid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 .smpnote{font-size:12px;color:var(--dim);margin-top:-8px}
 .dlg{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.6)}
 .dlg[hidden]{display:none}
@@ -445,10 +447,10 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
     <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>The Fragrances home page. Use the arrow next to Fragrances to see all of its pages.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-tech" hidden><div class="phead"><div><h1>Tech</h1><p>Tech and music gear wants.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-books" hidden><div class="phead"><div><h1>Books</h1><p>Book wants. Buy links split into Deals and Retail.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-clothes" hidden><div class="phead"><div><h1>Clothes</h1><p>Clothes wants. Mostly discount links, Depop included.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-home" hidden><div class="phead"><div><h1>Home Things</h1><p>Things for the home.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-tech" hidden><div class="phead"><div><h1>Tech</h1><p>Tech and music gear Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-books" hidden><div class="phead"><div><h1>Books</h1><p>Books Paul wants. Tap one to see where to buy it. Used copies are fine for older novels.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-clothes" hidden><div class="phead"><div><h1>Clothes</h1><p>Clothes Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-home" hidden><div class="phead"><div><h1>Home Things</h1><p>Things for the home Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday. Saved from TikTok, the iPhone Share Sheet and the Chrome extension. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
       <div class="phead">
@@ -922,12 +924,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   /* ===== Overview preview ===== */
   const CATS = [{k: 'fragrances', n: 'Fragrances'}, {k: 'tech', n: 'Tech'}, {k: 'books', n: 'Books'}, {k: 'clothes', n: 'Clothes'}, {k: 'home', n: 'Home Things'}];
   const CICON = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
-  const SAMPLES = [
-    ['tech', 'Studio headphones', 'Audio', 199, 'Deals', 1], ['tech', 'Portable DJ controller', 'DJ gear', 449, 'Retail', 3], ['tech', 'Mechanical keyboard', 'Desk', 129, 'Deals', 6], ['tech', 'Wireless earbuds', 'Audio', 179, 'Retail', 9],
-    ['books', 'Design history hardcover', 'Design', 55, 'Retail', 2], ['books', 'Type specimen book', 'Design', 42, 'Retail', 7], ['books', 'Classic novel paperback', 'Used OK', 6, 'Deals', 4], ['books', 'Sci-fi paperback', 'Used OK', 5, 'Deals', 11],
-    ['clothes', 'Wool overshirt', 'Tops', 88, 'Deals', 5], ['clothes', 'Vintage denim jacket', 'Depop', 70, 'Deals', 8], ['clothes', 'Running shoes', 'Shoes', 95, 'Deals', 12], ['clothes', 'Knit beanie', 'Hats', 24, 'Deals', 14],
-    ['home', 'Espresso grinder', 'Kitchen', 199, 'Retail', 10], ['home', 'Floor lamp', 'Lighting', 120, 'Deals', 13], ['home', 'Cast iron pan', 'Kitchen', 45, 'Deals', 15], ['home', 'Linen sheets', 'Bedroom', 140, 'Retail', 16]
-  ].map(([c, name, sub, price, grp, age], i) => ({id: 's-' + c + '-' + i, cat: c, name, sub, price, grp, age, sample: true}));
+  let ITEMS = [];
+  const CATN = {tech: 'Tech', books: 'Book', clothes: 'Clothes', home: 'Home Things'};
   const BOOKMARKS = [['Desk lamp from a TikTok', 'TikTok', 'Today'], ['Record crate', 'iPhone Share Sheet', 'Yesterday'], ['Linen shirt', 'Chrome extension', '3 days ago'], ['Ceramic mug set', 'TikTok', '2 months ago'], ['Camera strap', 'iPhone Share Sheet', '3 months ago']];
   const PV = 'pfw-ov';
   let OV = (() => { try { return JSON.parse(localStorage.getItem(PV)) || {}; } catch (e) { return {}; } })();
@@ -988,15 +986,16 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   if (OWNER) initAuth().catch(() => setSync('Sign-in could not load. Refresh the page'));
   const ED = {};
   function items() {
-    const fr = listP().filter((r) => !taken(r)).sort(byWant).map((r) => ({id: 'f-' + r.id, fid: r.id, cat: 'fragrances', name: r.fragrance, sub: r.house, price: +r.price || +r.retail || 0, site: r.site, img: r.img, age: 20 + (+r.want || 99), want: r.want}));
-    return fr.concat(SAMPLES).filter((x) => !(OV.removed || []).includes(x.id));
+    const fr = listP().filter((r) => !taken(r)).sort(byWant).map((r) => ({id: 'f-' + r.id, fid: r.id, cat: 'fragrances', name: r.fragrance, sub: r.house, price: +r.price || +r.retail || 0, site: r.site, img: r.img, age: 1000 + (+r.want || 99), want: r.want}));
+    const it = ITEMS.map((x) => ({id: x.id, cat: x.cat, name: x.name, sub: CATN[x.cat] || '', price: x.price, site: x.site, img: x.img, link: x.link, age: x.added}));
+    return fr.concat(it).filter((x) => !(OV.removed || []).includes(x.id));
   }
   function catList(k) {
     const all = items().filter((x) => x.cat === k), ord = (OV.order || {})[k] || [];
     return all.sort((a, b) => { const ia = ord.indexOf(a.id), ib = ord.indexOf(b.id); return (ia < 0 ? 1e6 : ia) - (ib < 0 ? 1e6 : ib); });
   }
   function stars() {
-    if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(['tech', 'books', 'clothes', 'home'].map((c) => catList(c)[0].id)); }
+    if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(['tech', 'books', 'clothes', 'home'].map((c) => (catList(c)[0] || {}).id).filter(Boolean)); }
     const ids = items().map((x) => x.id); OV.stars = OV.stars.filter((i) => ids.includes(i)); return OV.stars;
   }
   const byId = (id) => items().find((x) => x.id === id);
@@ -1005,13 +1004,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const STAR = '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>';
   function card(x, opts) {
     const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
-    c.href = x.fid ? '#/f/' + x.fid : '#/' + x.cat;
+    c.href = x.fid ? '#/f/' + x.fid : (x.link || '#/' + x.cat); if (!x.fid && x.link) { c.target = '_blank'; c.rel = 'noopener'; }
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
     if (opts.rank) c.append(el('span', 'rk', '#' + opts.rank));
     else if (opts.cat) c.append(el('span', 'pill ok cat', CATS.find((k) => k.k === x.cat).n));
-    if (x.sample) c.append(el('span', 'smp', 'Sample'));
     c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
-    const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); m.append(el('span', 'at', x.sample ? x.grp + ' site' : (x.site || ''))); c.append(m);
+    const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); m.append(el('span', 'at', x.site || '')); c.append(m);
     const on = stars().includes(x.id);
     const st = el('button', 'ob st' + (on ? ' on' : '')); st.type = 'button'; st.innerHTML = SV(STAR); st.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + x.name); st.setAttribute('aria-pressed', on);
     st.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); toggleStar(x); }); c.append(st);
@@ -1026,7 +1024,17 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (cog) { const b = el('button', 'cog'); b.type = 'button'; b.innerHTML = COG; b.setAttribute('aria-label', 'Edit ' + title); b.setAttribute('aria-pressed', !!ED[key]); b.title = ED[key] ? 'Done editing' : 'Edit'; b.addEventListener('click', () => { ED[key] = !ED[key]; renderOverview(); }); h.append(b); }
     s.append(h); if (hint) s.append(el('p', 'edhint', hint)); s.append(body); return s;
   }
+  function renderCats() {
+    ['tech', 'books', 'clothes', 'home'].forEach((k) => {
+      const sec = $('p-' + k); if (!sec) return;
+      let g = sec.querySelector('.cgrid'); if (!g) { const old = sec.querySelector('.soon'); if (old) old.remove(); g = el('div', 'tgrid cgrid'); sec.append(g); }
+      g.replaceChildren(); const L = catList(k);
+      L.forEach((x) => g.append(card(x, {})));
+      if (!L.length) g.append(el('p', 'empty0', 'Nothing here yet.'));
+    });
+  }
   function renderOverview() {
+    renderCats();
     const ov = $('ov'); if (!ov) return; ov.replaceChildren();
     const S8 = stars();
     const tg = el('div', 'tgrid'); tg.dataset.list = 'stars';
@@ -1035,10 +1043,10 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const rec = items().slice().sort((a, b) => a.age - b.age).slice(0, 10), rr = el('div', 'trow');
     rec.forEach((x) => rr.append(card(x, {cat: true})));
     ov.append(section('recent', 'Recently added', null, null, rr, false));
-    ov.append(el('p', 'smpnote', 'Tech, Books, Clothes and Home Things show sample items until real ones are added.'));
     CATS.forEach((c) => {
       const L = catList(c.k), row = el('div', 'trow'); row.dataset.list = c.k;
       (ED[c.k] ? L : L.slice(0, 8)).forEach((x) => row.append(card(x, {x: true})));
+      if (!L.length) row.append(el('p', 'empty0', 'Nothing here yet.'));
       ov.append(section(c.k, c.n, L.length + ' items', '#/' + (c.k === 'fragrances' ? 'wantlist' : c.k), row, true, 'Drag to reorder. Star up to 8 top picks. Tap the × to remove an item.'));
     });
     const sg = el('div', 'stats');
@@ -1103,8 +1111,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
   }
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought()]).then(([p, s, rr, oo]) => {
-    P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => [])]).then(([p, s, rr, oo, bb, it]) => {
+    ITEMS = it || []; P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
     renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });

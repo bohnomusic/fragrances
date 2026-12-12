@@ -1,0 +1,522 @@
+[
+ {
+  "id": "b-the-elements-of-typographic-style",
+  "cat": "books",
+  "name": "The Elements of Typographic Style",
+  "price": 32.94,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0881792128",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/5616951e-33fb-4db9-bec3-84efde709cb5",
+  "added": 133
+ },
+ {
+  "id": "b-thinking-with-type",
+  "cat": "books",
+  "name": "Thinking with Type",
+  "price": 29.95,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1797226827",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/9f472043-6782-47e4-975a-b38998b061ba",
+  "added": 36
+ },
+ {
+  "id": "b-grid-systems-in-graphic-design",
+  "cat": "books",
+  "name": "Grid Systems in Graphic Design",
+  "price": 37.37,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/3721201450",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/b3f09e21-cda5-4314-b435-f5d5bf112b38",
+  "added": 23
+ },
+ {
+  "id": "b-interaction-of-color",
+  "cat": "books",
+  "name": "Interaction of Color",
+  "price": 13.1,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0300179359",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/475db0eb-5ee7-47e4-b810-81be97088a2d",
+  "added": 68
+ },
+ {
+  "id": "b-designing-brand-identity",
+  "cat": "books",
+  "name": "Designing Brand Identity",
+  "price": 32.81,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1119984815",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/660c9d3d-bd8e-4243-8742-0e1b4e6d82aa",
+  "added": 39
+ },
+ {
+  "id": "b-branding-in-five-and-a-half-steps",
+  "cat": "books",
+  "name": "Branding in Five and a Half Steps",
+  "price": 46.6,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0500518963",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/1fefa135-5a4c-49f8-9c43-c0c26234f9cd",
+  "added": 149
+ },
+ {
+  "id": "b-logotype-mini",
+  "cat": "books",
+  "name": "Logotype (Mini)",
+  "price": 22.68,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1780678576",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/5f1f2cd7-1b6f-4419-b120-1f0da4054cb7",
+  "added": 124
+ },
+ {
+  "id": "b-symbol-mini",
+  "cat": "books",
+  "name": "Symbol (Mini)",
+  "price": 19.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1780671849",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/4762a160-1e7a-434a-a4d5-cf9102bf3dc5",
+  "added": 125
+ },
+ {
+  "id": "b-house-industries-lettering-manual",
+  "cat": "books",
+  "name": "House Industries Lettering Manual",
+  "price": 24.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1984859595",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/3e3f610e-2b9d-4d51-bd97-41aa6a83842d",
+  "added": 113
+ },
+ {
+  "id": "b-design-as-art",
+  "cat": "books",
+  "name": "Design as Art",
+  "price": 12.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0141035811",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/b482a032-250b-44ed-900c-e6558c58f489",
+  "added": 131
+ },
+ {
+  "id": "b-the-design-of-everyday-things",
+  "cat": "books",
+  "name": "The Design of Everyday Things",
+  "price": 12.12,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0465050654",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/52e60876-1a67-426d-bfff-59dc405228cc",
+  "added": 93
+ },
+ {
+  "id": "b-paul-rand-a-designer-s-art",
+  "cat": "books",
+  "name": "Paul Rand A Designer's Art",
+  "price": 46.52,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1616894865",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/0ba4f75c-3d8d-43f9-8349-9668eeaee0e0",
+  "added": 141
+ },
+ {
+  "id": "b-saul-bass-a-life-in-film-and-design",
+  "cat": "books",
+  "name": "Saul Bass A Life in Film and Design",
+  "price": 85.0,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1856697525",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/8a57544f-cc27-4cb1-a681-cb6b17c55330",
+  "added": 140
+ },
+ {
+  "id": "b-less-and-more-the-design-ethos-of-dieter-rams",
+  "cat": "books",
+  "name": "Less and More, the Design Ethos of Dieter Rams",
+  "price": 79.94,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/3899555848",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/c463f77f-4613-461d-91e5-8846dcafd06c",
+  "added": 90
+ },
+ {
+  "id": "b-eames-beautiful-details",
+  "cat": "books",
+  "name": "Eames Beautiful Details",
+  "price": 32.5,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1623260310",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/e3db5091-2f96-401c-88f4-1a5a9a4ee50c",
+  "added": 88
+ },
+ {
+  "id": "b-herman-miller-a-way-of-living",
+  "cat": "books",
+  "name": "Herman Miller A Way of Living",
+  "price": 85.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1838666915",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/66b21692-95e9-4ac7-a46a-89d4a90fa660",
+  "added": 87
+ },
+ {
+  "id": "b-101-things-i-learned-in-architecture-school",
+  "cat": "books",
+  "name": "101 Things I Learned in Architecture School",
+  "price": 14.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0262062666",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/031b4d62-f1f2-475a-983b-84b4d0c4b17e",
+  "added": 50
+ },
+ {
+  "id": "b-atlas-of-mid-century-modern-houses",
+  "cat": "books",
+  "name": "Atlas of Mid-Century Modern Houses",
+  "price": 64.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1838663398",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/f55714e0-db88-4bab-86ff-3b2825c4f5b9",
+  "added": 62
+ },
+ {
+  "id": "b-inside-at-home-with-great-designers",
+  "cat": "books",
+  "name": "Inside, At Home with Great Designers",
+  "price": 63.73,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1838664769",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/f7466f1a-495a-4231-9942-7fb03c746ba0",
+  "added": 99
+ },
+ {
+  "id": "b-japanese-design-since-1945",
+  "cat": "books",
+  "name": "Japanese Design Since 1945",
+  "price": 68.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1419750542",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/adfd214e-d65e-4f82-8750-eae4a8cd1f47",
+  "added": 89
+ },
+ {
+  "id": "b-posut-poster",
+  "cat": "books",
+  "name": "POSUTĀ Poster",
+  "price": 48.82,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/9887566667",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/57c9bdbc-bff1-4566-a09e-ebbf5a528ff6",
+  "added": 75
+ },
+ {
+  "id": "b-bauhaus-1919-to-1933",
+  "cat": "books",
+  "name": "Bauhaus 1919 to 1933",
+  "price": 19.54,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/3836565544",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/9294658c-1815-4f95-8e09-674b5620eaf7",
+  "added": 30
+ },
+ {
+  "id": "b-jean-michel-basquiat-40th-edition",
+  "cat": "books",
+  "name": "Jean-Michel Basquiat (40th Edition)",
+  "price": 18.48,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/3836580926",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/d7b6031f-8653-4c72-b211-e829d0233c04",
+  "added": 95
+ },
+ {
+  "id": "b-keith-haring-rizzoli-classics",
+  "cat": "books",
+  "name": "Keith Haring (Rizzoli Classics)",
+  "price": 32.99,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0847842983",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/d196da4e-ef50-420b-b9ef-41878c67a7e4",
+  "added": 127
+ },
+ {
+  "id": "b-all-american-ads-of-the-60s",
+  "cat": "books",
+  "name": "All-American Ads of the 60s",
+  "price": 37.28,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/3836588595",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/8f4de5f1-d9c7-4318-949f-334e5604bf71",
+  "added": 100
+ },
+ {
+  "id": "b-the-cover-art-of-blue-note-records",
+  "cat": "books",
+  "name": "The Cover Art of Blue Note Records",
+  "price": 33.0,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1911163701",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/dceb4978-7d00-4dc5-a5e3-f721d4058efc",
+  "added": 116
+ },
+ {
+  "id": "b-rave-art",
+  "cat": "books",
+  "name": "Rave Art",
+  "price": 19.71,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1787394980",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/cd2730b0-5d86-477b-a03f-084aeaca3ecb",
+  "added": 129
+ },
+ {
+  "id": "b-process-visual-journeys-in-graphic-design",
+  "cat": "books",
+  "name": "Process, Visual Journeys in Graphic Design",
+  "price": 37.76,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1916126111",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/d4c14344-fa8b-4902-a959-e26d1e822be0",
+  "added": 72
+ },
+ {
+  "id": "b-virgil-abloh-figures-of-speech",
+  "cat": "books",
+  "name": "Virgil Abloh Figures of Speech",
+  "price": 59.97,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1636810748",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/07b8bf5a-ee85-4c99-aafc-36276d223c05",
+  "added": 94
+ },
+ {
+  "id": "b-abloh-isms",
+  "cat": "books",
+  "name": "Abloh-isms",
+  "price": 13.29,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0691213798",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/d2656ad3-da2a-4498-9ccc-4ce9b773c6ae",
+  "added": 38
+ },
+ {
+  "id": "b-93-til",
+  "cat": "books",
+  "name": "'93 til",
+  "price": 44.76,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1951541464",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/1232bddd-7427-4d4e-89e7-014e3c6d0853",
+  "added": 143
+ },
+ {
+  "id": "b-supreme",
+  "cat": "books",
+  "name": "Supreme",
+  "price": 29.67,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1838660313",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/df750947-1d05-4be5-9c19-0edb1f1fc4e7",
+  "added": 139
+ },
+ {
+  "id": "b-fake-love-letters-forged-telegrams-and-prison-esca",
+  "cat": "books",
+  "name": "Fake Love Letters, Forged Telegrams, and Prison Escape Maps",
+  "price": 25.3,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/071487938X",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/a4b55a53-dc55-4841-911a-cd59f9e1a454",
+  "added": 112
+ },
+ {
+  "id": "b-the-art-and-soul-of-blade-runner-2049",
+  "cat": "books",
+  "name": "The Art and Soul of Blade Runner 2049",
+  "price": 31.08,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1803362804",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/1268db3b-8c34-486a-bf88-69f95acd0a43",
+  "added": 156
+ },
+ {
+  "id": "b-the-win-without-pitching-manifesto",
+  "cat": "books",
+  "name": "The Win Without Pitching Manifesto",
+  "price": 25.0,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1999523504",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/0e03ffc5-820d-4498-aa0f-38e573a55e3b",
+  "added": 106
+ },
+ {
+  "id": "b-graphic-artists-guild-handbook-16th-edition",
+  "cat": "books",
+  "name": "Graphic Artists Guild Handbook (16th Edition)",
+  "price": 12.2,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0262542390",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/f8f0e5f3-643d-4494-9424-473080587d70",
+  "added": 5
+ },
+ {
+  "id": "b-how-to-use-graphic-design-to-sell-things-explain-t",
+  "cat": "books",
+  "name": "How to Use Graphic Design to Sell Things, Explain Things...",
+  "price": 35.08,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0062413902",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/e7e973e8-3b24-405b-85a0-31ad56de5906",
+  "added": 130
+ },
+ {
+  "id": "b-the-eye",
+  "cat": "books",
+  "name": "The Eye",
+  "price": 40.88,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1579658393",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/9e426174-ad27-42c8-99db-c03b89804ea8",
+  "added": 121
+ },
+ {
+  "id": "b-deep-work",
+  "cat": "books",
+  "name": "Deep Work",
+  "price": 13.0,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0349411905",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/774e5347-953b-4921-ac67-5a0306c73714",
+  "added": 120
+ },
+ {
+  "id": "b-keep-going",
+  "cat": "books",
+  "name": "Keep Going",
+  "price": 7.77,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1523506644",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/075192ba-2d4e-4a75-a527-4b9124d17437",
+  "added": 151
+ },
+ {
+  "id": "b-the-three-body-problem",
+  "cat": "books",
+  "name": "The Three-Body Problem",
+  "price": 9.98,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0765382032",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/690d06a6-c746-4150-9fa7-31db723030c3",
+  "added": 13
+ },
+ {
+  "id": "b-snow-crash",
+  "cat": "books",
+  "name": "Snow Crash",
+  "price": 10.79,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0553380958",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/25f71689-2e87-4a1a-82c6-5e616e3ce8ed",
+  "added": 10
+ },
+ {
+  "id": "b-ishmael",
+  "cat": "books",
+  "name": "Ishmael",
+  "price": 11.05,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0553375407",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/59a81c63-58ef-4a70-a08c-e56235b5d935",
+  "added": 152
+ },
+ {
+  "id": "b-being-you",
+  "cat": "books",
+  "name": "Being You",
+  "price": 19.15,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1524742872",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/29fae392-74d5-4bc3-be19-fd72a1fa92a6",
+  "added": 18
+ },
+ {
+  "id": "b-determined",
+  "cat": "books",
+  "name": "Determined",
+  "price": 16.14,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0525560971",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/9e7ca770-0b9a-45c9-aee3-33dde4ad8245",
+  "added": 15
+ },
+ {
+  "id": "b-talking-to-strangers",
+  "cat": "books",
+  "name": "Talking to Strangers",
+  "price": 9.96,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/0316299227",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/3b9a2bd0-f1b8-443a-96e4-45926fd73747",
+  "added": 83
+ },
+ {
+  "id": "b-oliver-byrne-s-elements-of-euclid",
+  "cat": "books",
+  "name": "Oliver Byrne's Elements of Euclid",
+  "price": 38.76,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/1528770439",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/cb3bd808-cb2e-439f-a52f-9355ac58a25f",
+  "added": 107
+ },
+ {
+  "id": "h-ltt-screwdriver",
+  "cat": "home",
+  "name": "LTT Screwdriver",
+  "price": 69.99,
+  "site": "LTT Store",
+  "link": "https://www.lttstore.com/products/screwdriver",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/e5c0538f-8fcd-4173-98e9-b7ba69a00d6e",
+  "added": 2
+ },
+ {
+  "id": "h-fast-sling-puck-game",
+  "cat": "home",
+  "name": "Fast Sling Puck Game",
+  "price": 31.98,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/B0C61D81PQ",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/83c5d51e-bd2e-4f0c-aa5c-4cba96df2011",
+  "added": 3
+ },
+ {
+  "id": "h-toto-washlet-c5-bidet-seat",
+  "cat": "home",
+  "name": "TOTO Washlet C5 Bidet Seat",
+  "price": 463.98,
+  "site": "Amazon",
+  "link": "https://www.amazon.com/dp/B08S473TPS",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/7e5a9160-105a-41f2-87b5-11151b7e885d",
+  "added": 4
+ },
+ {
+  "id": "t-retroid-pocket-5-handheld",
+  "cat": "tech",
+  "name": "Retroid Pocket 5 Handheld",
+  "price": 219.0,
+  "site": "Retroid",
+  "link": "https://www.goretroid.com/collections/frontpage/products/retroid-pocket-5-handheld",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/82be0810-9783-4483-bd09-d2e36a2426bf",
+  "added": 0
+ },
+ {
+  "id": "t-orbitkey-2-in-1-tech-accessory-pouch",
+  "cat": "tech",
+  "name": "Orbitkey 2-in-1 Tech Accessory Pouch",
+  "price": 69.9,
+  "site": "Orbitkey",
+  "link": "https://www.orbitkey.com/products/2-in-1-tech-accessory-pouch",
+  "img": "https://res.cloudinary.com/gift-hero/image/upload/t_product-thumb-2x/34f19387-1b99-4d72-81ba-3221b1e1a8af",
+  "added": 1
+ }
+]
