@@ -54,12 +54,6 @@ button{font:inherit;color:inherit}
 .glance i{width:10px;height:10px;border-radius:3px;flex:none}
 .glance span:last-child{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .spacer{flex:1;min-height:18px}
-.authbar{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;padding:14px 16px;margin:-4px 0 26px}
-.authbar .atxt{display:flex;flex-direction:column;gap:2px;min-width:0}
-.authbar .atxt b{font-size:14px}
-.authbar .atxt span{font-size:13px;color:var(--muted)}
-.authbar .amsg{color:var(--blue)!important}
-.authbar .amsg:empty{display:none}
 .ov{display:flex;flex-direction:column;gap:34px}
 .sec .sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .sec .sh h2{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:18px;margin:0}
@@ -325,6 +319,23 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .tip{position:absolute;pointer-events:none;background:#202026;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12px;max-width:260px;line-height:1.45;z-index:2;box-shadow:var(--lift)}
 .tip strong{display:block}.tip span{display:block;color:var(--muted)}
 
+.main{position:relative}
+.aud{position:absolute;top:8px;right:4px;z-index:5;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
+.aud:hover,.aum:hover{border-color:var(--blue)}
+.adot{width:8px;height:8px;border-radius:50%;background:var(--dim);flex:none}
+.aud.in .adot,.aum.in .adot{background:var(--green)}
+.aud.err .adot,.aum.err .adot{background:var(--orange)}
+.mright{display:flex;gap:8px;align-items:center}
+.aum{position:relative;display:none}
+.aum .adot{position:absolute;top:8px;right:8px;width:7px;height:7px}
+.apop{position:fixed;z-index:95;width:min(300px,calc(100vw - 24px));padding:16px}
+.apop[hidden]{display:none}
+.apop b{font-size:14px}
+.apop p{margin:6px 0 12px;font-size:13px;color:var(--muted)}
+.apop .amsg{color:var(--blue);margin-top:-6px}
+.apop .amsg:empty{display:none}
+.apop .dbtn{width:100%}
+@media (max-width:980px){.aud{display:none}.aum{display:inline-flex}}
 .mbar,.scrim,.sclose{display:none}
 .mbtn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);cursor:pointer;flex:none}
 .mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
@@ -379,9 +390,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 </style>
 </head>
 <body>
+<div class="apop glass" id="authPop" hidden role="dialog" aria-label="Sign in"><b id="apT"></b><p id="apP"></p><p class="amsg" id="authMsg"></p><button class="dbtn" id="apB" type="button"></button></div>
 <header class="mbar glass">
   <a class="brand" href="#/overview"><img src="assets/paul.jpg" alt="Paul"><b>Bohno's <span>Wantlist</span></b></a>
-  <button class="mbtn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="mright"><button class="mbtn own aum" id="authM" type="button" aria-label="Sign in" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4"/></svg><i class="adot"></i></button>
+  <button class="mbtn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </header>
 <div class="scrim" id="scrim" hidden></div>
 <div class="app">
@@ -425,9 +438,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   </aside>
 
   <main class="main">
+    <button class="aud own" id="authD" type="button" aria-haspopup="dialog"><i class="adot"></i><span id="authDT">Sign in</span></button>
     <section class="page" id="p-overview" hidden>
       <div class="phead"><div><h1>Overview</h1><p>Everything Paul wants, all in one place. Start with the top picks, or jump into a category.</p></div></div>
-      <div class="authbar glass own" id="authBar"></div>
       <div class="ov" id="ov"></div>
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
@@ -935,26 +948,31 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     } catch (e) { setSync('Could not save. Check your connection'); }
   }
   const saveOV = () => { try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (fbUser) { clearTimeout(saveT); saveT = setTimeout(pushOV, 500); } };
-  function setSync(m) { syncMsg = m; const e = $('authMsg'); if (e) e.textContent = m; }
+  function setSync(m) { syncMsg = m; const e = $('authMsg'); if (e) e.textContent = m; const bad = /Could not|did not|could not/.test(m); ['authD', 'authM'].forEach((id) => { const b = $(id); if (b) b.classList.toggle('err', bad); }); const t = $('authDT'); if (t && fbUser) t.textContent = m === 'Saving' ? 'Saving' : bad ? 'Not saved' : 'Signed in'; }
   function renderAuth() {
-    const b = $('authBar'); if (!b) return; b.replaceChildren();
-    const t = el('div', 'atxt');
-    if (fbUser) {
-      t.append(el('b', null, 'Signed in'), el('span', null, 'Your edits save on every device.'));
-      const m = el('span', 'amsg', syncMsg); m.id = 'authMsg'; t.append(m);
-      const o = el('button', 'dbtn', 'Sign out'); o.type = 'button'; o.addEventListener('click', () => firebase.auth().signOut());
-      b.append(t, o);
-    } else {
-      t.append(el('b', null, 'Not signed in'), el('span', null, 'Your edits only save on this device right now. Sign in to save them on every device.'));
-      const m = el('span', 'amsg', syncMsg); m.id = 'authMsg'; t.append(m);
-      const i = el('button', 'dbtn pri', 'Sign in with Google'); i.type = 'button';
-      i.addEventListener('click', async () => {
-        if (!window.firebase || !firebase.auth) { setSync('Sign-in is still loading. Try again in a moment'); return; }
-        try { await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()); } catch (e) { setSync(e && e.code === 'auth/popup-closed-by-user' ? 'Sign-in was closed before it finished' : 'Sign-in did not work. Try again'); }
-      });
-      b.append(t, i);
-    }
+    const d = $('authD'), m = $('authM'); if (!d) return;
+    [d, m].forEach((b) => { b.classList.toggle('in', !!fbUser); b.setAttribute('aria-label', fbUser ? 'Signed in' : 'Sign in'); });
+    $('authDT').textContent = fbUser ? 'Signed in' : 'Sign in';
+    $('apT').textContent = fbUser ? 'Signed in' : 'Not signed in';
+    $('apP').textContent = fbUser ? 'Your edits save on every device.' : 'Your edits only save on this device right now. Sign in to save them on every device.';
+    $('apB').textContent = fbUser ? 'Sign out' : 'Sign in with Google'; $('apB').className = 'dbtn' + (fbUser ? '' : ' pri');
+    $('authMsg').textContent = syncMsg;
   }
+  function openPop(btn) {
+    const pop = $('authPop'); if (!pop.hidden) { pop.hidden = true; return; }
+    const r = btn.getBoundingClientRect(); pop.hidden = false;
+    pop.style.top = (r.bottom + 8) + 'px'; pop.style.left = Math.max(12, Math.min(r.right - pop.offsetWidth, innerWidth - pop.offsetWidth - 12)) + 'px';
+    $('apB').focus();
+  }
+  ['authD', 'authM'].forEach((id) => { const b = $(id); if (b) b.addEventListener('click', (e) => { e.stopPropagation(); openPop(b); }); });
+  document.addEventListener('click', (e) => { const pop = $('authPop'); if (pop && !pop.hidden && !e.target.closest('#authPop')) pop.hidden = true; });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const pop = $('authPop'); if (pop) pop.hidden = true; } });
+  window.addEventListener('scroll', () => { const pop = $('authPop'); if (pop) pop.hidden = true; }, {passive: true});
+  $('apB').addEventListener('click', async () => {
+    if (!window.firebase || !firebase.auth) { setSync('Sign-in is still loading. Try again in a moment'); return; }
+    if (fbUser) { await firebase.auth().signOut(); return; }
+    try { await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()); $('authPop').hidden = true; } catch (e) { setSync(e && e.code === 'auth/popup-closed-by-user' ? 'Sign-in was closed before it finished' : 'Sign-in did not work. Try again'); }
+  });
   function loadScript(src) { return new Promise((ok, no) => { const sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = no; document.head.append(sc); }); }
   async function initAuth() {
     await loadScript('https://www.gstatic.com/firebasejs/' + FBV + '/firebase-app-compat.js');

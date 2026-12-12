@@ -38,7 +38,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - The × asks "Are you sure you want to remove X from your wantlist?" with No and Yes, remove. No timed undo (Paul said no).
 - Tech, Books, Clothes, Home Things and Bookmarks show labeled sample items until real ones are added. Category pages #/fragrances #/tech #/books #/clothes #/home #/bookmarks are placeholders.
 - Stars, order and removals save in localStorage key pfw-ov AND, when Paul is signed in, to Firestore doc site/ov (one field json with the whole object, plus at). Everyone reads site/ov on load, so visitors see Paul's real top picks.
-- Google sign-in (Firebase Auth, Google provider, compat SDK 10.14.1 from gstatic, loaded only in owner mode). Owner-only bar at the top of Overview shows Signed in or Not signed in with a Sign in with Google button (popup). bohnoswantlist.com is an authorized domain. Web app config is in index.html (public by design).
+- Google sign-in (Firebase Auth, Google provider, compat SDK 10.14.1 from gstatic, loaded only in owner mode). Owner-only sign-in button. On desktop a small pill in the top right of the main area (#authD, gray dot when signed out, green when signed in, orange when a save failed). On phones an icon button next to the hamburger (#authM). Either opens a small popover (#authPop) with Sign in with Google (popup) or Sign out. Paul asked for this instead of a full-width bar. bohnoswantlist.com is an authorized domain. Web app config is in index.html (public by design).
 - Firestore rules add isPaul() (signed in with Paul's Google account, email verified). site/{doc} and items/{id} are public read, Paul-only write. bookmarks/{id} is Paul-only read and write.
 
 ## Owner mode
