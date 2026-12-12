@@ -32,7 +32,20 @@ h1 span{display:block}h1 span+span{margin-top:.04em}
 .lbl,.field>span{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 input{font:inherit;font-size:13px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:7px 10px;outline:none}
 input:focus{border-color:var(--blue)}
-#q{width:210px;max-width:100%}
+#q{width:220px;max-width:100%}
+.srch{display:flex;align-items:center;gap:10px;flex:none;margin-top:2px}
+.tipnote{margin:4px 0 0;font-size:12.5px;color:var(--muted)}
+.lines{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:10px}
+.ln{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:26px}
+.ln .lk{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);flex-basis:100%;line-height:1}
+.pbtn{display:inline-block;text-decoration:none;font-weight:600;font-size:13.5px;border-radius:var(--r);padding:3px 10px;background:var(--blue);color:#0b1a20}
+.pbtn:hover{filter:brightness(1.08)}
+.pbtn.rt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.pbtn.rt:hover{border-color:var(--fg)}
+.was{color:var(--muted);font-size:12.5px}
+.buy.rt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.buy.rt:hover{border-color:var(--fg)}
+@media (max-width:640px){.srch{flex-basis:100%;order:3}.srch input{flex:1}}
 .budget{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}.budget input{width:80px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip,.btn{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
@@ -46,7 +59,7 @@ details.card>summary::-webkit-details-marker{display:none}
 .ht{flex:1;min-width:0}
 .card h2{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(18px,2.6cqi,24px);line-height:1.15;margin:0}
 .ht p{margin:6px 0 0;color:var(--muted);font-size:12.5px}
-#wantlist h2{color:var(--blue)}#details h2{color:var(--orange)}#chartcard h2{color:var(--mustard)}#deals h2{color:var(--green)}#sites h2{color:var(--grey)}
+#wantlist h2{color:var(--blue)}#details h2{color:var(--orange)}#chartcard h2{color:var(--mustard)}#deals h2{color:var(--green)}#sites h2{color:var(--grey)}#retail h2{color:var(--grey)}
 .tg{flex:none;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:var(--r);padding:6px 12px;margin-top:2px;white-space:nowrap}
 summary:hover .tg{border-color:var(--blue);color:var(--blue)}
 .tg .h{display:none}details[open] .tg .h{display:inline}details[open] .tg .s{display:none}
@@ -154,7 +167,6 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   </section>
 
   <section class="filters" aria-label="Filters">
-    <label class="field"><span>Search</span><input type="search" id="q" placeholder="Name or brand"></label>
     <div class="field"><span>Budget</span><div class="budget">$<input type="number" id="min" min="0" max="1000" step="10" value="0" aria-label="Lowest price">to $<input type="number" id="max" min="0" max="1000" step="10" value="1000" aria-label="Highest price"></div></div>
     <div class="field"><span>Show</span>
       <div class="chips" role="group" aria-label="Show">
@@ -164,14 +176,13 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
       </div>
     </div>
     <button type="button" class="btn" id="reset">Reset</button>
-    <p class="fnote">Set a budget to see only what is in stock in that price range.</p>
   </section>
 
   <details class="card" id="wantlist" open>
-    <summary><div class="ht"><h2>Wantlist</h2><p>Most wanted at the top.</p></div>TOGGLE<div class="peek"><div class="peekrow" id="pkWish"></div><span class="pall">Show all</span></div></summary>
+    <summary><div class="ht"><h2>Wantlist</h2><p>Most wanted at the top.</p></div><label class="srch"><span class="lbl">Search</span><input type="search" id="q" placeholder="Name or brand"></label>TOGGLE<div class="peek"><div class="peekrow" id="pkWish"></div><span class="pall">Show all</span></div></summary>
     <div class="body">
       <div class="bar">
-        <span class="lbl">Tap a fragrance to see prices and where to buy</span>
+        <div><span class="lbl">Tap a fragrance to see prices and where to buy</span><p class="tipnote">Discount sites are the way to go. Only pay full retail if the price still feels right.</p></div>
         <label class="sortl lbl">Sort
           <select id="sort" aria-label="Sort the wantlist">
             <option value="want">Most wanted</option><option value="save">Biggest savings</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="az">Name A to Z</option><option value="house">Brand A to Z</option>
@@ -243,6 +254,18 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
       <tbody id="siterows"></tbody>
     </table></div></div>
   </details>
+  <details class="card" id="retail" open>
+    <summary><div class="ht"><h2>Retail sites</h2><p>Full bottles at full price. Used when the discount sites are sold out.</p></div>TOGGLE<div class="peek"><div class="peekrow" id="pkRetail"></div><span class="pall">Show all</span></div></summary>
+    <div class="body"><div class="wrap"><table>
+      <thead><tr>
+        <th class="num" data-t="retail" data-k="rank" data-type="rank">#</th>
+        <th data-t="retail" data-k="name" data-type="text">Site</th>
+        <th data-t="retail" data-k="type" data-type="text">Type</th>
+        <th data-t="retail" data-k="note" data-type="text">Notes</th>
+      </tr></thead>
+      <tbody id="retailrows"></tbody>
+    </table></div></div>
+  </details>
 </main>
 <script>
 (function () {
@@ -255,7 +278,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   const BUDGET_MAX = 1000;
   const NOT_IN_BIGGEST_SAVING = ['blue-sapphire', 'blue-sapphire-supercharged'];
   const st = {filter: 'all', sort: 'want', open: null, q: '', min: 0, max: BUDGET_MAX, tsort: {}};
-  let P = [], S = [];
+  let P = [], S = [], R = [];
 
   const money = (v) => v == null || v === '' ? '—' : '$' + (+v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}).replace(/\.00$/, '');
   const okUrl = (u) => typeof u === 'string' && /^https:\/\//.test(u);
@@ -338,13 +361,19 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
       if (okUrl(r.img)) c.append(img(r.img, null, r.fragrance));
       if (!isOpen) {
         c.append(el('div', 'house', r.house), el('div', 'name', r.fragrance));
-        const f = el('div', 'foot');
+        const lines = el('div', 'lines');
+        const stop = (a) => { a.addEventListener('click', (e) => e.stopPropagation()); a.addEventListener('keydown', (e) => e.stopPropagation()); return a; };
+        const d = el('div', 'ln'); d.append(el('span', 'lk', 'Discount'));
         if (k === 'disc' || k === 'full') {
-          if (okUrl(r.link)) { const a = link(r.link, 'plink' + (k === 'full' ? ' full' : ''), money(r.price)); a.title = 'Buy at ' + r.site; a.addEventListener('click', (e) => e.stopPropagation()); a.addEventListener('keydown', (e) => e.stopPropagation()); f.append(a); }
-          else f.append(el('span', 'pr', money(r.price)));
-          f.append(el('span', 'save', k === 'full' ? 'retail price' : sv > 0 ? 'save ' + money(Math.round(sv)) : ''));
-        } else { f.append(pill(k)); if (+r.retail > 0) f.append(el('span', 'pr', money(r.retail))); }
-        c.append(f);
+          if (okUrl(r.link)) { const a = stop(link(r.link, 'pbtn', money(r.price))); a.title = 'Buy at ' + r.site; d.append(a); }
+          else d.append(el('span', 'name', money(r.price)));
+          if (k === 'full') d.append(el('span', 'was', 'same as retail')); else if (sv > 0) d.append(el('span', 'was', 'save ' + money(Math.round(sv))));
+        } else if (k === 'sold') { d.append(el('span', 'pill bad', 'Sold out'), el('span', 'was', money(r.price))); }
+        else d.append(el('span', 'pill bad', 'Sold out'));
+        const rl = el('div', 'ln'); rl.append(el('span', 'lk', 'Retail'));
+        if (okUrl(r.retailLink) && +r.retail > 0) { const a = stop(link(r.retailLink, 'pbtn rt', money(r.retail))); a.title = 'Buy at ' + (r.retailSite || 'retail'); rl.append(a); }
+        else rl.append(el('span', 'was', +r.retail > 0 ? money(r.retail) : 'Not known'));
+        lines.append(d, rl); c.append(lines);
         c.addEventListener('click', toggle);
         c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
       } else {
@@ -367,6 +396,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
         c.append(pr);
         const acts = el('div', 'acts');
         if (okUrl(r.link)) acts.append(link(r.link, 'buy', (k === 'disc' || k === 'full' ? 'Buy at ' : 'View at ') + r.site + ' ↗'));
+        if (okUrl(r.retailLink)) acts.append(link(r.retailLink, 'buy rt', 'Buy at retail' + (r.retailSite ? ' at ' + r.retailSite : '') + ' ↗'));
         acts.append(el('span', 'xnote', k === 'retail' ? 'Not at a trusted discount site yet.' : (r.status || '') + (r.checked ? ' · checked ' + r.checked : '')));
         c.append(acts);
         const opts = (r.options || []).filter((o) => o && o.site && o.stock === 'ok' && +o.price > 0 && okUrl(o.link)).sort((x, y) => x.price - y.price).slice(0, 5);
@@ -437,28 +467,42 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
     peekImgs('pkDeals', d);
   }
 
+  function siteName(s, r) {
+    const nm = el('div', 'nm');
+    if (r.icon && /^(https:\/\/|data:image\/)/.test(r.icon)) nm.append(img(r.icon, 'fav')); else nm.append(el('span', 'fav empty'));
+    const tx = el('div');
+    if (okUrl(r.url)) { tx.append(link(r.url, null, r.name), el('div', 'sub', r.url.replace(/^https:\/\/(www\.)?/, ''))); } else tx.textContent = r.name;
+    nm.append(tx); s.append(nm);
+  }
+  function peekSites(id, list) {
+    const pk = document.getElementById(id); pk.replaceChildren();
+    list.slice(0, 16).forEach((r) => { if (r.icon && /^(https:\/\/|data:image\/)/.test(r.icon)) pk.append(img(r.icon, 'ico', r.name)); else pk.append(el('span', 'pname', r.name)); });
+  }
+  function renderRetail() {
+    const tb = document.getElementById('retailrows'); tb.replaceChildren();
+    sortBy([...R].sort((a, b) => a.rank - b.rank), 'retail', {rank: (r) => +r.rank}).forEach((r) => {
+      const tr = tb.insertRow();
+      const k = tr.insertCell(); k.className = 'num mono'; k.textContent = r.rank;
+      const s = tr.insertCell(); s.className = 'strong'; siteName(s, r);
+      tr.insertCell().textContent = r.type || '';
+      const n = tr.insertCell(); n.className = 'note'; n.textContent = r.note || '';
+    });
+    peekSites('pkRetail', [...R].sort((a, b) => a.rank - b.rank));
+  }
   function renderSites() {
     const tb = document.getElementById('siterows'); tb.replaceChildren();
     const sorted = sortBy([...S].sort((a, b) => a.rank - b.rank), 'sites', {rank: (r) => +r.rank, core: (r) => (r.core ? 1 : 0)});
     sorted.forEach((r) => {
       const tr = tb.insertRow();
       const k = tr.insertCell(); k.className = 'num mono'; k.textContent = r.rank;
-      const s = tr.insertCell(); s.className = 'strong';
-      const nm = el('div', 'nm');
-      if (r.icon && /^(https:\/\/|data:image\/)/.test(r.icon)) nm.append(img(r.icon, 'fav')); else nm.append(el('span', 'fav empty'));
-      const tx = el('div');
-      if (okUrl(r.url)) { tx.append(link(r.url, null, r.name), el('div', 'sub', r.url.replace(/^https:\/\/(www\.)?/, ''))); } else tx.textContent = r.name;
-      nm.append(tx); s.append(nm);
+      const s = tr.insertCell(); s.className = 'strong'; siteName(s, r);
       tr.insertCell().textContent = r.type || '';
       const c = tr.insertCell(); c.style.color = 'var(--blue)'; c.textContent = r.core ? '✓' : '';
       tr.insertCell().append(el('span', 'pill ' + (r.trust === 'Trusted' ? 'trust' : 'warn'), r.trust || ''));
       tr.insertCell().textContent = r.group || '';
       const n = tr.insertCell(); n.className = 'note'; n.textContent = r.note || '';
     });
-    const pk = document.getElementById('pkSites'); pk.replaceChildren();
-    [...S].sort((a, b) => a.rank - b.rank).slice(0, 16).forEach((r) => {
-      if (r.icon && /^(https:\/\/|data:image\/)/.test(r.icon)) pk.append(img(r.icon, 'ico', r.name)); else pk.append(el('span', 'pname', r.name));
-    });
+    peekSites('pkSites', [...S].sort((a, b) => a.rank - b.rank));
   }
 
   const NS = 'http://www.w3.org/2000/svg';
@@ -498,7 +542,7 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
 
   function renderLists() { renderWish(); renderRows(); }
   function renderAll() {
-    renderStats(); renderLists(); renderDeals(); renderSites(); renderChart();
+    renderStats(); renderLists(); renderDeals(); renderSites(); renderRetail(); renderChart();
     peekImgs('pkWish', [...P].sort(byWant)); peekImgs('pkRows', [...P].sort(byWant));
   }
 
@@ -515,7 +559,9 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   chips.forEach((c) => c.addEventListener('click', () => { st.filter = c.dataset.f; st.open = null; chips.forEach((o) => o.classList.toggle('on', o === c)); renderLists(); }));
   const q = document.getElementById('q'), mn = document.getElementById('min'), mx = document.getElementById('max');
   const clamp = (v, d) => { const n = Math.round(+v); return Number.isFinite(n) ? Math.max(0, Math.min(BUDGET_MAX, n)) : d; };
-  q.addEventListener('input', () => { st.q = q.value; st.open = null; renderLists(); });
+  q.addEventListener('click', (e) => e.preventDefault());
+  q.addEventListener('keyup', (e) => e.preventDefault());
+  q.addEventListener('input', () => { st.q = q.value; st.open = null; document.getElementById('wantlist').open = true; renderLists(); });
   mn.addEventListener('input', () => { st.min = clamp(mn.value, 0); st.open = null; renderLists(); });
   mx.addEventListener('input', () => { st.max = mx.value === '' ? BUDGET_MAX : clamp(mx.value, BUDGET_MAX); st.open = null; renderLists(); });
   document.getElementById('reset').addEventListener('click', () => {
@@ -533,15 +579,15 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
       st.tsort[t] = {k, dir};
       ths.forEach((o) => { if (o.dataset.t === t) o.removeAttribute('aria-sort'); });
       th.setAttribute('aria-sort', dir === 'asc' ? 'ascending' : 'descending');
-      ({rows: renderRows, deals: renderDeals, sites: renderSites})[t]();
+      ({rows: renderRows, deals: renderDeals, sites: renderSites, retail: renderRetail})[t]();
     };
     th.addEventListener('click', go);
     th.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
   let rw; window.addEventListener('resize', () => { clearTimeout(rw); rw = setTimeout(renderChart, 150); });
 
-  Promise.all([fetch('data/prices.json', {cache: 'no-cache'}).then((r) => r.json()), fetch('data/sites.json', {cache: 'no-cache'}).then((r) => r.json())])
-    .then(([p, s]) => { P = p; S = s; renderAll(); })
+  Promise.all([fetch('data/prices.json', {cache: 'no-cache'}).then((r) => r.json()), fetch('data/sites.json', {cache: 'no-cache'}).then((r) => r.json()), fetch('data/retailers.json', {cache: 'no-cache'}).then((r) => r.json())])
+    .then(([p, s, rr]) => { P = p; S = s; R = rr; renderAll(); })
     .catch(() => { document.getElementById('grid').append(el('p', 'mut', 'Prices failed to load. Refresh the page.')); });
 })();
 </script>

@@ -1,0 +1,128 @@
+[
+{
+"id": "s10",
+"name": "Luckyscent",
+"url": "https://www.luckyscent.com",
+"type": "Niche boutique",
+"note": "Retail prices, good for samples",
+"icon": "",
+"rank": 1
+},
+{
+"id": "s13",
+"name": "Twisted Lily",
+"url": "https://twistedlily.com",
+"type": "Niche boutique",
+"note": "Retail prices",
+"icon": "",
+"rank": 2
+},
+{
+"id": "s18",
+"name": "Ministry of Scent",
+"url": "https://ministryofscent.com",
+"type": "Niche boutique",
+"note": "Retail prices, good for samples",
+"icon": "",
+"rank": 3
+},
+{
+"id": "s27",
+"name": "Smallflower",
+"url": "https://www.smallflower.com",
+"type": "Niche boutique",
+"note": "Merz Apothecary, Chicago",
+"icon": "",
+"rank": 4
+},
+{
+"id": "s28",
+"name": "Indigo Perfumery",
+"url": "",
+"type": "Niche boutique",
+"note": "Lakewood, Ohio store. Link not confirmed yet",
+"icon": "",
+"rank": 5
+},
+{
+"id": "s29",
+"name": "Osswald Parfumerie",
+"url": "https://osswaldnyc.com",
+"type": "Niche boutique",
+"note": "Retail prices",
+"icon": "",
+"rank": 6
+},
+{
+"id": "r01",
+"name": "Sephora",
+"url": "https://www.sephora.com",
+"type": "Department store",
+"note": "Designer and some niche",
+"icon": "",
+"rank": 7
+},
+{
+"id": "r02",
+"name": "Nordstrom",
+"url": "https://www.nordstrom.com",
+"type": "Department store",
+"note": "Designer and niche",
+"icon": "",
+"rank": 8
+},
+{
+"id": "r03",
+"name": "Neiman Marcus",
+"url": "https://www.neimanmarcus.com",
+"type": "Department store",
+"note": "Luxury and niche",
+"icon": "",
+"rank": 9
+},
+{
+"id": "r04",
+"name": "Saks Fifth Avenue",
+"url": "https://www.saksfifthavenue.com",
+"type": "Department store",
+"note": "Luxury and niche",
+"icon": "",
+"rank": 10
+},
+{
+"id": "r05",
+"name": "Bergdorf Goodman",
+"url": "https://www.bergdorfgoodman.com",
+"type": "Department store",
+"note": "Luxury and niche",
+"icon": "",
+"rank": 11
+},
+{
+"id": "r06",
+"name": "Bloomingdale's",
+"url": "https://www.bloomingdales.com",
+"type": "Department store",
+"note": "Designer and niche",
+"icon": "",
+"rank": 12
+},
+{
+"id": "r07",
+"name": "Macy's",
+"url": "https://www.macys.com",
+"type": "Department store",
+"note": "Mostly designer",
+"icon": "",
+"rank": 13
+},
+{
+"id": "r08",
+"name": "Ulta Beauty",
+"url": "https://www.ulta.com",
+"type": "Beauty store",
+"note": "Mostly designer",
+"icon": "",
+"rank": 14
+}
+]
