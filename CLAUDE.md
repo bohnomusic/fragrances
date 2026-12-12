@@ -1,0 +1,74 @@
+# Bohno's Wantlist (bohnoswantlist.com)
+
+Paul's personal wantlist website. It started as a fragrance price tracker and is becoming a site for everything Paul wants. This file is the handoff for Claude Code. Read it fully before doing anything.
+
+Note: this project is public on GitHub and GitHub Pages serves this file too. Never put passwords, keys, tokens, emails or account details in it.
+
+## How Paul wants to work (follow every time)
+- One step at a time. Give only the info for the current step, then wait. Tell him clearly when a task is done.
+- Ask for his approval before big changes, and end replies with a question when something needs his approval.
+- He is very visual. Show a working version he can look at rather than only describing it.
+- Be very specific. Say a thing's name plus what kind of thing it is, and spell out every item when giving a count.
+- Never use em dashes. No colons or semicolons in copy written for the site.
+- Design rule from Paul. No decorative or random shapes, ever. Clean lines, clear ideas.
+- Only checked links. Never guess a URL. US sites only.
+- Paul is fine with the live site being tested on and breaking for a bit (nobody really uses it yet).
+
+## Where it lives
+- Live site https://bohnoswantlist.com on GitHub Pages (custom domain, Enforce HTTPS on). The old https://bohnomusic.github.io/fragrances/ forwards to it.
+- GitHub project bohnomusic/fragrances. Push to main. Pages deploys in about 1 minute. Paul may need Cmd+Shift+R after that. Add ?v=<time> to the address to skip the cache.
+- Commit as bohnomusic <bohnomusic@users.noreply.github.com>.
+- Domain is at Porkbun (renews 2027-12-12). DNS has A records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153 on the root and a CNAME from www to bohnomusic.github.io. The same Porkbun account holds bohnodesign.com. Never touch bohnodesign.com.
+- Test locally with `python3 -m http.server` in this folder, then open http://localhost:8000/?owner=on to see owner mode.
+
+## Files
+- index.html is the whole site (plain JavaScript, one file, no build step).
+- CNAME, .nojekyll, assets/paul.jpg.
+- data/prices.json (80 fragrances), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
+
+## What is live now (Dec 12 2026)
+- Header "Bohno's Wantlist".
+- Sidebar Overview, Fragrances, Tech (includes music gear), Books, Clothes, Home Things, Bookmarks (Bookmarks shows only in owner mode).
+- Fragrances has a pull-down with Wantlist, Best deals, Details, Discount vs retail, Discount sites, Retail sites, Bought for me, Already own.
+- Sidebar click behavior (Option C). Clicking a category name opens its landing page AND opens its pull-down. The small arrow (.garr) only opens or closes the pull-down (.gsub).
+- Sidebar labels "Fragrances at a glance" and "Biggest fragrance saving".
+- Overview (#/overview) is the start page. Order is Top picks, Recently added, one row per category, Your stats (owner only).
+- Top picks are exactly 8, picked with a star. Starring a 9th opens "Top picks are full" with the 8 current picks and a Replace button on each. Paul drags the 8 into his own order.
+- Edit mode works like Fragrantica's cog wheel. Owner-only cog on each section turns Bohno blue. Items get a star, a red ×, and can be dragged (pointer events, press and hold on iPhone, cards set draggable=false). Top picks edit mode has the star only, no ×.
+- The × asks "Are you sure you want to remove X from your wantlist?" with No and Yes, remove. No timed undo (Paul said no).
+- Tech, Books, Clothes, Home Things and Bookmarks show labeled sample items until real ones are added. Category pages #/fragrances #/tech #/books #/clothes #/home #/bookmarks are placeholders.
+- Stars, order and removals save ONLY in that browser's localStorage key pfw-ov for now.
+
+## Owner mode
+- https://bohnoswantlist.com/?owner=on sets localStorage pfw-owner. ?owner=off clears it. It is ON in Paul's laptop Chrome and on his iPhone.
+- Owner mode hides unrevealed Bought marks and the I bought this box (surprise mode), and shows the cogs, Your stats and Bookmarks. Visitors get body.visitor, which hides those.
+- Only ever share https://bohnoswantlist.com without ?owner=on.
+
+## Bought feature (Firebase)
+- Firebase project paul-fragrance-wantlist (free Spark plan, Firestore Standard, nam5 US), owned by Paul's bohnomusic Google account.
+- The site uses the Firestore REST API, no SDK and no API key. bought/{id} holds {at server time, name optional, max 40 chars} and is public read. undo/{id} holds {k secret, used} and is never readable. Mark is a batch that creates bought and sets undo. Undo needs the same key, within 24 hours, from the same device (key in localStorage pfw-undo-<id>). Rules were tested (double mark and wrong key are blocked). Item ids are lowercase letters, numbers and hyphens, so new ids like tech-xyz already work.
+- Reveal after 30 days. Visitors see marked items greyed with a green BOUGHT pill at the bottom of the wantlist, removed from deals, details, chart and counts. After 30 days they move to Bought for me with the giver's name.
+- Honor system. Paul won't peek in Firebase.
+
+## Decided, not built yet (build in this order)
+1. Google sign-in for Paul only, with Firestore saving (Option A, recommended, confirm with Paul first). Stars, order, removals and new items save to Firestore so they match on every device and visitors see Paul's real top picks. Firestore rules must let only Paul's Google account write. Without sign-in there is no safe way to save.
+2. Chrome extension (built from scratch, ours). On a product page it grabs name, photo, price and link. Paul picks a category or Bookmarks. Paul loads it unpacked in Chrome.
+3. iPhone Share Sheet shortcut named "Add to Wantlist" (Apple Shortcuts app, Show in Share Sheet on). Sends the shared link to a Bookmarks inbox tagged "needs details" and shows "Added to Bookmarks". Paul installs it once from an iCloud link. TikTok hides the iPhone Share Sheet behind More in its own share panel, fallback is Copy link then run the shortcut. Test in TikTok and Safari. The shortcut carries a key that can only add to the inbox. Sorting the inbox happens in a chat with Claude.
+4. One time imports. Everything in Paul's GiftHero lists (then he leaves GiftHero, no public GiftHero API was found), his TikTok saved collection (test whether it can be read) and his bookmarks.
+5. Real category pages and item detail pages for non-fragrance items. No condition labels or sub-categories. Each item opens to the sites to buy it, split into two groups, Deals and Retail. Fragrances stay as they are (trusted discounters first). Clothes are almost always discount sites (Depop is just another link).
+6. Price checking for every category wherever cheaper ways exist (for example https://www.thriftbooks.com/ for books, used is fine for older novels, not for design books).
+- Bookmarks is for things Paul might want someday. Owner only. One button moves an item from Bookmarks into a real category.
+
+## Still open (ask Paul)
+- Does the I bought this button and 30 day surprise reveal apply to non-fragrance items?
+- Which sub-pages do Tech, Books, Clothes and Home Things get?
+- Does dragging fragrances on Overview become the Most wanted order (the want field)?
+
+## Fragrance data notes
+- prices.json fields: id, want, onlist, fragrance, house, size, site, price, retail, bottle, status, stock (ok, warn = not confirmed, bad), checked, link, note, fid, img (https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.FID.webp), options, retailSite, retailLink.
+- Haltane and Ingenious Ginger were removed because Paul owns them.
+- Stock checking uses Shopify /search/suggest.json and /products/HANDLE.js per variant, and JSON-LD on other sites. Strict matching (brand, size within 8%, no clones, samples or used, testers only with cap). FragranceNet rate-limits fast requests (429). MaxAroma blocks scripts (403).
+- Fragrance to-dos. A slow pass on Jomashop, FragranceX, Perfume.com and FragranceNet for fragrances short of listings. Retail links for fragrances sold out at discounters. Refresh data/owned.json after Paul updates Fragrantica (https://www.fragrantica.com/@bohno#wardrobe, shelf id wardrobe-shelf-have).
+
+## Design
+Dark. Bohno colors blue #5DB1D1, orange #F0531C, mustard #F2B33D, green #5BBF7E. Archivo Expanded caps headlines, Poppins body, mono labels. Skeuomorphic glass cards. Hover is outline only.
