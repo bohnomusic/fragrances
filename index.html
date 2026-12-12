@@ -110,6 +110,10 @@ select option{background:#18181c;color:var(--fg)}
 .lv{display:flex;align-items:center;gap:8px;white-space:nowrap;min-height:26px}
 .pbtn{display:inline-block;text-decoration:none;font-weight:600;font-size:13.5px;border-radius:9px;padding:3px 10px;background:var(--bluegrad);color:#08161c;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(93,177,209,.25)}
 .pbtn:hover{filter:brightness(1.08)}
+.owngrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.owngrid .card .stage{height:150px}
+.owngrid .card .fname{font-size:14px}
+.ownk{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:auto;padding-top:12px}
 .pblue{color:var(--blue);font-weight:600;font-size:13.5px}
 .was{color:var(--muted);font-size:13.5px}
 .pill{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;line-height:1.4;padding:3px 8px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
@@ -243,6 +247,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       <a href="#/compare" data-p="compare"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Discount vs retail</a>
       <a href="#/sites" data-p="sites"><svg viewBox="0 0 24 24"><path d="M4 10h16l-1.5-5h-13z"/><path d="M5 10v9h14v-9M10 19v-5h4v5"/></svg>Discount sites<span class="cnt" id="cSites"></span></a>
       <a href="#/retail" data-p="retail"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>Retail sites<span class="cnt" id="cRetail"></span></a>
+      <a href="#/owned" data-p="owned"><svg viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/></svg>Already own<span class="cnt" id="cOwned"></span></a>
     </nav>
     <div class="navk mono">At a glance</div>
     <div class="glance">
@@ -342,6 +347,14 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         <tbody id="siterows"></tbody></table></div></div>
     </section>
 
+    <section class="page" id="p-owned" hidden>
+      <div class="phead">
+        <div><h1>Already own</h1><p>Bottles Paul already has. Please skip these when picking a gift.</p></div>
+        <label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="oq" placeholder="Search name or brand" aria-label="Search owned"></label>
+      </div>
+      <div class="grid owngrid" id="ogrid"></div>
+    </section>
+
     <section class="page" id="p-retail" hidden>
       <div class="phead"><div><h1>Retail sites</h1><p>Full bottles at full price. For when the discount sites are sold out.</p></div></div>
       <div class="tpanel glass"><div class="wrap"><table>
@@ -354,7 +367,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 (function () {
   const BUDGET_MAX = 1000, NO_BIGGEST = ['blue-sapphire', 'blue-sapphire-supercharged'];
   const st = {filter: 'all', sort: 'want', q: '', min: 0, max: BUDGET_MAX, tsort: {}, cq: '', csort: 'az', cf: 'all'};
-  let P = [], S = [], R = [], SICON = {};
+  let P = [], S = [], R = [], O = [], SICON = {};
   const $ = (id) => document.getElementById(id);
   const money = (v) => v == null || v === '' ? '—' : '$' + (+v).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}).replace(/\.00$/, '');
   const okUrl = (u) => typeof u === 'string' && /^https:\/\//.test(u);
@@ -547,11 +560,23 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     box.append(svg, tip);
   }
 
+  function renderOwned() {
+    const g = $('ogrid'), q = ($('oq').value || '').trim().toLowerCase(); g.replaceChildren();
+    const rows = O.filter((o) => !q || (o.fragrance + ' ' + o.house).toLowerCase().includes(q)).sort((a, b) => a.house.localeCompare(b.house) || a.fragrance.localeCompare(b.fragrance));
+    if (!rows.length) { g.append(el('p', 'empty', 'Nothing matches.')); return; }
+    rows.forEach((o) => {
+      const c = ext(okUrl(o.link) ? o.link : '#', 'card glass hov');
+      const s = el('div', 'stage'); if (okUrl(o.img)) s.append(img(o.img, null, o.fragrance));
+      c.append(s, el('div', 'house', o.house), el('div', 'fname', o.fragrance), el('div', 'ownk', 'View on Fragrantica'));
+      g.append(c);
+    });
+  }
+
   function route() {
     const h = location.hash.replace(/^#\/?/, '') || 'wantlist';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' ? 'detail' : parts[0];
-    const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail'].includes(page) ? page : 'wantlist';
+    const pg = ['wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned'].includes(page) ? page : 'wantlist';
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg)));
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
@@ -572,6 +597,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   mn.addEventListener('input', () => { if (+mn.value > +mx.value - 50) mn.value = +mx.value - 50; st.min = +mn.value; drawRange(); renderGrid(); });
   mx.addEventListener('input', () => { if (+mx.value < +mn.value + 50) mx.value = +mn.value + 50; st.max = +mx.value; drawRange(); renderGrid(); });
   drawRange();
+  $('oq').addEventListener('input', renderOwned);
   $('cq').addEventListener('input', (e) => { st.cq = e.target.value; renderChart(); });
   $('csort').addEventListener('change', (e) => { st.csort = e.target.value; renderChart(); });
   const cchips = document.querySelectorAll('#cchips .chip');
@@ -597,9 +623,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   window.addEventListener('hashchange', route);
 
   const get = (u) => fetch(u, {cache: 'no-cache'}).then((r) => r.json());
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json')]).then(([p, s, rr]) => {
-    P = p; S = s; R = rr; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
-    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); route();
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => [])]).then(([p, s, rr, oo]) => {
+    P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
+    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); route();
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
 </script>
