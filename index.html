@@ -36,8 +36,8 @@ button{font:inherit;color:inherit}
 .side{position:sticky;top:18px;height:calc(100vh - 36px);display:flex;flex-direction:column;padding:20px 16px;border-radius:22px;overflow:auto;scrollbar-width:none}
 .brand{display:flex;align-items:center;gap:12px;padding:2px 6px 18px;text-decoration:none}
 .brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.08),0 4px 12px rgba(0,0,0,.5)}
-.brand b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:13px;line-height:1.15;letter-spacing:.01em}
-.brand b span{color:var(--blue)}
+.brand b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:12px;line-height:1.2;letter-spacing:.01em;white-space:nowrap}
+.brand b span{display:block;color:var(--blue);font-size:15px}
 .navk{padding:14px 10px 8px}
 .nav{display:flex;flex-direction:column;gap:3px}
 .nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;text-decoration:none;color:#cfcfd4;font-size:14px;transition:background .15s,color .15s}
@@ -135,7 +135,7 @@ select{font:inherit;font-size:13px;color:var(--fg);background:rgba(0,0,0,.3);bor
 @keyframes floor{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.85);opacity:.7}}
 @media (prefers-reduced-motion:reduce){.showcase img,.showcase .floor{animation:none}}
 .bigstat{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:18px;flex-wrap:wrap}
-.bigstat .num{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:clamp(40px,5vw,62px);line-height:.95}
+.bigstat .num{text-align:left;font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:clamp(40px,5vw,62px);line-height:.95}
 .bigstat .num.ok{color:var(--blue)}
 .bigstat .num small{font-family:var(--body);font-weight:400;font-size:15px;color:var(--muted);margin-left:10px;letter-spacing:0}
 .bigstat .lbl{margin-top:10px;color:var(--muted);font-size:13.5px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
