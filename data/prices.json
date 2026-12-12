@@ -94,17 +94,36 @@
 "fragrance": "Carlisle",
 "house": "Parfums de Marly",
 "size": "125 ml",
-"site": "Venba Fragrance",
-"price": 219.99,
+"site": "Olfactory Factory LLC",
+"price": 229.99,
 "retail": 460,
 "bottle": "Boxed",
-"status": "125 ml sold out",
-"stock": "bad",
+"status": "In stock",
+"stock": "ok",
 "checked": "Dec 12",
-"link": "https://www.venbafragrance.com/products/parfums-de-marly-carlisle-edp-new-packaging",
-"note": "Venba 125 ml confirmed sold out Dec 12. eDiscountPerfumes $223.99 and Olfactory Factory LLC $219 not yet re-checked",
+"link": "https://www.olfactoryfactoryllc.com/products/parfums-de-marly-carlisle",
+"note": "Venba 125 ml sold out. Olfactory Factory LLC tester with cap $219 sold out",
 "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.33514.webp",
-"options": [],
+"options": [
+{
+"site": "AuraFragrance",
+"price": 229.99,
+"size": "125 ml",
+"bottle": "Boxed",
+"stock": "ok",
+"link": "https://www.aurafragrance.com/products/carlisle-parfums-de-marly-unisex-edp",
+"status": "In stock"
+},
+{
+"site": "FragranceNet",
+"price": 313.19,
+"size": "125 ml",
+"bottle": "Boxed, price with coupon",
+"stock": "ok",
+"link": "https://www.fragrancenet.com/fragrances/parfums-de-marly/parfums-de-marly-carlisle/eau-de-parfum",
+"status": "In stock"
+}
+],
 "retailSite": "",
 "retailLink": "",
 "fid": 33514

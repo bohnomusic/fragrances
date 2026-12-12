@@ -46,7 +46,25 @@ input:focus{border-color:var(--blue)}
 .buy.rt{background:transparent;color:var(--fg);border:1px solid var(--line)}
 .buy.rt:hover{border-color:var(--fg)}
 @media (max-width:640px){.srch{flex-basis:100%;order:3}.srch input{flex:1}}
-.budget{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}.budget input{width:80px}
+.range{position:relative;width:min(380px,80vw);height:70px;margin-top:2px}
+.rtrack{position:absolute;left:9px;right:9px;top:34px;height:4px;border-radius:2px;background:var(--line)}
+.rfill{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:2px}
+.range input[type=range]{position:absolute;left:0;right:0;top:27px;width:100%;margin:0;height:18px;background:transparent;-webkit-appearance:none;appearance:none;pointer-events:none;padding:0;border:0}
+.range input[type=range]::-webkit-slider-runnable-track{background:transparent;height:18px}
+.range input[type=range]::-moz-range-track{background:transparent}
+.range input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);cursor:grab}
+.range input[type=range]::-moz-range-thumb{pointer-events:auto;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);cursor:grab}
+.range input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 35%,transparent)}
+.rv{position:absolute;top:0;transform:translateX(-50%);font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--blue);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 7px;white-space:nowrap}
+.rticks{position:absolute;left:9px;right:9px;top:50px;display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;color:var(--muted)}
+.rticks span{width:0;display:flex;justify-content:center}
+.scroll,.wrap{scrollbar-width:thin;scrollbar-color:var(--blue) var(--line)}
+.scroll::-webkit-scrollbar,.wrap::-webkit-scrollbar{width:8px;height:8px}
+.scroll::-webkit-scrollbar-track,.wrap::-webkit-scrollbar-track{background:var(--line);border-radius:4px}
+.scroll::-webkit-scrollbar-thumb,.wrap::-webkit-scrollbar-thumb{background:var(--blue);border-radius:4px}
+.scroll::-webkit-scrollbar-corner,.wrap::-webkit-scrollbar-corner{background:transparent}
+.more{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:transparent;border:0;width:100%;cursor:pointer}
+.more[hidden]{display:none}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip,.btn{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
 .btn{border-radius:var(--r)}
@@ -167,7 +185,13 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
   </section>
 
   <section class="filters" aria-label="Filters">
-    <div class="field"><span>Budget</span><div class="budget">$<input type="number" id="min" min="0" max="1000" step="10" value="0" aria-label="Lowest price">to $<input type="number" id="max" min="0" max="1000" step="10" value="1000" aria-label="Highest price"></div></div>
+    <div class="field"><span>Budget</span><div class="range" id="budget">
+      <div class="rtrack"><div class="rfill" id="rfill"></div></div>
+      <input type="range" id="min" min="0" max="1000" step="10" value="0" aria-label="Lowest price">
+      <input type="range" id="max" min="0" max="1000" step="10" value="1000" aria-label="Highest price">
+      <output class="rv" id="minv">$0</output><output class="rv" id="maxv">$1,000+</output>
+      <div class="rticks"><span>$0</span><span>$250</span><span>$500</span><span>$750</span><span>$1K+</span></div>
+    </div></div>
     <div class="field"><span>Show</span>
       <div class="chips" role="group" aria-label="Show">
         <button type="button" class="chip on" data-f="all">All</button>
@@ -540,9 +564,22 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
     box.append(svg, tip);
   }
 
-  function renderLists() { renderWish(); renderRows(); }
+  function hints() {
+    document.querySelectorAll('.scroll,.wrap').forEach((s) => {
+      let m = s.nextElementSibling;
+      if (!m || !m.classList.contains('more')) {
+        m = el('button', 'more'); m.type = 'button';
+        m.innerHTML = 'Scroll for more<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
+        m.addEventListener('click', () => s.scrollBy({top: s.clientHeight * 0.8, behavior: 'smooth'}));
+        s.after(m); s.addEventListener('scroll', () => upd(s, m), {passive: true});
+      }
+      upd(s, m);
+    });
+    function upd(s, m) { m.hidden = s.scrollHeight - s.clientHeight - s.scrollTop < 8; }
+  }
+  function renderLists() { renderWish(); renderRows(); hints(); }
   function renderAll() {
-    renderStats(); renderLists(); renderDeals(); renderSites(); renderRetail(); renderChart();
+    renderStats(); renderLists(); renderDeals(); renderSites(); renderRetail(); renderChart(); hints();
     peekImgs('pkWish', [...P].sort(byWant)); peekImgs('pkRows', [...P].sort(byWant));
   }
 
@@ -553,19 +590,30 @@ td a{color:var(--blue);text-decoration:none}td a:hover{text-decoration:underline
     d.addEventListener('toggle', () => {
       try { localStorage.setItem(KEY, JSON.stringify([...document.querySelectorAll('details.card')].filter((c) => !c.open).map((c) => c.id))); } catch (e) {}
       if (d.id === 'chartcard' && d.open) renderChart();
+      if (d.open) hints();
     });
   });
   const chips = document.querySelectorAll('.chip');
   chips.forEach((c) => c.addEventListener('click', () => { st.filter = c.dataset.f; st.open = null; chips.forEach((o) => o.classList.toggle('on', o === c)); renderLists(); }));
   const q = document.getElementById('q'), mn = document.getElementById('min'), mx = document.getElementById('max');
+  function drawRange() {
+    const a = +mn.value, b = +mx.value, pa = a / BUDGET_MAX, pb = b / BUDGET_MAX;
+    const f = document.getElementById('rfill'); f.style.left = (pa * 100) + '%'; f.style.right = ((1 - pb) * 100) + '%';
+    const pos = (p) => 'calc(' + (p * 100) + '% + ' + (9 - p * 18) + 'px)';
+    const va = document.getElementById('minv'), vb = document.getElementById('maxv');
+    va.textContent = '$' + a.toLocaleString('en-US'); vb.textContent = '$' + b.toLocaleString('en-US') + (b >= BUDGET_MAX ? '+' : '');
+    va.style.left = pos(pa); vb.style.left = pos(pb);
+    mn.style.zIndex = a > BUDGET_MAX - 60 ? 3 : 1;
+  }
   const clamp = (v, d) => { const n = Math.round(+v); return Number.isFinite(n) ? Math.max(0, Math.min(BUDGET_MAX, n)) : d; };
   q.addEventListener('click', (e) => e.preventDefault());
   q.addEventListener('keyup', (e) => e.preventDefault());
   q.addEventListener('input', () => { st.q = q.value; st.open = null; document.getElementById('wantlist').open = true; renderLists(); });
-  mn.addEventListener('input', () => { st.min = clamp(mn.value, 0); st.open = null; renderLists(); });
-  mx.addEventListener('input', () => { st.max = mx.value === '' ? BUDGET_MAX : clamp(mx.value, BUDGET_MAX); st.open = null; renderLists(); });
+  mn.addEventListener('input', () => { if (+mn.value > +mx.value - 20) mn.value = +mx.value - 20; st.min = clamp(mn.value, 0); st.open = null; drawRange(); renderLists(); });
+  mx.addEventListener('input', () => { if (+mx.value < +mn.value + 20) mx.value = +mn.value + 20; st.max = clamp(mx.value, BUDGET_MAX); st.open = null; drawRange(); renderLists(); });
+  drawRange();
   document.getElementById('reset').addEventListener('click', () => {
-    Object.assign(st, {q: '', min: 0, max: BUDGET_MAX, filter: 'all', open: null}); q.value = ''; mn.value = 0; mx.value = BUDGET_MAX;
+    Object.assign(st, {q: '', min: 0, max: BUDGET_MAX, filter: 'all', open: null}); q.value = ''; mn.value = 0; mx.value = BUDGET_MAX; drawRange();
     chips.forEach((o) => o.classList.toggle('on', o.dataset.f === 'all')); renderLists();
   });
   document.getElementById('sort').addEventListener('change', (e) => { st.sort = e.target.value; renderWish(); });
