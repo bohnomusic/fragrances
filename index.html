@@ -623,7 +623,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
 
     <section class="page" id="p-deals" hidden>
-      <div class="phead"><div><h1>Best deals</h1><p>The 10 biggest savings you can buy right now, in stock below retail.</p></div></div>
+      <div class="phead"><div><h1>Best deals</h1><p>The 20 biggest savings you can buy right now, in stock below retail.</p></div></div>
       <div class="deals" id="deals"></div>
     </section>
 
@@ -768,7 +768,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const A = live(), disc = A.filter((r) => kind(r) === 'disc'), un = A.filter((r) => kind(r) === 'unconf');
     $('cWant').textContent = listP().length; $('cBought').textContent = boughtForMe().length || ''; $('cSites').textContent = S.length; $('cRetail').textContent = R.length;
     $('gIn').textContent = disc.length; $('gUn').textContent = un.length; $('gOut').textContent = A.length - disc.length - un.length;
-    $('cDeals').textContent = Math.min(10, disc.filter((r) => +r.retail > 0).length);
+    $('cDeals').textContent = Math.min(20, disc.filter((r) => +r.retail > 0).length);
     const best = disc.filter((r) => +r.retail > 0 && !NO_BIGGEST.includes(r.id)).sort((a, b) => saving(b) - saving(a))[0];
     if (best) { $('sAmt').textContent = money(Math.round(saving(best))); $('sOn').textContent = 'off ' + best.fragrance; $('saveCard').href = '#/f/' + best.id; $('sImg').replaceChildren(okUrl(best.img) ? img(best.img, null, best.fragrance) : ''); }
     const ds = [...new Set(P.map((r) => r.checked).filter((d) => /^\w{3} \d+$/.test(d || '')))].sort();
@@ -999,7 +999,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     });
   }
 
-  function dealList() { return live().filter((r) => kind(r) === 'disc' && +r.retail > 0).map((r) => ({...r, save: saving(r), pct: Math.round(saving(r) / r.retail * 100)})).sort((a, b) => b.save - a.save).slice(0, 10); }
+  function dealList() { return live().filter((r) => kind(r) === 'disc' && +r.retail > 0).map((r) => ({...r, save: saving(r), pct: Math.round(saving(r) / r.retail * 100)})).sort((a, b) => b.save - a.save).slice(0, 20); }
   function renderDeals() {
     const box = $('deals'); box.replaceChildren();
     const d = dealList(), max = Math.max(...d.map((x) => x.pct), 1);
@@ -1399,7 +1399,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const byFid = Object.fromEntries(items().filter((x) => x.fid).map((x) => [x.fid, x]));
     const drow = el('div', 'orow ten');
     let dn = 0; deals.slice(0, 10).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {rank: ++dn, deal: {save: saving(r), retail: +r.retail, pct: Math.round(saving(r) / r.retail * 100)}})); });
-    drow.append(seeAllTile('#/deals', Math.min(10, deals.length)));
+    drow.append(seeAllTile('#/deals', Math.min(20, deals.length)));
     host.append(section('fh-deals', 'Best deals', null, '#/deals', drow, true, 'Star up to 8 top picks.'));
     const ex = el('div', 'explore');
     [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic], n) => { const a = el('a', 'xt glass hov ' + ['c-blue', 'c-green', 'c-mustard', 'c-orange', 'c-blue', 'c-green'][n]); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); const tb = el('span', 'xb'); tb.append(el('b', null, t), el('span', null, d)); a.append(i, tb); ex.append(a); });
