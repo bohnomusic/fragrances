@@ -815,7 +815,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (r.about) ab.append(el('p', null, r.about));
     if (Array.isArray(r.accords) && r.accords.length) { const a = el('div', 'acc'); r.accords.forEach((x) => a.append(el('span', null, x))); ab.append(a); }
     if (links.childNodes.length) ab.append(links);
-    const N = r.notes || {}, tiers = [['top', 'Top notes'], ['mid', 'Heart notes'], ['base', 'Base notes']].filter(([k]) => Array.isArray(N[k]) && N[k].length);
+    const N = r.notes || {}, tiers = [['top', 'Top notes'], ['mid', 'Heart notes'], ['base', 'Base notes'], ['all', 'Notes']].filter(([k]) => Array.isArray(N[k]) && N[k].length);
     if (!r.about && !tiers.length && !links.childNodes.length) return;
     host.append(ab);
     if (tiers.length) {

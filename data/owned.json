@@ -55,7 +55,60 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Creed/wild-vetiver",
+    "accords": [
+      "Green",
+      "Floral",
+      "Fresh",
+      "Citrus",
+      "Fruity"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Pink pepper",
+          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
+        },
+        {
+          "n": "Nepalese sichuan pepper",
+          "img": "https://media.parfumo.com/notes_png/72/72_3ae82440d4f760189519c49ce4cc3012afb613a0_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Blackcurrant bud",
+          "img": "https://media.parfumo.com/notes_png/e6/e6_8073e8ffbb3d3251b6eb5f9ff6ea27b761aec0e1_1200.png"
+        },
+        {
+          "n": "Geranium",
+          "img": "https://media.parfumo.com/notes_png/0b/0b_52ac66c87ceef9014846e5d3c56ef248d76e45c4_1200.png"
+        },
+        {
+          "n": "Rosa centifolia",
+          "img": "https://media.parfumo.com/notes_png/b8/b8_16d4abd9946b10f81fb37ff5114d8985e0d014ae_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Amberwood",
+          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        }
+      ]
+    },
+    "about": "Bright and green from the first spray. Bergamot and two kinds of pepper give it a cool, tingly start, then a soft rose with geranium and blackcurrant bud takes over. Vetiver sits underneath with cedar and amberwood, so it dries down clean and a little earthy instead of heavy. An easy daytime scent for spring and summer, polished enough for the office."
   },
   {
     "fid": 81895,
@@ -167,7 +220,72 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/ingenious-ginger",
+    "accords": [
+      "Citrus",
+      "Fresh",
+      "Sweet",
+      "Fruity",
+      "Spicy"
+    ],
+    "notes": {
+      "all": [
+        {
+          "n": "Australian ginger flower",
+          "img": "https://media.parfumo.com/notes_png/94/94_b734185f8ef7944bd65eb45cd08f4acdd97bb1be_1200.png"
+        },
+        {
+          "n": "Brazilian mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Italian lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        },
+        {
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Amber",
+          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
+        },
+        {
+          "n": "Australian sandalwood",
+          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
+        },
+        {
+          "n": "Cashmeran",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Italian bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Chinese magnolia",
+          "img": "https://media.parfumo.com/notes_png/54/54_ce15011b176991acc30eec5bbde76a8d3c0752ac_1200.png"
+        },
+        {
+          "n": "Indonesian patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Jasmine",
+          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+        },
+        {
+          "n": "Rose",
+          "img": "https://media.parfumo.com/notes_png/79/79_fe1a4e5d21f0bbfd4c20b78bc2f3ccbe5cf38b59_1200.png"
+        }
+      ]
+    },
+    "about": "Zesty ginger flower, mandarin and lemon give it a bright, sparkling start. Magnolia, jasmine and rose keep the heart light. Sandalwood, amber and vanilla make the finish warm and smooth. A cheerful scent for spring and summer."
   },
   {
     "fid": 67370,
@@ -189,7 +307,48 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/imagination",
+    "accords": [
+      "Fresh",
+      "Citrus",
+      "Aquatic",
+      "Green",
+      "Spicy"
+    ],
+    "notes": {
+      "all": [
+        {
+          "n": "Chinese black tea CO2",
+          "img": "https://media.parfumo.com/notes_png/c7/c7_59dcc490b0fa344935dae19eae8b058c21705857_1200.png"
+        },
+        {
+          "n": "Calabrian bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Ambrox",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Nigerian ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Ceylonese cinnamon",
+          "img": "https://media.parfumo.com/notes_png/30/30_f70ab2e7b86ea3671e8088aeb933462918bc58b8_1200.png"
+        },
+        {
+          "n": "Sicilian cedar",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_0c859edc14648ab5d70d47699582f2c8e9479c6b_1200.png"
+        },
+        {
+          "n": "Tunisian neroli",
+          "img": "https://media.parfumo.com/notes_png/77/77_b9e4b4fbf9f4b0465347763a7ff981dd3d336094_1200.png"
+        }
+      ]
+    },
+    "about": "Bright bergamot and neroli open with a sparkling freshness. Ginger and cinnamon add a light spice over black tea. A clean, airy amber woods base keeps it refined. A polished everyday scent for warm weather."
   },
   {
     "fid": 103038,
@@ -211,7 +370,60 @@
           "status": "In stock"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/pernoire/anelo",
+    "accords": [
+      "Fruity",
+      "Citrus",
+      "Fresh",
+      "Sweet",
+      "Creamy"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Pineapple",
+          "img": "https://media.parfumo.com/notes_png/21/21_c8b2e7a88752251d10a5ada6a0626047683a6409_1200.png"
+        },
+        {
+          "n": "Honey pomelo",
+          "img": "https://media.parfumo.com/notes_png/76/76_172ddae675aecac78123a12851214b7aefa861b1_1200.png"
+        },
+        {
+          "n": "Mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Mango",
+          "img": "https://media.parfumo.com/notes_png/28/28_b5e5ea203a29ba00b81c6354585f4f6a94547e3c_1200.png"
+        },
+        {
+          "n": "Magnolia",
+          "img": "https://media.parfumo.com/notes_png/54/54_ce15011b176991acc30eec5bbde76a8d3c0752ac_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Amber",
+          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "about": "Juicy pineapple, pomelo and mandarin open with a tropical burst. Ginger, mango and magnolia keep the heart bright and creamy. Amber, patchouli and vetiver ground it with a smooth finish. A fun summer scent."
   },
   {
     "fid": 103313,
@@ -278,7 +490,64 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Sospiro/il-padrino",
+    "accords": [
+      "Sweet",
+      "Fruity",
+      "Gourmand",
+      "Spicy",
+      "Oriental"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Amaretto",
+          "img": "https://media.parfumo.com/notes_png/fa/fa_a3a524fd930ac7253da0abd8264848d177a272fc_1200.png"
+        },
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Rum",
+          "img": "https://media.parfumo.com/notes_png/99/99_e48e940365ea083ce9211a744f8be1948e1532a7_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Amber",
+          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
+        },
+        {
+          "n": "Patchouli blossom",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Labdanum",
+          "img": "https://media.parfumo.com/notes_png/49/49_949420811e29a78d43a822cb76daa0cfb9b2c668_1200.png"
+        },
+        {
+          "n": "Siam benzoin",
+          "img": "https://media.parfumo.com/notes_png/14/14_08a482d3f932d40a6b057ec6bcb0aaae3ffaa248_1200.png"
+        },
+        {
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        }
+      ]
+    },
+    "about": "Amaretto, rum and blackcurrant open with a rich, boozy sweetness. Amber and sandalwood give the heart a warm, smooth glow. Labdanum, benzoin and vanilla make the base deep and resinous. A night out scent for cold weather."
   },
   {
     "fid": 96233,
@@ -327,7 +596,64 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/the-hedonist-extrait-de-parfum",
+    "accords": [
+      "Woody",
+      "Fruity",
+      "Citrus",
+      "Fresh",
+      "Spicy"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Grapefruit",
+          "img": "https://media.parfumo.com/notes_png/85/85_6577db057b036c78236293d50e0fc2a6fefe6443_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Akigalawood®",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Lychee",
+          "img": "https://media.parfumo.com/notes_png/ca/ca_64bcd8549ac3f5a557baf0ffa91f0a6a29d5ddcc_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Amberwood",
+          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        }
+      ]
+    },
+    "about": "Ginger, grapefruit and bergamot open crisp and zesty. Lychee and a peppery patchouli wood give the heart a juicy, woody twist. Amberwood, vetiver and tonka leave a smooth, long lasting trail. A versatile scent for any season."
   },
   {
     "fid": 137097,
@@ -365,14 +691,136 @@
     "house": "Louis Vuitton",
     "fragrance": "Météore",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.62251.webp",
-    "link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Meteore-62251.html"
+    "link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Meteore-62251.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/meteore",
+    "accords": [
+      "Fresh",
+      "Citrus",
+      "Aquatic",
+      "Spicy",
+      "Synthetic"
+    ],
+    "notes": {
+      "all": [
+        {
+          "n": "Calabrian bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "La Réunion pink pepper",
+          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
+        },
+        {
+          "n": "Sicilian mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Sichuan pepper",
+          "img": "https://media.parfumo.com/notes_png/72/72_3ae82440d4f760189519c49ce4cc3012afb613a0_1200.png"
+        },
+        {
+          "n": "Sicilian orange",
+          "img": "https://media.parfumo.com/notes_png/bb/bb_b75702eb39a368654110edfa20e0746c134d89de_1200.png"
+        },
+        {
+          "n": "Black pepper",
+          "img": "https://media.parfumo.com/notes_png/48/48_34e3668ee4968902bdb90dc1d7c9cdf2312e7c3c_1200.png"
+        },
+        {
+          "n": "Java vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        },
+        {
+          "n": "Tunisian neroli",
+          "img": "https://media.parfumo.com/notes_png/77/77_b9e4b4fbf9f4b0465347763a7ff981dd3d336094_1200.png"
+        },
+        {
+          "n": "Guatemala cardamom",
+          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
+        },
+        {
+          "n": "Indonesian nutmeg",
+          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
+        },
+        {
+          "n": "Lavender",
+          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
+        }
+      ]
+    },
+    "about": "A sparkling burst of bergamot, mandarin and orange. Three kinds of pepper and cardamom add a crisp, cool spice. Vetiver and neroli keep the finish clean and elegant. A bright summer scent for any occasion."
   },
   {
     "fid": 112338,
     "house": "Day Three",
     "fragrance": "Desert Rain",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112338.webp",
-    "link": "https://www.fragrantica.com/perfume/Day-Three/Desert-Rain-112338.html"
+    "link": "https://www.fragrantica.com/perfume/Day-Three/Desert-Rain-112338.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/day-three-fragrances/desert-rain",
+    "accords": [
+      "Woody",
+      "Aquatic",
+      "Fresh",
+      "Floral",
+      "Earthy"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Cactus blossom",
+          "img": "https://media.parfumo.com/notes_png/c0/c0_732625c012136028727374e1f1eb83e78825ae82_1200.png"
+        },
+        {
+          "n": "Juniper",
+          "img": "https://media.parfumo.com/notes_png/ff/ff_cbbdab76a789d41b02a0a4dcb1104f520819dc19_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Nutmeg",
+          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Green tea",
+          "img": "https://media.parfumo.com/notes_png/d6/d6_3154c253182462b5a999905dd4f1207e9791e1da_1200.png"
+        },
+        {
+          "n": "Papyrus",
+          "img": "https://media.parfumo.com/notes_png/86/86_5d62e7354042f2136096790924ff414ba757454f_1200.png"
+        },
+        {
+          "n": "Rain accord",
+          "img": "https://media.parfumo.com/notes_png/a2/a2_ac5421ce8c91bbf5e298f80de7fa20e0c5a5d2c9_1200.png"
+        },
+        {
+          "n": "Sage",
+          "img": "https://media.parfumo.com/notes_png/89/89_1a58e61e3236b296af44106497c50ef9c1f0e4a1_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Dry woods",
+          "img": "https://media.parfumo.com/notes_png/83/83_43cd1fbf2daaebbad3ac6909ef10f8d9f3bdd80f_1200.png"
+        },
+        {
+          "n": "Leather",
+          "img": "https://media.parfumo.com/notes_png/fd/fd_87ea553e2ba893720a4d63223fb9bbecc007156b_1200.png"
+        },
+        {
+          "n": "Frankincense",
+          "img": "https://media.parfumo.com/notes_png/90/90_87bd8850f13417f9218ff7061e6ec8bc5a141da0_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        }
+      ]
+    },
+    "about": "Cactus blossom, juniper and bergamot open like cool desert air. Green tea, sage and a rain accord give the heart a fresh, earthy calm. Dry woods, leather and frankincense leave a warm, smoky finish. A unique scent for spring and fall."
   },
   {
     "fid": 112859,
@@ -439,28 +887,276 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Lattafa/dynasty",
+    "accords": [
+      "Fresh",
+      "Spicy",
+      "Green",
+      "Citrus",
+      "Woody"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Clary sage",
+          "img": "https://media.parfumo.com/notes_png/d1/d1_3bb5a0976000a31335cd8fe78f81215b600d57d9_1200.png"
+        },
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Nutmeg",
+          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
+        },
+        {
+          "n": "Raspberry",
+          "img": "https://media.parfumo.com/notes_png/23/23_5755c95e66aefefda4eb090b90a12c639cba80b0_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Rooibos tea",
+          "img": "https://media.parfumo.com/notes_png/0b/0b_185ad905084caf113a4eb1b1c4302268a5279da1_1200.png"
+        },
+        {
+          "n": "Suede",
+          "img": "https://media.parfumo.com/notes_png/60/60_552c3e04a65766fb180e161fb61f310afd339bf6_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Cashmeran",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Amberwood",
+          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        }
+      ]
+    },
+    "about": "Bergamot, ginger and a touch of raspberry open fresh and spiced. Rooibos tea and soft suede make the heart smooth. Cashmeran, amberwood and cedar leave a clean, woody trail. An easy everyday scent."
   },
   {
     "fid": 123585,
     "house": "Maison Asrar",
     "fragrance": "III Thriller",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.123585.webp",
-    "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/III-THRILLER-123585.html"
+    "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/III-THRILLER-123585.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/maison-asrar/iii-thriller",
+    "accords": [
+      "Leathery",
+      "Creamy",
+      "Spicy",
+      "Sweet",
+      "Woody"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Pepper",
+          "img": "https://media.parfumo.com/notes_png/48/48_34e3668ee4968902bdb90dc1d7c9cdf2312e7c3c_1200.png"
+        },
+        {
+          "n": "Saffron",
+          "img": "https://media.parfumo.com/notes_png/ba/ba_1940048892689612dd5a157038c42b448395501d_1200.png"
+        },
+        {
+          "n": "Elemi resin",
+          "img": "https://media.parfumo.com/notes_png/01/01_46c07f9231d7ab795732eca7cdeaf67be97ed109_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        },
+        {
+          "n": "Cardamom",
+          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Incense",
+          "img": "https://media.parfumo.com/notes_png/0b/0b_ce7649aa972192c0e2b8f73b046c1303b2023139_1200.png"
+        },
+        {
+          "n": "Labdanum",
+          "img": "https://media.parfumo.com/notes_png/49/49_949420811e29a78d43a822cb76daa0cfb9b2c668_1200.png"
+        },
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        },
+        {
+          "n": "Clary sage",
+          "img": "https://media.parfumo.com/notes_png/d1/d1_3bb5a0976000a31335cd8fe78f81215b600d57d9_1200.png"
+        },
+        {
+          "n": "Leather",
+          "img": "https://media.parfumo.com/notes_png/fd/fd_87ea553e2ba893720a4d63223fb9bbecc007156b_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Benzoin",
+          "img": "https://media.parfumo.com/notes_png/14/14_08a482d3f932d40a6b057ec6bcb0aaae3ffaa248_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        },
+        {
+          "n": "Amber",
+          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
+        },
+        {
+          "n": "Cashmeran",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        }
+      ]
+    },
+    "about": "Saffron, pepper and cardamom open with a bright, spiced edge. Leather, incense and labdanum give the heart a dark, smoky richness. Vanilla, benzoin and sandalwood make the base creamy and warm. A bold evening scent for cold weather."
   },
   {
     "fid": 119830,
     "house": "Zernell Gillie",
     "fragrance": "Blues",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.119830.webp",
-    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Blues-119830.html"
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Blues-119830.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/zernell-gillie/blues",
+    "accords": [
+      "Woody",
+      "Resinous",
+      "Gourmand",
+      "Spicy",
+      "Smoky"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Apricot",
+          "img": "https://media.parfumo.com/notes_png/8d/8d_cac07133e6bc8449819030821ea90c5b4ccf42ed_1200.png"
+        },
+        {
+          "n": "Coffee",
+          "img": "https://media.parfumo.com/notes_png/14/14_40476771e99d6051c0fbeeb12f322b1785077810_1200.png"
+        },
+        {
+          "n": "Magnolia",
+          "img": "https://media.parfumo.com/notes_png/54/54_ce15011b176991acc30eec5bbde76a8d3c0752ac_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Brandy",
+          "img": "https://media.parfumo.com/notes_png/a9/a9_a7bdb2102d5ca414cfcfd04c682937d597706059_1200.png"
+        },
+        {
+          "n": "Opoponax",
+          "img": "https://media.parfumo.com/notes_png/a1/a1_ba03463f020f6c2f555e6925277c5cbba4c9123b_1200.png"
+        },
+        {
+          "n": "Almond blossom",
+          "img": "https://media.parfumo.com/notes_png/f7/f7_3f288b31efdb55858cc1dcffc4fb14aba8f543f0_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Molasses",
+          "img": "https://media.parfumo.com/notes_png/0e/0e_7148c4565137d535533ae1004850cf802f3ad711_1200.png"
+        },
+        {
+          "n": "Oud",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
+        },
+        {
+          "n": "Ebony",
+          "img": "https://media.parfumo.com/notes_png/72/72_1dcacad572c015535bb1b405ef7ec81fa08dc82c_1200.png"
+        }
+      ]
+    },
+    "about": "Apricot and coffee open with a rich, bittersweet warmth. Brandy, opoponax and almond blossom make the heart smooth and boozy. Molasses, oud and ebony wood leave a dark, smoky trail. A moody night scent for fall and winter."
   },
   {
     "fid": 101272,
     "house": "Zernell Gillie",
     "fragrance": "Jazz",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.101272.webp",
-    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Jazz-101272.html"
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Jazz-101272.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/zernell-gillie/jazz",
+    "accords": [
+      "Sweet",
+      "Woody",
+      "Resinous",
+      "Spicy",
+      "Fruity"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Red mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/cd/cd_11e2c285fe4a5d0e6990ada3ddcf3ba026ff9636_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Mahogany",
+          "img": "https://media.parfumo.com/notes_png/72/72_1dcacad572c015535bb1b405ef7ec81fa08dc82c_1200.png"
+        },
+        {
+          "n": "Honey",
+          "img": "https://media.parfumo.com/notes_png/34/34_887fe835b68c9c9de6b14038b79bcb4780045716_1200.png"
+        },
+        {
+          "n": "Tobacco",
+          "img": "https://media.parfumo.com/notes_png/ec/ec_8d57d865c810e28a0f4c6cfef9badeb7e19bc3c0_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Ambergris",
+          "img": "https://media.parfumo.com/notes_png/04/04_62cd899d4a511c4e74f3c0e0465cfb38d868c5dc_1200.png"
+        },
+        {
+          "n": "Bourbon vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Cocoa",
+          "img": "https://media.parfumo.com/notes_png/ff/ff_78c6d71fa08547025adcb31c4fecf3f450473088_1200.png"
+        },
+        {
+          "n": "Opoponax",
+          "img": "https://media.parfumo.com/notes_png/a1/a1_ba03463f020f6c2f555e6925277c5cbba4c9123b_1200.png"
+        },
+        {
+          "n": "White musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        }
+      ]
+    },
+    "about": "Juicy red mandarin gives it a bright start. Honey, tobacco and mahogany wood make the heart warm and smoky sweet. Vanilla, cocoa and opoponax leave a rich, cozy finish. A great cold weather evening scent."
   },
   {
     "fid": 121661,
@@ -491,7 +1187,88 @@
           "status": "Sold out"
         }
       ]
-    }
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/maison-asrar/vanguard",
+    "accords": [
+      "Fresh",
+      "Fruity",
+      "Citrus",
+      "Woody",
+      "Smoky"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Pineapple",
+          "img": "https://media.parfumo.com/notes_png/21/21_c8b2e7a88752251d10a5ada6a0626047683a6409_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Pink pepper",
+          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
+        },
+        {
+          "n": "Apple",
+          "img": "https://media.parfumo.com/notes_png/84/84_411f124ef477fb6c12319ea1bc99c5c6ed3e2ef7_1200.png"
+        },
+        {
+          "n": "Grapefruit",
+          "img": "https://media.parfumo.com/notes_png/85/85_6577db057b036c78236293d50e0fc2a6fefe6443_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Cardamom",
+          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
+        },
+        {
+          "n": "Carnation",
+          "img": "https://media.parfumo.com/notes_png/04/04_0e7abb73856f079030ec01826a57da88062bc925_1200.png"
+        },
+        {
+          "n": "Lily of the valley",
+          "img": "https://media.parfumo.com/notes_png/8a/8a_59e27854eb884d5c8728b2f2ce78da19561d50a5_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Ambergris",
+          "img": "https://media.parfumo.com/notes_png/04/04_62cd899d4a511c4e74f3c0e0465cfb38d868c5dc_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Cashmere",
+          "img": "https://media.parfumo.com/notes_png/8f/8f_acc5a5c9f035e16e1bb3e561d71b014afdb662f6_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Leather",
+          "img": "https://media.parfumo.com/notes_png/fd/fd_87ea553e2ba893720a4d63223fb9bbecc007156b_1200.png"
+        },
+        {
+          "n": "Moss",
+          "img": "https://media.parfumo.com/notes_png/31/31_1192c56c30453be7c7e418211c4b18d1e83f2b95_1200.png"
+        }
+      ]
+    },
+    "about": "Pineapple, blackcurrant and apple open with a bright, fruity burst. Ginger and cardamom add spice over light florals. Leather, moss and cedar give it a smoky, polished finish. A confident everyday scent."
   },
   {
     "fid": 97924,
