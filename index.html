@@ -1854,7 +1854,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (fbUser) seedItems(); P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
     applyOrder(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
-  }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
+  }).catch((e) => { console.error('load failed', e); $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
 </script>
 </body>
