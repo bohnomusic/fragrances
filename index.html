@@ -539,6 +539,20 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       </div>
     </section>
 
+    <section class="page" id="p-item" hidden>
+      <div class="dnav"><a id="iBack" href="#/bookmarks">← Bookmarks</a><div class="pn"><a id="iPrev" href="#">← Prev</a><a id="iNext" href="#">Next →</a></div></div>
+      <div class="detail">
+        <div class="hero glass">
+          <div class="house" id="iCat"></div>
+          <h2 id="iName"></h2>
+          <div class="meta" id="iMeta"></div>
+          <div class="showcase"><div class="halo"></div><div class="floor"></div><img id="iImg" alt=""></div>
+          <div class="bigstat"><div><div class="num" id="iNum"></div><div class="lbl" id="iLbl"></div></div></div>
+        </div>
+        <div class="sites" id="iSites"></div>
+      </div>
+    </section>
+
     <section class="page" id="p-deals" hidden>
       <div class="phead"><div><h1>Best deals</h1><p>The 10 biggest savings you can buy right now, in stock below retail.</p></div></div>
       <div class="deals" id="deals"></div>
@@ -902,13 +916,14 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function route() {
     const h = location.hash.replace(/^#\/?/, '') || 'overview';
     const [path, query] = h.split('?'), parts = path.split('/');
-    const page = parts[0] === 'f' ? 'detail' : parts[0];
-    const pg = ['overview', 'fragrances', 'tech', 'books', 'clothes', 'home', 'bookmarks', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
+    const page = parts[0] === 'f' ? 'detail' : parts[0] === 'i' ? 'item' : parts[0];
+    const pg = ['overview', 'fragrances', 'tech', 'books', 'clothes', 'home', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
     const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
-    document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg)));
+    document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg === 'item' ? itemBack() : pg)));
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
-    if (pg === 'detail') renderDetail(decodeURIComponent(parts[1] || '')); else document.title = 'Bohno\'s Wantlist';
+    if (pg === 'item') renderItem(decodeURIComponent(parts[1] || ''));
+    if (pg === 'detail') renderDetail(decodeURIComponent(parts[1] || '')); else if (pg !== 'item') document.title = 'Bohno\'s Wantlist';
     if (pg === 'compare') renderChart();
     window.scrollTo({top: 0});
   }
@@ -1023,7 +1038,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     firebase.auth().onAuthStateChanged(async (u) => {
       fbUser = u || null; setSync('');
       if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); } else { BM = []; bmLoaded = false; }
-      renderBookmarks(); renderOverview(); renderAuth();
+      renderBookmarks(); renderOverview(); renderAuth(); if (location.hash.startsWith('#/i/')) route();
     });
   }
   loadOVRemote().then((r) => { if (r) { OV = r; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (P.length) rerender(); } });
@@ -1048,7 +1063,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const STAR = '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>';
   function card(x, opts) {
     const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
-    c.href = x.fid ? '#/f/' + x.fid : (x.link || '#/' + x.cat); if (!x.fid && x.link) { c.target = '_blank'; c.rel = 'noopener'; }
+    c.href = x.fid ? '#/f/' + x.fid : '#/i/' + encodeURIComponent(x.id);
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
     if (opts.rank) c.append(el('span', 'rk', '#' + opts.rank));
     else if (opts.cat) c.append(el('span', 'pill ok cat', CATS.find((k) => k.k === x.cat).n));
@@ -1127,14 +1142,13 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const TTICON = '<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/>';
   function bmCard(b) {
     const c = el('div', 'oc glass hov bmc'); c.dataset.id = b.id;
-    const a = el('a', 'bml'); a.draggable = false; if (/^https:\/\//.test(b.url)) { a.href = b.url; a.target = '_blank'; a.rel = 'noopener'; }
+    const a = el('a', 'bml'); a.draggable = false; a.href = '#/i/' + encodeURIComponent(b.id);
     const stg = el('div', 'stg'); if (/^https:\/\//.test(b.img)) stg.append(img(b.img, null, b.name)); else stg.innerHTML = SV(b.src === 'tiktok' ? TTICON : (CICON[b.cat] || '<rect x="5" y="5" width="14" height="14" rx="2"/>')); a.append(stg);
     a.append(el('div', 'house', (BMN[b.cat] || 'Misc') + ' · ' + ago(b.at)), el('div', 'fname', b.name));
     const m = el('div', 'meta'); if (b.price) m.append(el('span', 'pblue', money(b.price))); m.append(el('span', 'at', b.site || '')); a.append(m);
     if (b.note) a.append(el('div', 'bnote', b.note));
     a.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); });
     c.append(a);
-    const LK = (Array.isArray(b.links) ? b.links : []).filter((l) => l && /^https:\/\//.test(l.url));
     if (LK.length > 1) { const lr = el('div', 'blinks'); LK.forEach((l) => { const la = el('a', 'blink'); la.href = l.url; la.target = '_blank'; la.rel = 'noopener'; la.draggable = false; la.textContent = (l.site || 'Store') + (l.price ? ' ' + money(l.price) : ''); la.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); }); lr.append(la); }); c.append(lr); }
     const sel = el('select', 'bsel'); sel.setAttribute('aria-label', 'Category for ' + b.name);
     BMC.forEach(([k, n]) => { const o = el('option', null, n); o.value = k; if (k === b.cat) o.selected = true; sel.append(o); });
@@ -1173,6 +1187,59 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     L.forEach((b) => g.append(bmCard(b)));
     if (!L.length) g.append(el('p', 'empty0', 'Nothing here yet.'));
     host.append(section('bmk', bmFilter === 'all' ? 'Newest first' : BMN[bmFilter], L.length + ' bookmarks', null, g, true, 'Tap the × to remove a bookmark. Use the menu on a card to change its category.'));
+  }
+  const DEALSITES = /tiktok|amazon|ebay|depop|walmart|temu|thriftbooks|poshmark|grailed|woot|mercari|aliexpress/i;
+  function itemFind(id) {
+    const b = BM.find((x) => x.id === id);
+    if (b) return {from: 'bookmarks', cat: b.cat, catName: BMN[b.cat] || 'Misc', name: b.name, img: b.img, note: b.note, at: b.at, links: (Array.isArray(b.links) && b.links.length ? b.links : [{site: b.site, url: b.url, price: b.price}])};
+    const t = ITEMS.find((x) => x.id === id);
+    if (t) return {from: t.cat, cat: t.cat, catName: CATN[t.cat] || '', name: t.name, img: t.img, note: '', links: [{site: t.site, url: t.link, price: t.price}]};
+    return null;
+  }
+  let ITEMFROM = 'bookmarks';
+  function itemBack() { return ITEMFROM; }
+  function renderItem(id) {
+    const host = $('iSites'); host.replaceChildren();
+    const x = itemFind(id);
+    if (!x) {
+      ['iCat', 'iName', 'iMeta', 'iNum', 'iLbl'].forEach((k) => { $(k).textContent = ''; }); $('iImg').hidden = true;
+      $('iName').textContent = id.startsWith('t') || id.startsWith('c') ? (fbUser ? (bmLoaded ? 'This bookmark is gone' : 'Loading') : 'Sign in to see this bookmark') : 'Not found';
+      return;
+    }
+    ITEMFROM = x.from;
+    const list = x.from === 'bookmarks' ? BM.filter((b) => bmFilter === 'all' || b.cat === bmFilter).map((b) => b.id) : catList(x.from).map((c) => c.id);
+    let i = list.indexOf(id); if (i < 0) { list.push(id); i = list.length - 1; }
+    $('iBack').href = '#/' + x.from; $('iBack').textContent = '← ' + (x.from === 'bookmarks' ? 'Bookmarks' : x.catName);
+    $('iPrev').href = '#/i/' + encodeURIComponent(list[(i - 1 + list.length) % list.length]); $('iNext').href = '#/i/' + encodeURIComponent(list[(i + 1) % list.length]);
+    $('iCat').textContent = x.catName; $('iName').textContent = x.name;
+    const L = x.links.filter((l) => l && /^https:\/\//.test(l.url));
+    $('iMeta').textContent = L.length + (L.length === 1 ? ' store' : ' stores') + (x.at ? ' · saved ' + ago(x.at) : '');
+    const im = $('iImg'); if (/^https:\/\//.test(x.img || '')) { im.src = x.img; im.alt = x.name; im.hidden = false; } else im.hidden = true;
+    const priced = L.filter((l) => +l.price > 0).sort((a, b) => a.price - b.price), low = priced[0];
+    $('iNum').className = 'num' + (low ? ' ok' : ''); $('iNum').textContent = low ? money(low.price) : '—';
+    $('iLbl').textContent = low ? 'Lowest price, at ' + low.site : 'No price found yet';
+    const groups = [['Deals', L.filter((l) => DEALSITES.test(l.site || ''))], ['Retail', L.filter((l) => !DEALSITES.test(l.site || ''))]];
+    let first = true;
+    groups.forEach(([t, g]) => {
+      if (!g.length) return;
+      g.sort((a, b) => (+a.price || 1e9) - (+b.price || 1e9));
+      host.append(el('div', 'shead', ''), );
+      host.lastChild.append(el('h3', null, t));
+      const box = el('div', 'sites');
+      g.forEach((l) => {
+        const best = low && l === low;
+        const a = ext(l.url, 'srow glass hov' + (best ? ' best' : ''));
+        const left = el('div'), sn = el('div', 'sn'); sn.append(document.createTextNode(l.site || 'Store'));
+        left.append(sn, el('div', 'ss', best ? 'Lowest price' : (+l.price ? '' : 'Check price on the site')));
+        const mid = el('div', 'mid'); mid.append(el('span', 'sp ' + (+l.price ? 'ok' : 'no'), +l.price ? money(l.price) : '—'));
+        a.append(left, mid, el('span', 'act', 'Buy ↗')); box.append(a);
+      });
+      host.append(box); first = false;
+    });
+    if (!L.length) host.append(el('div', 'dnote', 'No store link yet.'));
+    if (x.note) host.append(el('div', 'dnote', x.note));
+    document.title = x.name + ' · Bohno\'s Wantlist';
+    document.querySelectorAll('#nav a').forEach((n) => n.classList.toggle('on', n.dataset.p === x.from));
   }
   function rerender() { applyOrder(); renderOverview(); renderGrid(); renderDeals(); renderRows(); }
   function renderOverview() {
