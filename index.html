@@ -196,6 +196,18 @@ body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!importan
 .phead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:10px 0 20px}
 .phead h1{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.6vw,46px);line-height:.98;margin:0}
 .phead p{margin:10px 0 0;color:var(--muted);font-size:14px;max-width:640px}
+.qs{position:relative}
+.qsl{position:absolute;top:calc(100% + 8px);right:0;width:min(420px,calc(100vw - 32px));max-height:460px;overflow:auto;padding:6px;border-radius:14px;z-index:60}
+.qsl a{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--fg)}
+.qsl a:hover,.qsl a.on{background:rgba(93,177,209,.12);box-shadow:inset 0 0 0 1px rgba(93,177,209,.45)}
+.qsl .qi{width:40px;height:40px;flex:none;border-radius:8px;background:rgba(255,255,255,.04);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.qsl .qi img{width:100%;height:100%;object-fit:contain}
+.qsl .qt{flex:1;min-width:0}
+.qsl .qt b{display:block;font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qsl .qt span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qsl .qp{font-weight:600;font-size:13px;color:var(--blue);white-space:nowrap}
+.qsl .qe{padding:12px;color:var(--muted);font-size:13px}
+@media (max-width:980px){.qsl{left:0;right:auto;width:100%}}
 .search{display:flex;align-items:center;gap:10px;padding:0 14px;height:44px;border-radius:12px;min-width:260px}
 .search svg{width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:1.8;stroke-linecap:round}
 .search input{flex:1;background:transparent;border:0;outline:0;color:var(--fg);font:inherit;font-size:14px;height:100%}
@@ -517,11 +529,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   <main class="main">
     <button class="aud own" id="authD" type="button" aria-haspopup="dialog"><i class="adot"></i><span id="authDT">Sign in</span></button>
     <section class="page" id="p-overview" hidden>
-      <div class="phead"><div><h1>Overview</h1><p>Everything Paul wants, all in one place. Start with the top picks, or jump into a category.</p></div></div>
+      <div class="phead"><div><h1>Overview</h1><p>Everything Paul wants, all in one place. Start with the top picks, or jump into a category.</p></div><div class="phr"><div class="qs"><label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="ovQ" placeholder="Search everything" aria-label="Search everything" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="ovQL"></label><div class="qsl glass" id="ovQL" role="listbox" hidden></div></div></div></div>
       <div class="ov" id="ov"></div>
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><div class="dform" id="dlgF" hidden></div><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
-    <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>Paul's fragrance wantlist at a glance. Discount sites are the way to go, so the best deals are right here.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>Paul's fragrance wantlist at a glance. Discount sites are the way to go, so the best deals are right here.</p></div><div class="phr"><div class="qs"><label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="frQ" placeholder="Search the wantlist" aria-label="Search the wantlist" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="frQL"></label><div class="qsl glass" id="frQL" role="listbox" hidden></div></div></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-newadds" hidden><div class="phead"><div><h1>New adds</h1><p>Things you added here or with the Chrome extension, newest first. Claude checks each one, finds the best stores, then moves it into its category. Only you see this page.</p></div><div class="phr own"><button class="dbtn pri" id="naAdd" type="button">Add item</button></div></div><div class="chost"></div></section>
     <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday, newest first. Saved from Chrome and TikTok. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
@@ -868,6 +880,48 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     renderInfo({fid: o.fid, fragUrl: o.fragUrl || o.link, parfumoUrl: o.parfumoUrl, notes: o.notes, accords: o.accords, about: o.about}); requestAnimationFrame(placeInfo);
     document.title = o.fragrance + ' · Bohno\'s Wantlist';
   }
+  /* ===== Dropdown search on Overview (everything) and Fragrances home (wantlist only). Nothing on the page moves, matches drop down under the box. ===== */
+  function qsMake(inputId, source) {
+    const q = $(inputId), L = $(inputId + 'L'); if (!q || !L) return;
+    let hits = [], cur = -1;
+    const close = () => { L.hidden = true; q.setAttribute('aria-expanded', 'false'); cur = -1; };
+    const nrm = (x) => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    function draw() {
+      const t = nrm(q.value.trim()); L.replaceChildren(); cur = -1;
+      if (!t) { close(); return; }
+      const words = t.split(/\s+/);
+      hits = source().filter((x) => { const h = nrm(x.name + ' ' + x.sub + ' ' + (x.tag || '')); return words.every((w) => h.includes(w)); }).slice(0, 8);
+      if (!hits.length) L.append(el('div', 'qe', 'Nothing matches.'));
+      hits.forEach((x, n) => {
+        const a = el('a'); a.href = x.href; a.setAttribute('role', 'option'); a.id = inputId + 'o' + n;
+        const qi = el('div', 'qi'); if (/^https:\/\//.test(x.img || '')) qi.append(img(x.img, null, '')); else qi.innerHTML = SV(CICON[x.cat] || TAGICON);
+        const qt = el('div', 'qt'); qt.append(el('b', null, x.name), el('span', null, [x.tag, x.sub].filter(Boolean).join(' · ')));
+        a.append(qi, qt); if (x.price) a.append(el('span', 'qp', money(x.price)));
+        a.addEventListener('click', () => { q.value = ''; close(); });
+        L.append(a);
+      });
+      L.hidden = false; q.setAttribute('aria-expanded', 'true');
+    }
+    const mark = () => L.querySelectorAll('a').forEach((a, n) => { a.classList.toggle('on', n === cur); if (n === cur) { a.scrollIntoView({block: 'nearest'}); q.setAttribute('aria-activedescendant', a.id); } });
+    q.addEventListener('input', draw);
+    q.addEventListener('focus', () => { if (q.value.trim()) draw(); });
+    q.addEventListener('keydown', (e) => {
+      const as = L.querySelectorAll('a');
+      if (e.key === 'ArrowDown' && as.length) { e.preventDefault(); cur = (cur + 1) % as.length; mark(); }
+      else if (e.key === 'ArrowUp' && as.length) { e.preventDefault(); cur = (cur - 1 + as.length) % as.length; mark(); }
+      else if (e.key === 'Enter') { const a = as[cur < 0 ? 0 : cur]; if (a) { e.preventDefault(); location.hash = a.getAttribute('href'); q.value = ''; close(); q.blur(); } }
+      else if (e.key === 'Escape') { q.value = ''; close(); }
+    });
+    document.addEventListener('click', (e) => { if (!e.target.closest('#' + inputId) && !e.target.closest('#' + inputId + 'L')) close(); });
+  }
+  const qsWant = () => listP().filter((r) => !taken(r)).sort(byWant).map((r) => ({name: r.fragrance, sub: r.house, tag: '#' + r.want, img: r.img, price: +r.price || 0, href: '#/f/' + r.id, cat: 'fragrances'}));
+  qsMake('frQ', qsWant);
+  qsMake('ovQ', () => {
+    const fr = qsWant().map((x) => Object.assign({}, x, {tag: 'Fragrance'}));
+    const it = items().filter((x) => x.cat !== 'fragrances').map((x) => ({name: x.name, sub: x.site || '', tag: (CATS.find((c) => c.k === x.cat) || {n: ''}).n, img: x.img, price: +x.price || 0, href: '#/i/' + encodeURIComponent(x.id), cat: x.cat}));
+    const ow = OWNER ? ownList().map((o) => ({name: o.fragrance, sub: o.house, tag: 'Already own', img: o.img, price: ownFrom(o), href: o.id ? '#/f/' + o.id : '#/o/' + o.fid, cat: 'fragrances'})) : [];
+    return fr.concat(it, ow);
+  });
   function renderGift(r) {
     const box = $('dGift'); box.replaceChildren(); box.hidden = false;
     const b = B[r.id], mine = myKey(r.id);

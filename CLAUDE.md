@@ -55,6 +55,8 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - The sign-in pill sits in the page flow at the top right (no longer floating), so it never covers page buttons. The Biggest fragrance saving card and Prices checked line are pinned at the bottom of the sidebar (.spin). The menu above it (.sscroll) scrolls on its own and fades at the bottom when more is below (Paul wants the best deal always visible).
 - Owner "I own this" button on the fragrance detail page (where visitors see I bought this). It adds the fragrance to OV.mine (saved in site/ov), takes it off the wantlist for everyone, and puts it at #1 on Already own. Already own keeps Paul's Fragrantica "Perfumes I Have" order (most loved first, same as data/owned.json order), shows ranks, and has an owner cog to drag the order (OV.order.owned, keys o-<fid>). Items Paul added show a × to move them back to the wantlist.
 
+- Dec 13 2026. Dropdown search (Paul's pick, nothing on the page moves). Overview has Search everything (wantlist fragrances, every category item, and Already own for the owner). Fragrances home has Search the wantlist (wantlist only, never owned). Up to 8 matches with picture, name, tag and house or store, and price. Arrow keys, Enter and Esc work. qsMake() in index.html.
+
 ## Owner mode
 - https://bohnoswantlist.com/?owner=on sets localStorage pfw-owner. ?owner=off clears it. It is ON in Paul's laptop Chrome and on his iPhone.
 - Owner mode hides unrevealed Bought marks and the I bought this box (surprise mode), and shows the cogs, Your stats and Bookmarks. Visitors get body.visitor, which hides those.
