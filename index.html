@@ -324,7 +324,7 @@ select option{background:#18181c;color:var(--fg)}
 .srow.best{box-shadow:var(--edge),var(--glow);background:linear-gradient(150deg,#1d2a31 0%,#171d22 50%,#131619 100%)}
 .srow.best .act{background:#f2f2f2;color:#0b0b0d;border-color:#f2f2f2;font-weight:600}
 .srow.best:hover .act{background:#fff}
-.finfo{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:20px;margin-top:20px;align-items:start}
+.finfo{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:8px}
 .finfo:empty{display:none}
 .finfo .glass{padding:24px}
 .finfo h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:15px;margin:0 0 12px}
@@ -342,7 +342,6 @@ select option{background:#18181c;color:var(--fg)}
 .pyr .nt{width:76px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:12px;line-height:1.25;color:#d6d6db}
 .pyr .nt img{width:48px;height:48px;object-fit:contain}
 .pyr .nt i{width:48px;height:48px;border-radius:50%;border:1px solid var(--line)}
-@media (max-width:980px){.finfo{grid-template-columns:minmax(0,1fr)}}
 .dnote{color:var(--muted);font-size:13px;padding:4px 6px}
 
 .tpanel{padding:6px}
@@ -569,9 +568,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
           <div class="shead"><h3>Discount sites</h3><span class="live"><i></i><span id="dChecked"></span></span></div>
           <div id="dRows" class="sites"></div>
           <div class="dnote" id="dNote"></div>
+          <div class="finfo" id="dInfo"></div>
         </div>
       </div>
-      <div class="finfo" id="dInfo"></div>
     </section>
 
     <section class="page" id="p-item" hidden>
