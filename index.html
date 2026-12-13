@@ -85,10 +85,10 @@ button{font:inherit;color:inherit}
 .oc .cat{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
 .oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
 .oc.hasrk{overflow:hidden}
-.oc .rk{position:absolute;top:-1px;left:-1px;z-index:2;width:36px;height:30px;background:var(--bg);color:var(--mustard);border-bottom-right-radius:12px;display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:12px;line-height:1}
-.oc .rk::before,.oc .rk::after{content:"";position:absolute;width:12px;height:12px;border-top-left-radius:12px;box-shadow:-4px -4px 0 4px var(--bg);pointer-events:none}
-.oc .rk::before{top:1px;left:100%}.oc .rk::after{top:100%;left:1px}
-.oc .rk.r2{font-size:11px}
+.oc .rk{position:absolute;top:0;left:0;z-index:2;width:50px;height:44px;pointer-events:none}
+.oc .rk svg{position:absolute;inset:0;width:50px;height:44px}
+.oc .rk b{position:absolute;top:0;left:0;width:36px;height:30px;display:grid;place-items:center;color:var(--mustard);font-family:var(--wide);font-weight:800;font-size:12px;line-height:1}
+.oc .rk.r2 b{font-size:11px}
 .oc .was{font-size:12px;color:var(--dim);text-decoration:line-through}
 .oc .dsave{align-self:flex-start;margin-top:8px;padding:4px 9px;border-radius:8px;background:var(--green);border:1px solid var(--green);color:#07140c;font-weight:700;font-size:12.5px;white-space:nowrap}
 .ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
@@ -1355,7 +1355,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
     c.href = x.fid ? '#/f/' + x.fid : '#/i/' + encodeURIComponent(x.id);
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
-    if (opts.rank) { const rk = el('span', 'rk' + (opts.rank > 9 ? ' r2' : ''), String(opts.rank)); rk.setAttribute('aria-label', 'Number ' + opts.rank); c.append(rk); c.classList.add('hasrk'); }
+    if (opts.rank) { const rk = el('span', 'rk' + (opts.rank > 9 ? ' r2' : '')); rk.innerHTML = RKTAB; rk.append(el('b', null, String(opts.rank))); rk.setAttribute('aria-label', 'Number ' + opts.rank); c.append(rk); c.classList.add('hasrk'); }
     else if (opts.cat) c.append(el('span', 'pill ok cat', (CATS.find((k) => k.k === x.cat) || {n: ''}).n));
     c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
     const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); if (opts.deal) m.append(el('span', 'was', money(opts.deal.retail))); else m.append(el('span', 'at', x.site || '')); c.append(m);
@@ -1408,6 +1408,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic], n) => { const a = el('a', 'xt glass hov ' + ['c-blue', 'c-green', 'c-mustard', 'c-orange', 'c-blue', 'c-green'][n]); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); const tb = el('span', 'xb'); tb.append(el('b', null, t), el('span', null, d)); a.append(i, tb); ex.append(a); });
     host.append(section('fh-more', 'More fragrance pages', null, null, ex, false));
   }
+  /* Rank tab (Paul picked Dec 13 2026). The card corner stays visible, darker, behind a cut out tab with curved joins and a thin cut edge. */
+  const RKTAB = '<svg viewBox="0 0 50 44" aria-hidden="true"><path d="M0 0 L48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42 Z" fill="#0c0c0e"/><path d="M48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/></svg>';
   const WANT0 = {};
   function applyOrder() {
     if (!P.length) return;
