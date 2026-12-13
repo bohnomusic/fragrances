@@ -11,7 +11,7 @@ const CATDEF = [
   {key: 'books', name: 'Books', one: 'Book', desc: 'Books Paul wants. Tap one to see where to buy it. Used copies are fine for older novels.'},
   {key: 'clothes', name: 'Clothes', desc: 'Clothes Paul wants. Tap one to see where to buy it.'},
   {key: 'home', name: 'Home Things', desc: 'Things for the home Paul wants. Tap one to see where to buy it.'},
-  {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}, {key: 'misc', name: 'Misc', bm: true}
+  {key: 'misc', name: 'Misc'}, {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}
 ];
 const RESERVED = ['overview', 'fragrances', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought', 'f', 'i', 'newadds'];
 const $ = (id) => document.getElementById(id);
@@ -88,8 +88,15 @@ async function fsPatch(path, fields, tok) {
   if (!r.ok) throw new Error('write ' + r.status);
 }
 
+// Misc is a real category, always the last main one (Paul Dec 13 2026).
+function fixMisc(list) {
+  const L = list.filter((c) => c && c.key !== 'misc'), old = list.find((c) => c && c.key === 'misc') || {};
+  const m = {key: 'misc', name: old.name || 'Misc', desc: (!old.bm && old.desc) || 'Everything else Paul wants that does not fit another category. Tap one to see where to buy it.'};
+  return L.filter((c) => !c.bm).concat([m], L.filter((c) => c.bm));
+}
+
 async function loadCats() {
-  try { const c = await fsGetJson('/site/cats'); if (Array.isArray(c) && c.length) { CATL = c; catsFromFS = true; } } catch (e) {}
+  try { const c = await fsGetJson('/site/cats'); if (Array.isArray(c) && c.length) { CATL = fixMisc(c); catsFromFS = true; } } catch (e) {}
   const sel = $('dest'), last = (await chrome.storage.local.get('bwLast')).bwLast;
   sel.replaceChildren();
   const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.append(o); };
@@ -126,8 +133,8 @@ async function add() {
       const hit = list.find((c) => c.key === key || c.name.toLowerCase() === nm.toLowerCase());
       if (hit) { cat = hit.key; catName = hit.name; }
       else {
-        const main = list.filter((c) => !c.bm), bm = list.filter((c) => c.bm);
-        const next = main.concat([{key, name: nm, desc: nm + ' Paul wants. Tap one to see where to buy it.'}], bm);
+        const fx = fixMisc(list), main = fx.filter((c) => !c.bm && c.key !== 'misc'), misc = fx.filter((c) => c.key === 'misc'), bm = fx.filter((c) => c.bm);
+        const next = main.concat([{key, name: nm, desc: nm + ' Paul wants. Tap one to see where to buy it.'}], misc, bm);
         await fsPatch('/site/cats', {json: {stringValue: JSON.stringify(next)}, at: {timestampValue: new Date().toISOString()}}, tok);
         cat = key; catName = nm;
       }

@@ -1167,21 +1167,29 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 
   const get = (u) => fetch(u, {cache: 'no-cache'}).then((r) => r.json());
   /* ===== Overview preview ===== */
-  const CICON0 = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
+  const CICON0 = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>', misc: '<path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/>'};
   /* ===== Categories. The list lives in Firestore doc site/cats (field json, an array of {key, name, desc, bm}). bm true means the category is only used in Bookmarks. Anyone can read it, only Paul can write it. The defaults below are used until it loads or if it is missing. ===== */
   const CATDEF = [
     {key: 'tech', name: 'Tech', desc: 'Tech and music gear Paul wants. Tap one to see where to buy it.'},
     {key: 'books', name: 'Books', one: 'Book', desc: 'Books Paul wants. Tap one to see where to buy it. Used copies are fine for older novels.'},
     {key: 'clothes', name: 'Clothes', desc: 'Clothes Paul wants. Tap one to see where to buy it.'},
     {key: 'home', name: 'Home Things', desc: 'Things for the home Paul wants. Tap one to see where to buy it.'},
-    {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}, {key: 'misc', name: 'Misc', bm: true}
+    {key: 'misc', name: 'Misc', desc: 'Everything else Paul wants that does not fit another category. Tap one to see where to buy it.'},
+    {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}
   ];
   const CATRES = ['overview', 'fragrances', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought', 'f', 'i', 'newadds'];
   const TAGICON = '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>';
   let CATL = [], CATS = [], CATN = {}, BMC = [], BMN = {}, CICON = {};
+  /* Misc is a real category (Paul Dec 13 2026). It is always there and always the last main category. */
+  function fixMisc(list) {
+    const L = (Array.isArray(list) ? list : []).filter((c) => c && c.key !== 'misc'), old = (Array.isArray(list) ? list : []).find((c) => c && c.key === 'misc') || {};
+    const m = {key: 'misc', name: 'Misc', desc: 'Everything else Paul wants that does not fit another category. Tap one to see where to buy it.'}; if (old.name) m.name = old.name; if (old.desc && !old.bm) m.desc = old.desc;
+    const main = L.filter((c) => !c.bm), bm = L.filter((c) => c.bm);
+    return main.concat([m], bm);
+  }
   function cleanCats(a) {
     const seen = new Set(), out = [];
-    (Array.isArray(a) ? a : []).forEach((c) => { if (!c || typeof c.key !== 'string' || typeof c.name !== 'string') return; const k = c.key.toLowerCase(); if (!/^[a-z0-9-]{1,30}$/.test(k) || CATRES.includes(k) || seen.has(k)) return; seen.add(k); out.push({key: k, name: c.name.slice(0, 40), one: typeof c.one === 'string' ? c.one.slice(0, 40) : '', desc: typeof c.desc === 'string' ? c.desc.slice(0, 200) : '', bm: !!c.bm}); });
+    fixMisc(a).forEach((c) => { if (!c || typeof c.key !== 'string' || typeof c.name !== 'string') return; const k = c.key.toLowerCase(); if (!/^[a-z0-9-]{1,30}$/.test(k) || CATRES.includes(k) || seen.has(k)) return; seen.add(k); out.push({key: k, name: c.name.slice(0, 40), one: typeof c.one === 'string' ? c.one.slice(0, 40) : '', desc: typeof c.desc === 'string' ? c.desc.slice(0, 200) : '', bm: !!c.bm}); });
     return out.length ? out : CATDEF;
   }
   function applyCats(list) {
@@ -1469,15 +1477,15 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   async function bmToNA(bid) {
     const b = BM.find((x) => x.id === bid); if (!b) return false;
     if (!fbUser) { toast('Sign in first'); return false; }
-    const real = CATN[b.cat] ? b.cat : '';
-    const doc = {cat: real, catName: real ? CATN[real] : 'Needs a category', name: b.name, price: +b.price || 0, site: b.site || '', url: b.url || '', img: b.img || '', at: Math.floor(Date.now() / 1000), from: 'bookmarks', bmCat: b.cat};
+    const real = CATN[b.cat] ? b.cat : 'misc';
+    const doc = {cat: real, catName: CATN[real] || 'Misc', name: b.name, price: +b.price || 0, site: b.site || '', url: b.url || '', img: b.img || '', at: Math.floor(Date.now() / 1000), from: 'bookmarks', bmCat: b.cat};
     if (b.note) doc.note = b.note;
     if (Array.isArray(b.links) && b.links.length) doc.links = b.links;
     const id = 'n-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
     setSync('Saving');
     try {
       const tok = await fbUser.getIdToken();
-      const r = await fetch(FSU + '/newadds/' + id + '?updateMask.fieldPaths=json&updateMask.fieldPaths=cat&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(doc)}, cat: {stringValue: real || 'unsorted'}, at: {timestampValue: new Date().toISOString()}}})});
+      const r = await fetch(FSU + '/newadds/' + id + '?updateMask.fieldPaths=json&updateMask.fieldPaths=cat&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(doc)}, cat: {stringValue: real}, at: {timestampValue: new Date().toISOString()}}})});
       if (!r.ok) throw 0;
     } catch (e) { setSync('Could not save. Check your connection'); toast('Could not move it. Try again'); return false; }
     if (naLoaded) NA.unshift({...doc, id});
