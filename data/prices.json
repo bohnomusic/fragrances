@@ -4435,5 +4435,158 @@
     "retailSite": "",
     "retailLink": "",
     "fid": 46066
+  },
+  {
+    "id": "lira",
+    "want": 81,
+    "onlist": true,
+    "fragrance": "Lira",
+    "house": "Xerjoff",
+    "size": "100 ml",
+    "site": "Olfactory Factory LLC",
+    "price": 115,
+    "retail": 330,
+    "bottle": "Tester with cap",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 13",
+    "link": "https://www.olfactoryfactoryllc.com/products/xerjoff-lira?variant=40704124158011",
+    "note": "",
+    "fid": 11801,
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.11801.webp",
+    "options": [
+      {
+        "site": "AuraFragrance",
+        "price": 139.98,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.aurafragrance.com/products/lira-casamorati-xerjoff-unisex-edp?variant=39520081215551",
+        "status": "In stock"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 167.25,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://fragflex.com/products/xerjofflira-woman?variant=44780056707129",
+        "status": "In stock"
+      },
+      {
+        "site": "Scents Angel",
+        "price": 184,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.scentsangel.com/products/xerjoff-lira?variant=40370137923735",
+        "status": "In stock"
+      },
+      {
+        "site": "Parfums Raffy",
+        "price": 330,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://parfumsraffy.com/products/xerjoff-casamorati-lira?variant=47378967560424",
+        "status": "In stock"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 119.52,
+        "size": "100 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/xerjofflira-woman?variant=44780056739897",
+        "status": "Sold out"
+      },
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 129,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/xerjoff-lira?variant=40704124190779",
+        "status": "Sold out"
+      },
+      {
+        "site": "FragranceLord",
+        "price": 129,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancelord.com/products/xerjoff-casamorati-1888-lira-eau-de-parfum-spray?variant=49251930013994",
+        "status": "Sold out"
+      },
+      {
+        "site": "Arvella Fragrance",
+        "price": 202,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://arvellafragrance.com/products/xerjoff-casamorati-lira-edp-3-4-oz-100ml?variant=45167082569919",
+        "status": "Sold out"
+      }
+    ],
+    "retailSite": "Dillard's",
+    "retailLink": "https://www.dillards.com/p/xerjoff-casamorati-lira-eau-de-parfum/520756733",
+    "fragUrl": "https://www.fragrantica.com/perfume/Casamorati-1888/Lira-11801.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/casamorati/lira-eau-de-parfum",
+    "notes": {
+      "top": [
+        {
+          "n": "Blood orange",
+          "img": "https://media.parfumo.com/notes_png/3c/3c_985cedd632981c1e477c717932792f031faf4d09_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Lavender",
+          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Cinnamon",
+          "img": "https://media.parfumo.com/notes_png/30/30_f70ab2e7b86ea3671e8088aeb933462918bc58b8_1200.png"
+        },
+        {
+          "n": "Jasmine",
+          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+        },
+        {
+          "n": "Licorice",
+          "img": "https://media.parfumo.com/notes_png/ef/ef_42754e4ccd814bae4dd3536fda4efc7a21dabf49_1200.png"
+        },
+        {
+          "n": "Bulgarian rose",
+          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Caramel",
+          "img": "https://media.parfumo.com/notes_png/ef/ef_adaf1d8a46565b44605e7d0bc7ba809212243cf1_1200.png"
+        },
+        {
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Sweet",
+      "Gourmand",
+      "Citrus",
+      "Creamy",
+      "Spicy"
+    ],
+    "about": "Bright and juicy at first, with blood orange and bergamot over a soft touch of lavender. Cinnamon and licorice warm it up, with jasmine and rose keeping the heart pretty rather than heavy. It settles into a creamy caramel and vanilla base with a clean musk, like a citrus dessert that lingers on the skin. Cozy for fall and winter, and sweet enough for a date night."
   }
 ]

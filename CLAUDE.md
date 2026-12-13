@@ -25,7 +25,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - index.html is the whole site (plain JavaScript, one file, no build step).
 - CNAME, .nojekyll, assets/paul.jpg.
 - extension/ is the Chrome extension (see Checklists, step 4). Paul's copy lives on his Mac and is loaded unpacked, so after changing it send him a new zip and have him click the reload arrow on chrome://extensions.
-- data/prices.json (80 fragrances), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
+- data/prices.json (81 fragrances, Lira added Dec 13 2026), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
 
 ## What is live now (Dec 12 2026)
 - Header "Bohno's Wantlist".
