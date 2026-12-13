@@ -33,7 +33,10 @@ button{font:inherit;color:inherit}
 .lit{background:linear-gradient(150deg,#1e3440 0%,#172832 50%,#12202a 100%);box-shadow:var(--edge),var(--glow)}
 
 .app{display:grid;grid-template-columns:268px minmax(0,1fr);gap:22px;padding:18px;max-width:1500px;margin:0 auto}
-.side{position:sticky;top:18px;height:calc(100vh - 36px);display:flex;flex-direction:column;padding:20px 16px;border-radius:22px;overflow:auto;scrollbar-width:none}
+.side{position:sticky;top:18px;height:calc(100vh - 36px);display:flex;flex-direction:column;padding:20px 16px;border-radius:22px;overflow:hidden}
+.sscroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;display:flex;flex-direction:column;margin:0 -6px;padding:0 6px 10px}
+.sscroll::-webkit-scrollbar{display:none}
+.spin{flex:none;padding-top:10px;border-top:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px;padding:2px 6px 18px;text-decoration:none}
 .brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.08),0 4px 12px rgba(0,0,0,.5)}
 .brand b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:12px;line-height:1.2;letter-spacing:.01em;white-space:nowrap}
@@ -391,8 +394,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .mbtn:hover{border-color:var(--blue)}
 .side .sclose{display:none}
-.side.scrolls{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}
-.side.scrolls.atend{-webkit-mask-image:none;mask-image:none}
+.sscroll.scrolls{-webkit-mask-image:linear-gradient(#000 calc(100% - 40px),transparent);mask-image:linear-gradient(#000 calc(100% - 40px),transparent)}
+.sscroll.scrolls.atend{-webkit-mask-image:none;mask-image:none}
 @media (max-width:980px){
   .mbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:40;margin:10px 10px 0;padding:8px 8px 8px 12px;border-radius:18px}
   .mbar .brand{padding:0}
@@ -452,6 +455,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 <div class="app">
   <aside class="side glass" id="side" aria-label="Site navigation">
     <button class="mbtn sclose" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="sscroll" id="sscroll">
     <a class="brand" href="#/overview"><img src="assets/paul.jpg" alt="Paul"><b>Bohno's <span>Wantlist</span></b></a>
     <div class="navk mono">Browse</div>
     <nav class="nav" id="nav">
@@ -481,12 +485,14 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       <a href="#/wantlist?show=out"><i style="background:var(--orange)"></i><span>Sold out or full price</span><span id="gOut"></span></a>
       <a href="#/wantlist?show=unconf"><i style="background:var(--mustard)"></i><span>Not confirmed</span><span id="gUn"></span></a>
     </div>
-    <div class="spacer"></div>
+    </div>
+    <div class="spin">
     <a class="savecard lit" id="saveCard" href="#/wantlist">
       <div class="mono">Biggest fragrance saving</div>
       <div class="row"><div><div class="amt" id="sAmt">—</div><div class="on" id="sOn"></div></div><span id="sImg"></span></div>
     </a>
     <div class="foot"><span class="dot"></span><span class="mono" id="upd"></span></div>
+    </div>
   </aside>
 
   <main class="main">
@@ -977,8 +983,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   drawRange();
   $('oq').addEventListener('input', renderOwned);
   const side = $('side'), scrim = $('scrim'), mb = $('menuBtn');
-  const sideFit = () => { const o = side.scrollHeight > side.clientHeight + 2; side.classList.toggle('scrolls', o); side.classList.toggle('atend', o && side.scrollTop + side.clientHeight >= side.scrollHeight - 4); };
-  side.addEventListener('scroll', sideFit, {passive: true}); window.addEventListener('resize', sideFit); try { new ResizeObserver(sideFit).observe(side); new MutationObserver(sideFit).observe(side, {subtree: true, attributes: true, attributeFilter: ['class']}); } catch (e) {} setTimeout(sideFit, 500);
+  const ssc = $('sscroll'), sideFit = () => { const o = ssc.scrollHeight > ssc.clientHeight + 2; ssc.classList.toggle('scrolls', o); ssc.classList.toggle('atend', o && ssc.scrollTop + ssc.clientHeight >= ssc.scrollHeight - 4); };
+  ssc.addEventListener('scroll', sideFit, {passive: true}); window.addEventListener('resize', sideFit); try { new ResizeObserver(sideFit).observe(ssc); new MutationObserver(sideFit).observe(ssc, {subtree: true, attributes: true, attributeFilter: ['class']}); } catch (e) {} setTimeout(sideFit, 500);
   function menu(open) {
     side.classList.toggle('open', open); document.body.classList.toggle('locked', open); mb.setAttribute('aria-expanded', open);
     if (open) { scrim.hidden = false; requestAnimationFrame(() => scrim.classList.add('on')); $('menuClose').focus(); }
