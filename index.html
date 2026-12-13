@@ -832,7 +832,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const info = $('dInfo'), L = document.querySelector('#p-detail .dleft'), R = $('dRight'); if (!info || !L || !R) return;
     if (window.innerWidth <= 980) { if (info.parentNode !== R) R.append(info); return; }
     R.append(info); const hero = L.querySelector('.hero'); const rightH = R.getBoundingClientRect().height - info.getBoundingClientRect().height;
-    if (rightH > hero.getBoundingClientRect().height + 40) L.append(info);
+    if (rightH >= hero.getBoundingClientRect().height) L.append(info);
   }
   window.addEventListener('resize', () => { if (!$('p-detail').hidden) placeInfo(); });
   function renderGift(r) {
