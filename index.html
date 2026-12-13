@@ -325,6 +325,7 @@ select option{background:#18181c;color:var(--fg)}
 .srow.best .act{background:#f2f2f2;color:#0b0b0d;border-color:#f2f2f2;font-weight:600}
 .srow.best:hover .act{background:#fff}
 .finfo{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:8px}
+.dleft .finfo{margin-top:20px}
 .finfo:empty{display:none}
 .finfo .glass{padding:20px}
 .finfo h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:15px;margin:0 0 10px}
@@ -553,7 +554,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     <section class="page" id="p-detail" hidden>
       <div class="dnav"><a href="#/wantlist">← Wantlist</a><div class="pn"><a id="prev" href="#">← Prev</a><a id="next" href="#">Next →</a></div></div>
       <div class="detail">
-        <div class="hero glass">
+        <div class="dleft"><div class="hero glass">
           <div class="house" id="dHouse"></div>
           <h2 id="dName"></h2>
           <div class="meta" id="dMeta"></div>
@@ -563,8 +564,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
             <div class="retailbox"><div class="mono">Retail</div><div class="v" id="dRet"></div><span id="dRetBtn"></span></div>
           </div>
           <div class="giftbox" id="dGift"></div>
-        </div>
-        <div class="sites">
+        </div></div>
+        <div class="sites" id="dRight">
           <div class="shead"><h3>Discount sites</h3><span class="live"><i></i><span id="dChecked"></span></span></div>
           <div id="dRows" class="sites"></div>
           <div class="dnote" id="dNote"></div>
@@ -799,7 +800,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       box.append(a);
     });
     $('dNote').textContent = r.note || '';
-    renderGift(r); renderInfo(r);
+    renderGift(r); renderInfo(r); requestAnimationFrame(placeInfo);
     document.title = r.fragrance + ' · Bohno\'s Wantlist';
   }
 
@@ -826,6 +827,14 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       pc.append(py); host.append(pc);
     }
   }
+  /* Put About and Notes under whichever column is shorter (desktop only). */
+  function placeInfo() {
+    const info = $('dInfo'), L = document.querySelector('#p-detail .dleft'), R = $('dRight'); if (!info || !L || !R) return;
+    if (window.innerWidth <= 980) { if (info.parentNode !== R) R.append(info); return; }
+    R.append(info); const hero = L.querySelector('.hero'); const rightH = R.getBoundingClientRect().height - info.getBoundingClientRect().height;
+    if (rightH > hero.getBoundingClientRect().height + 40) L.append(info);
+  }
+  window.addEventListener('resize', () => { if (!$('p-detail').hidden) placeInfo(); });
   function renderGift(r) {
     const box = $('dGift'); box.replaceChildren(); box.hidden = false;
     const b = B[r.id], mine = myKey(r.id);
