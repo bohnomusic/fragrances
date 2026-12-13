@@ -3749,7 +3749,72 @@
     "options": [],
     "retailSite": "",
     "retailLink": "",
-    "fid": 129820
+    "fid": 129820,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/day-three-fragrances/edge-of-eden",
+    "accords": [
+      "Fresh",
+      "Floral",
+      "Fruity",
+      "Synthetic",
+      "Aquatic"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Aldehydes",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Apple",
+          "img": "https://media.parfumo.com/notes_png/84/84_411f124ef477fb6c12319ea1bc99c5c6ed3e2ef7_1200.png"
+        },
+        {
+          "n": "Peppermint",
+          "img": "https://media.parfumo.com/notes_png/05/05_81c79739265627e4165f112ee703cb8ab1a4140d_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Peony absolute",
+          "img": "https://media.parfumo.com/notes_png/85/85_95a4b4694f0106eb00b50b336f7ceae6678492bf_1200.png"
+        },
+        {
+          "n": "Honeysuckle absolute",
+          "img": "https://media.parfumo.com/notes_png/68/68_8213e0928461df57d17a0485bbe2976483bfcded_1200.png"
+        },
+        {
+          "n": "Osmanthus absolute",
+          "img": "https://media.parfumo.com/notes_png/3c/3c_4392b84ad729cb64f3ece6a45355a8fb526218f6_1200.png"
+        },
+        {
+          "n": "Pink Black locust absolute",
+          "img": "https://media.parfumo.com/notes_png/37/37_64b58a25b5fc8b9583cb43af8e7e2e0571d5d903_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Concrete",
+          "img": "https://media.parfumo.com/notes_png/0c/0c_80c7c66e6af5e55b9e6ad685b8ff0a30a768336e_1200.png"
+        },
+        {
+          "n": "Mineral notes",
+          "img": "https://media.parfumo.com/notes_png/8f/8f_696b897c1f8d6edf2e4d28a62577ebd37a83117f_1200.png"
+        },
+        {
+          "n": "Steam",
+          "img": "https://media.parfumo.com/notes_png/52/52_bde8f1d40ae045113fad6c171ac8e4d5abdcf1c8_1200.png"
+        },
+        {
+          "n": "Metal",
+          "img": "https://media.parfumo.com/notes_png/c0/c0_9ee470a333593e07edb6d9aa6bcf55f7d85a9870_1200.png"
+        },
+        {
+          "n": "Salt",
+          "img": "https://media.parfumo.com/notes_png/5d/5d_41311465dea03a977f0b80f3c795a0999c87068d_1200.png"
+        }
+      ]
+    },
+    "about": "Crisp apple and cool peppermint open with a bright, sparkling freshness. Peony, honeysuckle and osmanthus make the heart soft and airy. An unusual base of concrete, steam, metal and salt gives it a clean, mineral city feel. A modern scent for spring and summer days."
   },
   {
     "id": "african-rooibos",
@@ -5965,7 +6030,52 @@
     ],
     "retailSite": "",
     "retailLink": "",
-    "fid": 105624
+    "fid": 105624,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/acqua-di-gio-profondo-2024-eau-de-parfum",
+    "accords": [
+      "Aquatic",
+      "Fresh",
+      "Citrus",
+      "Woody",
+      "Spicy"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Green mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/16/16_52cfdde86a75b6bbf52598cdc53798a6062ad2af_1200.png"
+        },
+        {
+          "n": "Marine notes",
+          "img": "https://media.parfumo.com/notes_png/bb/bb_bb4ecae108462ea42234e5be1265fd04be0f1119_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Lavender",
+          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
+        },
+        {
+          "n": "Rosemary",
+          "img": "https://media.parfumo.com/notes_png/f2/f2_c9f22941e7e9a7a1b1e59ff8e76e30d7a73ccfa8_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        }
+      ]
+    },
+    "about": "Green mandarin and marine notes open with a deep, cool ocean freshness. Lavender and rosemary give the heart an aromatic edge. Cedar, patchouli and musk keep the dry down clean and woody. A go to summer scent for any occasion."
   },
   {
     "id": "earl-grey-cucumber",
