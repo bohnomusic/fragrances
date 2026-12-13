@@ -82,9 +82,12 @@ button{font:inherit;color:inherit}
 .oc .fname{font-size:14px}
 .oc .meta{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
 .oc .meta .at{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.oc .cat,.oc .rk{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
+.oc .cat{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
 .oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.oc .rk{font-family:var(--mono);font-size:11px;color:var(--blue)}
+.oc .rk{position:absolute;top:10px;left:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:14px;line-height:1;box-shadow:0 2px 10px rgba(93,177,209,.35)}
+.oc .rk.r2{font-size:12px}
+.oc .was{font-size:12px;color:var(--dim);text-decoration:line-through}
+.oc .dsave{align-self:flex-start;margin-top:8px;padding:4px 9px;border-radius:8px;background:rgba(91,191,126,.12);border:1px solid rgba(91,191,126,.35);color:var(--green);font-weight:700;font-size:12.5px;white-space:nowrap}
 .ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
 .ob svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ob.x{left:8px;background:#2a1712;color:var(--orange);box-shadow:inset 0 0 0 1px rgba(240,83,28,.4)}
@@ -113,8 +116,11 @@ button{font:inherit;color:inherit}
 .seeall{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-decoration:none;text-align:center;padding:12px}
 .seeall b{font-size:14px;color:var(--blue)}
 .seeall span{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
-.explore{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.explore{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .xt{display:flex;flex-direction:column;gap:4px;padding:16px;text-decoration:none}
+.xt .xi{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;margin-bottom:8px;background:rgba(93,177,209,.1);border:1px solid rgba(93,177,209,.3)}
+.xt .xi svg{width:19px;height:19px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .xt b{font-size:14.5px}.xt span{font-size:13px;color:var(--muted)}
 .chost.ov{display:flex;flex-direction:column;gap:34px}
 .chost .stats{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
@@ -1327,10 +1333,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
     c.href = x.fid ? '#/f/' + x.fid : '#/i/' + encodeURIComponent(x.id);
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
-    if (opts.rank) c.append(el('span', 'rk', '#' + opts.rank));
+    if (opts.rank) { const rk = el('span', 'rk' + (opts.rank > 9 ? ' r2' : ''), String(opts.rank)); rk.setAttribute('aria-label', 'Number ' + opts.rank); c.append(rk); }
     else if (opts.cat) c.append(el('span', 'pill ok cat', (CATS.find((k) => k.k === x.cat) || {n: ''}).n));
     c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
-    const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); m.append(el('span', 'at', x.site || '')); c.append(m);
+    const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); if (opts.deal) m.append(el('span', 'was', money(opts.deal.retail))); else m.append(el('span', 'at', x.site || '')); c.append(m);
+    if (opts.deal) c.append(el('span', 'dsave', 'Save ' + money(Math.round(opts.deal.save)) + ' · ' + opts.deal.pct + '% off'));
     const on = stars().includes(x.id);
     const st = el('button', 'ob st' + (on ? ' on' : '')); st.type = 'button'; st.innerHTML = SV(STAR); st.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + x.name); st.setAttribute('aria-pressed', on);
     st.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); toggleStar(x); }); c.append(st);
@@ -1371,16 +1378,16 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     [['Wantlist', String(listP().length), '#/wantlist'], ['In stock', String(disc.length), '#/wantlist?show=disc'], ['Best deals', String(Math.min(10, deals.length)), '#/deals'], ['Biggest saving', best ? money(Math.round(saving(best))) : '', best ? '#/f/' + best.id : '#/deals']].forEach(([t, v, h]) => { const a = el('a', 'stat glass hov lk'); a.href = h; a.append(el('span', 'mono', t), el('b', null, v)); tiles.append(a); });
     host.append(tiles);
     const L = catList('fragrances'), row = el('div', 'orow'); row.dataset.list = 'fragrances';
-    (ED['fh-want'] ? L : L.slice(0, 5)).forEach((x) => row.append(card(x, {x: true})));
+    (ED['fh-want'] ? L : L.slice(0, 5)).forEach((x, i) => row.append(card(x, {x: true, rank: i + 1})));
     if (!ED['fh-want']) row.append(seeAllTile('#/wantlist', L.length));
     host.append(section('fh-want', 'Most wanted', L.length + ' items', '#/wantlist', row, true, 'Drag to reorder. Star up to 8 top picks. Tap the × to remove an item.'));
     const byFid = Object.fromEntries(items().filter((x) => x.fid).map((x) => [x.fid, x]));
     const drow = el('div', 'orow');
-    deals.slice(0, 5).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {})); });
+    let dn = 0; deals.slice(0, 5).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {rank: ++dn, deal: {save: saving(r), retail: +r.retail, pct: Math.round(saving(r) / r.retail * 100)}})); });
     drow.append(seeAllTile('#/deals', Math.min(10, deals.length)));
     host.append(section('fh-deals', 'Best deals', null, '#/deals', drow, true, 'Star up to 8 top picks.'));
     const ex = el('div', 'explore');
-    [['Details', 'Every fragrance with its best price in one table', '#/details'], ['Discount vs retail', 'How much each one saves off full price', '#/compare'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought'], ['Already own', 'Bottles Paul has, so skip these', '#/owned']].forEach(([t, d, h]) => { const a = el('a', 'xt glass hov'); a.href = h; a.append(el('b', null, t), el('span', null, d)); ex.append(a); });
+    [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic]) => { const a = el('a', 'xt glass hov'); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); a.append(i, el('b', null, t), el('span', null, d)); ex.append(a); });
     host.append(section('fh-more', 'More fragrance pages', null, null, ex, false));
   }
   const WANT0 = {};
