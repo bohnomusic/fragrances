@@ -133,6 +133,11 @@ button{font:inherit;color:inherit}
 .bsel{display:none;margin-top:10px;font:inherit;font-size:13px;color:var(--fg);background:#141418;border:1px solid var(--line);border-radius:10px;padding:8px;min-height:40px;width:100%}
 .sec.ed .bsel{display:block}
 .bml{display:flex;flex-direction:column;text-decoration:none;color:inherit;flex:1}
+.blinks{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.blink{font:11px/1 var(--mono,monospace);color:#5DB1D1;border:1px solid rgba(93,177,209,.45);border-radius:999px;padding:6px 9px;text-decoration:none;white-space:nowrap}
+.blink:hover{border-color:#5DB1D1}
+.bmimp2{margin-left:auto;font-size:12px;padding:6px 12px}
+.sec.ed .blinks{display:none}
 .sec.ed .bmc{cursor:default}
 .blist li a{color:var(--fg);text-decoration:none;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .blist li a:hover{color:var(--blue)}
@@ -1129,6 +1134,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (b.note) a.append(el('div', 'bnote', b.note));
     a.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); });
     c.append(a);
+    const LK = (Array.isArray(b.links) ? b.links : []).filter((l) => l && /^https:\/\//.test(l.url));
+    if (LK.length > 1) { const lr = el('div', 'blinks'); LK.forEach((l) => { const la = el('a', 'blink'); la.href = l.url; la.target = '_blank'; la.rel = 'noopener'; la.draggable = false; la.textContent = (l.site || 'Store') + (l.price ? ' ' + money(l.price) : ''); la.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); }); lr.append(la); }); c.append(lr); }
     const sel = el('select', 'bsel'); sel.setAttribute('aria-label', 'Category for ' + b.name);
     BMC.forEach(([k, n]) => { const o = el('option', null, n); o.value = k; if (k === b.cat) o.selected = true; sel.append(o); });
     sel.addEventListener('change', () => { b.cat = sel.value; saveBM(); renderBookmarks(); });
@@ -1148,11 +1155,19 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const imp = el('label', 'dbtn bmimp'); imp.append(document.createTextNode('Import bookmarks file')); const fi = el('input'); fi.type = 'file'; fi.accept = '.json,application/json'; fi.hidden = true; imp.append(fi);
     fi.addEventListener('change', async () => {
       const f = fi.files[0]; if (!f) return;
-      try { const arr = JSON.parse(await f.text()); if (!Array.isArray(arr)) throw 0; const have = new Set(BM.map((b) => b.id)); let n = 0; arr.forEach((b) => { if (b && typeof b.id === 'string' && typeof b.name === 'string' && !have.has(b.id)) { BM.push({id: b.id, cat: String(b.cat || 'misc'), name: b.name, url: String(b.url || ''), site: String(b.site || ''), img: String(b.img || ''), price: +b.price || 0, src: String(b.src || ''), note: String(b.note || ''), at: +b.at || 0}); n++; } }); BM.sort((a, b) => b.at - a.at); await saveBM(); setSync('Imported ' + n + ' bookmarks'); renderBookmarks(); renderOverview(); } catch (e) { setSync('That file could not be imported'); }
+      try {
+        const j = JSON.parse(await f.text()), upd = !Array.isArray(j), arr = upd ? j.items : j, rm = new Set(upd && Array.isArray(j.remove) ? j.remove : []);
+        if (!Array.isArray(arr)) throw 0;
+        const clean = (b) => ({id: b.id, cat: String(b.cat || 'misc'), name: b.name, url: String(b.url || ''), site: String(b.site || ''), img: String(b.img || ''), price: +b.price || 0, src: String(b.src || ''), note: String(b.note || ''), at: +b.at || 0, links: Array.isArray(b.links) ? b.links.filter((l) => l && typeof l.url === 'string').map((l) => ({site: String(l.site || ''), url: l.url, price: +l.price || 0})) : []});
+        const before = BM.length; BM = BM.filter((b) => !rm.has(b.id)); const gone = before - BM.length;
+        let n = 0, u = 0; arr.forEach((b) => { if (!b || typeof b.id !== 'string' || typeof b.name !== 'string') return; const i = BM.findIndex((x) => x.id === b.id); if (i < 0) { BM.push(clean(b)); n++; } else if (upd) { BM[i] = clean(b); u++; } });
+        BM.sort((a, b) => b.at - a.at); await saveBM(); setSync(upd ? 'Updated ' + u + ', added ' + n + ', removed ' + gone : 'Imported ' + n + ' bookmarks'); renderBookmarks(); renderOverview();
+      } catch (e) { setSync('That file could not be imported'); }
     });
     if (!BM.length) { const w = el('div', 'glass soon'); w.append(el('b', null, 'No bookmarks yet'), el('p', null, 'Click Import bookmarks file and pick the file Claude saved for you.'), imp); host.append(w); return; }
     const chips = el('div', 'chips bmchips');
     [['all', 'All'], ...BMC].forEach(([k, n]) => { const cnt = k === 'all' ? BM.length : BM.filter((b) => b.cat === k).length; if (k !== 'all' && !cnt) return; const b = el('button', 'chip' + (bmFilter === k ? ' on' : ''), n + ' ' + cnt); b.type = 'button'; b.addEventListener('click', () => { bmFilter = k; renderBookmarks(); }); chips.append(b); });
+    imp.classList.add('bmimp2'); imp.firstChild.textContent = 'Import or update from file'; chips.append(imp);
     host.append(chips);
     const L = BM.filter((b) => bmFilter === 'all' || b.cat === bmFilter), g = el('div', 'tgrid cgrid');
     L.forEach((b) => g.append(bmCard(b)));
