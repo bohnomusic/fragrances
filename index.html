@@ -1149,7 +1149,6 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (b.note) a.append(el('div', 'bnote', b.note));
     a.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); });
     c.append(a);
-    if (LK.length > 1) { const lr = el('div', 'blinks'); LK.forEach((l) => { const la = el('a', 'blink'); la.href = l.url; la.target = '_blank'; la.rel = 'noopener'; la.draggable = false; la.textContent = (l.site || 'Store') + (l.price ? ' ' + money(l.price) : ''); la.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); }); lr.append(la); }); c.append(lr); }
     const sel = el('select', 'bsel'); sel.setAttribute('aria-label', 'Category for ' + b.name);
     BMC.forEach(([k, n]) => { const o = el('option', null, n); o.value = k; if (k === b.cat) o.selected = true; sel.append(o); });
     sel.addEventListener('change', () => { b.cat = sel.value; saveBM(); renderBookmarks(); });
