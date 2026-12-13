@@ -215,6 +215,22 @@ body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!importan
 .pfr input:focus,.pfr textarea:focus{outline:none;border-color:var(--blue)}
 .pfbar{display:flex;gap:10px;align-items:center}
 .pfempty{padding:24px}
+.tyc{border:1px solid rgba(91,191,126,.25)}
+.tyc h2{color:var(--green)}
+.tyc>p{color:var(--fg);font-size:14.5px;line-height:1.5}
+.tys{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.tyk{color:var(--green);font-size:13px;font-weight:600;margin-top:10px}
+.tyn{color:var(--fg);font-size:13px;line-height:1.45;margin-top:6px;font-style:italic}
+.tyb{font:inherit;font-size:12.5px;color:var(--blue);background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin-top:10px;cursor:pointer;align-self:flex-start}
+.tyb:hover{border-color:var(--blue)}
+.tgbox{margin-top:18px;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:8px}
+.tgbox .tgr{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tgbox .tgr span{color:var(--muted);font-size:14px}
+.tgbox input{width:110px;font:inherit;font-size:14px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:38px}
+.tgbox input:focus{outline:none;border-color:var(--blue)}
+.tgbox .gs{color:var(--muted);font-size:13px;line-height:1.45}
+.tgbox .hit{color:var(--green);font-weight:600;font-size:14px}
+#dlgF textarea{width:100%;min-height:90px;font:inherit;font-size:14px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:8px;padding:10px}
 @media(max-width:900px){.pfgrid{columns:1}}
 @media(max-width:600px){.pfr{grid-template-columns:1fr;gap:6px}}
 .soon{padding:28px;max-width:640px}
@@ -985,7 +1001,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (gone(r)) { box.append(el('div', 'gt', 'Bought for Paul' + (b.name ? ' by ' + b.name : '')), el('div', 'gs', 'Marked ' + dstr(b.at))); return; }
     if (b) {
       box.classList.add('on');
-      box.append(el('div', 'gt', mine ? 'You marked this as bought' : 'Someone already bought this'), el('div', 'gs', mine ? 'Thank you. Paul sees it ' + REVEAL_DAYS + ' days after you marked it.' : 'Please pick a different fragrance from the wantlist.'));
+      box.append(el('div', 'gt', mine ? 'You marked this as bought' : 'Someone already bought this'), el('div', 'gs', mine ? 'Thank you so much. Paul sees it ' + REVEAL_DAYS + ' days after you marked it, so the surprise stays a surprise.' : 'Please pick a different fragrance from the wantlist.'));
       if (mine && Date.now() - b.at < DAY - 6e4) {
         const u = el('button', 'btn', 'Undo'); u.type = 'button';
         u.onclick = async () => { u.disabled = true; u.textContent = 'Undoing'; const ok = await undoBought(r.id); await loadBought(); renderAll(); if (!ok) alertLine(box, 'Undo did not go through. Try again.'); };
@@ -1015,11 +1031,17 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     rows.forEach((r) => {
       const b = B[r.id], c = el('a', 'card glass hov'); c.href = '#/f/' + r.id;
       const s = el('div', 'stage'); if (okUrl(r.img)) s.append(img(r.img, null, r.fragrance));
-      c.append(s, el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'ownk', (b.name ? 'From ' + b.name : 'From someone') + ' · ' + dstr(b.at)));
+      c.append(s, el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'ownk', (b.name ? 'From ' + b.name : 'From someone') + ' · ' + dstr(b.at)), el('div', 'tyk', 'Thank you' + (b.name ? ', ' + b.name : '')));
+      const tn = ((OV.thanks || {})[r.id] || '').trim(); if (tn) c.append(el('div', 'tyn', tn));
+      if (OWNER) { const tb = el('button', 'tyb own', tn ? 'Edit thank-you note' : 'Write a thank-you note'); tb.type = 'button'; tb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); thankDlg(r, b); }); c.append(tb); }
       g.append(c);
     });
   }
 
+  function thankDlg(r, b) {
+    openDlg('Thank-you note', 'Shows on Bought for me under ' + r.fragrance + (b.name ? ' for ' + b.name : '') + ' to see.', [['Cancel', '', closeDlg], ['Save', 'pri', () => { OV.thanks = OV.thanks || {}; const v = $('dlgF').querySelector('textarea').value.trim(); if (v) OV.thanks[r.id] = v; else delete OV.thanks[r.id]; saveOV(); closeDlg(); renderBought(); }]]);
+    const t = el('textarea'); t.maxLength = 300; t.value = (OV.thanks || {})[r.id] || ''; t.placeholder = 'Thank you so much, I love it'; t.setAttribute('aria-label', 'Thank-you note'); $('dlgF').append(t); $('dlgF').hidden = false; t.focus();
+  }
   function dealList() { return live().filter((r) => kind(r) === 'disc' && +r.retail > 0).map((r) => ({...r, save: saving(r), pct: Math.round(saving(r) / r.retail * 100)})).sort((a, b) => b.save - a.save).slice(0, 20); }
   function renderDeals() {
     const box = $('deals'); box.replaceChildren();
@@ -1159,6 +1181,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (pg === 'item') renderItem(decodeURIComponent(parts[1] || ''));
     if (pg === 'detail') { if (parts[0] === 'o') renderOwnedDetail(decodeURIComponent(parts[1] || '')); else renderDetail(decodeURIComponent(parts[1] || '')); } else if (pg !== 'item') document.title = 'Bohno\'s Wantlist';
     if (pg === 'compare') renderChart();
+    if (pg === 'detail' && parts[0] === 'f') tgBox('dTg', $('dNum').closest('.bigstat'), 'f-' + decodeURIComponent(parts[1] || '')); else { const o = $('dTg'); if (o) o.remove(); }
+    if (pg === 'item') tgBox('iTg', $('iNum').closest('.bigstat'), decodeURIComponent(parts[1] || ''));
     window.scrollTo({top: 0});
   }
 
@@ -1320,7 +1344,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     firebase.initializeApp(FBCFG);
     firebase.auth().onAuthStateChanged(async (u) => {
       fbUser = u || null; setSync('');
-      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); await loadNA(); if (P.length) seedItems(); } else { BM = []; bmLoaded = false; NA = []; naLoaded = false; }
+      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); await loadNA(); await loadTG(); if (P.length) seedItems(); } else { BM = []; bmLoaded = false; NA = []; naLoaded = false; }
       renderNewAdds();
       renderBookmarks(); renderOverview(); renderAuth(); if (location.hash.startsWith('#/i/')) route();
     });
@@ -1592,12 +1616,38 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     } catch (e) { btn.disabled = false; err.textContent = 'Could not save. Check your connection and try again'; }
   }
   $('naAdd').addEventListener('click', openAddItem);
+  /* ===== Price alerts. Paul sets the price he wants to pay on any wantlist fragrance or item. Private Firestore doc bookmarks/alerts (field json, item id to price, Paul-only under the bookmarks rule). Hits show on the item page and in a Hit your price row on Overview, owner only. ===== */
+  const TGDOC = FSU + '/bookmarks/alerts';
+  let TG = (() => { try { return JSON.parse(localStorage.getItem('pfw-tg')) || {}; } catch (e) { return {}; } })();
+  async function loadTG() { if (!fbUser) return; try { const tok = await fbUser.getIdToken(); const r = await fetch(TGDOC, {cache: 'no-store', headers: {Authorization: 'Bearer ' + tok}}); if (!r.ok) return; const j = await r.json(); const v = j.fields && j.fields.json && j.fields.json.stringValue; if (v) { TG = JSON.parse(v); try { localStorage.setItem('pfw-tg', v); } catch (e) {} } } catch (e) {} }
+  async function saveTG() {
+    try { localStorage.setItem('pfw-tg', JSON.stringify(TG)); } catch (e) {}
+    if (!fbUser) { setSync('Saved on this device only. Sign in to save everywhere'); return; }
+    setSync('Saving');
+    try { const tok = await fbUser.getIdToken(); const r = await fetch(TGDOC + '?updateMask.fieldPaths=json&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(TG)}, at: {timestampValue: new Date().toISOString()}}})}); setSync(r.ok ? 'Saved on every device' : 'Could not save. This Google account is not allowed to edit'); } catch (e) { setSync('Could not save. Check your connection'); }
+  }
+  function tgCur(key) {
+    if (key.startsWith('f-')) { const r = P.find((x) => x.id === key.slice(2)); if (!r) return 0; const k = kind(r); return k === 'disc' || k === 'full' ? +r.price : 0; }
+    const x = items().find((y) => y.id === key); return x ? +x.price || 0 : 0;
+  }
+  const tgHits = () => Object.keys(TG).filter((k) => { const c = tgCur(k); return c > 0 && c <= TG[k]; });
+  function tgBox(hostId, after, key) {
+    let box = $(hostId); if (box) box.remove(); if (!OWNER || !after) return;
+    box = el('div', 'tgbox own'); box.id = hostId; after.after(box);
+    const t = +TG[key] || 0, cur = tgCur(key);
+    box.append(el('div', 'mono', 'Price alert'));
+    if (t && cur > 0 && cur <= t) box.append(el('div', 'hit', 'Hit your price. It is ' + money(cur) + ' now, your price is ' + money(t) + '.'));
+    const row = el('div', 'tgr'), inp = el('input'); inp.type = 'number'; inp.min = '1'; inp.step = '1'; inp.inputMode = 'numeric'; inp.placeholder = 'Your price'; inp.setAttribute('aria-label', 'Your price in dollars'); if (t) inp.value = t;
+    const sv = el('button', 'giftbtn', t ? 'Update' : 'Set price'); sv.type = 'button';
+    sv.addEventListener('click', async () => { const v = Math.round(+inp.value); if (v > 0) TG[key] = v; else delete TG[key]; await saveTG(); tgBox(hostId, after, key); renderOverview(); });
+    row.append(el('span', null, '$'), inp, sv);
+    if (t) { const cl = el('button', 'btn', 'Clear'); cl.type = 'button'; cl.addEventListener('click', async () => { delete TG[key]; await saveTG(); tgBox(hostId, after, key); renderOverview(); }); row.append(cl); }
+    box.append(row, el('div', 'gs', t ? 'You get flagged when a price check finds it at ' + money(t) + ' or less.' : 'Set the price you want to pay. You get flagged when a price check finds it at that price or less.'));
+  }
   /* ===== Gift preferences. Firestore doc site/prefs (field json, an object of row key to text). Anyone can read it, only Paul can write it. The layout lives in PFDEF. Empty rows are hidden from visitors. ===== */
   const PFDEF = [
-    {t: 'Sizes', d: 'What fits.', r: [['shirt', 'Shirts and tees'], ['fit', 'Fit'], ['hoodie', 'Hoodies and jackets'], ['pants', 'Pants (waist x inseam)'], ['shorts', 'Shorts'], ['shoes', 'Shoes (US men)'], ['socks', 'Socks'], ['hat', 'Hats'], ['ring', 'Ring'], ['watch', 'Watch wrist']]},
-    {t: 'Style', d: 'What Paul actually wears and uses.', r: [['colors', 'Colors'], ['brands', 'Brands'], ['stores', 'Stores'], ['metals', 'Metals and finishes']]},
+    {t: 'Sizes', d: 'What fits.', r: [['shirt', 'Shirts and tees'], ['fit', 'Fit'], ['hoodie', 'Hoodies and jackets'], ['pants', 'Pants (waist x inseam)'], ['shorts', 'Shorts'], ['shoes', 'Shoes (US men)'], ['socks', 'Socks'], ['ring', 'Ring'], ['watch', 'Watch wrist']]},
     {t: 'Scents', d: 'Fragrances have their own wantlist. This is the short version.', r: [['scentlike', 'Loves'], ['scentno', 'Not a fan of'], ['candles', 'Candles and home scents']]},
-    {t: 'Food and drink', d: 'Easy wins.', r: [['snacks', 'Snacks'], ['sweets', 'Sweets'], ['drinks', 'Drinks'], ['coffee', 'Coffee order'], ['eats', 'Favorite places to eat'], ['allergy', 'Allergies']]},
     {t: 'Into right now', d: 'Hobbies and interests, in case nothing on the list fits.', r: [['hobbies', 'Hobbies'], ['music', 'Music'], ['games', 'Games and platforms'], ['experiences', 'Experiences']]},
     {t: 'Good to know', d: 'Gift cards, what to skip, and how to keep it a surprise.', r: [['giftcards', 'Gift cards'], ['skip', 'Please skip'], ['have', 'Already has'], ['note', 'Note from Paul']]}
   ];
@@ -1624,7 +1674,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       });
       host.append(c);
     });
-    if (!host.children.length || (!OWNER && !shown)) { host.replaceChildren(); const e = el('div', 'glass pfempty'); e.append(el('p', null, 'Paul has not filled this in yet. Check the wantlist for now.')); host.append(e); }
+    const ty = el('div', 'pfc glass tyc'); ty.append(el('h2', null, 'Thank you'), el('p', null, 'Thanks for thinking of me. Whatever you pick, from the list or not, it means a lot.'), el('div', 'tys', 'Paul')); host.append(ty);
+    if (!OWNER && !shown) { host.replaceChildren(); const e = el('div', 'glass pfempty'); e.append(el('p', null, 'Paul has not filled this in yet. Check the wantlist for now.')); host.append(e); }
   }
   $('pfCog').addEventListener('click', () => { pfEd = !pfEd; renderPF(); });
   $('pfSave').addEventListener('click', async () => { $('pfHost').querySelectorAll('[data-k]').forEach((i) => { const v = i.value.trim(); if (v) PF[i.dataset.k] = v; else delete PF[i.dataset.k]; }); if (await savePF()) { pfEd = false; renderPF(); } });
@@ -1713,6 +1764,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const S8 = stars();
     const tg = el('div', 'tgrid'); tg.dataset.list = 'stars';
     S8.forEach((id, i) => { const x = byId(id); if (x) tg.append(card(x, {rank: i + 1})); });
+    const H = OWNER ? tgHits().map((k) => items().find((y) => y.id === k)).filter(Boolean) : [];
+    if (H.length) { const hr = el('div', 'orow rec'); H.forEach((x) => hr.append(card(x, {cat: true}))); ov.append(section('hits', 'Hit your price', String(H.length), null, hr, false)); }
     ov.append(section('stars', 'Top picks', S8.length + ' of 8', null, tg, true, 'Drag to reorder your top picks. Tap a star to take one out.'));
     const rec = items().slice().sort((a, b) => a.age - b.age).slice(0, 5), rr = el('div', 'orow rec');
     rec.forEach((x) => rr.append(card(x, {cat: true})));
