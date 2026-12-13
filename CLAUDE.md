@@ -77,6 +77,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
    - Signing in. connect.js runs on bohnoswantlist.com and copies Paul's Firebase refresh token from the site's IndexedDB (firebaseLocalStorageDb) into chrome.storage.local. The popup trades it for an ID token at securetoken.googleapis.com with the public web API key and calls the Firestore REST API. So Paul only has to open the site once while signed in. If the token stops working the popup shows Connect once with an Open Bohno's Wantlist button.
    - Saving. A category writes newadds/n-<id>. + New category adds {key, name, desc} to site/cats (before the Bookmarks-only ones) and then writes the new add. Bookmarks reads bookmarks/list, appends {id c-<id>, cat misc, src chrome}, and writes it back.
    - Tested Dec 12 2026 in Chromium with fake Firestore responses (Keychron JSON-LD page, Amazon style page, new category, Bookmarks).
+- [x] 6. Add item button on New adds (Dec 12 2026, Paul asked for it). One form, Save to (Fragrances, every category, Bookmarks), Link, Name, Price. It writes a new add the same way the extension does (img empty, Claude fills it in the check). Bookmarks picks go straight into bookmarks/list. This replaces the parked Add a fragrance box.
 - [x] 5. Firebase rule published and extension 1.0.1 loaded unpacked from Documents/Claude Things/Bohno's Wantlist/extension (Dec 12 2026). Paul's first test adds were a fragrance (Lira by Xerjoff from Aura Fragrance) and a robot vacuum in Home Things.
    - How Claude reads and publishes New adds. newadds is Paul-only, and the built-in browser cannot sign in as Paul. Use Claude in Chrome (Paul's real Chrome, already signed in on bohnoswantlist.com) and run page JavaScript there. The compat SDK makes window.firebase global, so firebase.auth().currentUser.getIdToken() gives a token for Firestore REST calls (read newadds, write items, delete newadds). Ask Paul before the first write each session.
 
@@ -121,7 +122,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Bookmarks is for things Paul might want someday. Owner only. One button moves an item from Bookmarks into a real category.
 
 ## Parked ideas (Paul said not now, Dec 12 2026)
-- An owner Add a fragrance box (paste a Fragrantica link) and Check buttons (everything, one category, one item) with a queue. Paul will just ask Claude in chat to add or check things. Revisit only if a better way to run checks without his Mac shows up (a GitHub Actions price robot that rechecks known links was discussed, not built).
+- Check buttons (everything, one category, one item) with a queue. Paul will just ask Claude in chat to add or check things. Revisit only if a better way to run checks without his Mac shows up (a GitHub Actions price robot that rechecks known links was discussed, not built).
 
 ## Still open (ask Paul)
 - Does the I bought this button and 30 day surprise reveal apply to non-fragrance items?
