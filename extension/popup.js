@@ -97,7 +97,8 @@ async function loadCats() {
   CATL.filter((c) => !c.bm).forEach((c) => opt(c.key, c.name));
   opt('__bm', 'Bookmarks');
   opt('__new', '+ New category');
-  if (last && [...sel.options].some((o) => o.value === last)) sel.value = last;
+  if (G.frag) sel.value = 'fragrances';
+  else if (last && [...sel.options].some((o) => o.value === last)) sel.value = last;
 }
 
 function showPreview() {
@@ -161,7 +162,6 @@ async function start() {
   $('dest').addEventListener('change', () => { const n = $('dest').value === '__new'; $('newCat').hidden = !n; if (n) $('newCat').focus(); });
   $('add').addEventListener('click', add);
   $('name').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); add(); } });
-  const catsP = loadCats();
   const q = new URLSearchParams(location.search).get('tab');
   const [tab] = q ? [await chrome.tabs.get(+q)] : await chrome.tabs.query({active: true, currentWindow: true});
   try {
@@ -170,10 +170,14 @@ async function start() {
     const r = res && res.result; if (!r) throw 0;
     G = {url: cleanUrl(r.url || tab.url), name: r.name || tab.title || '', img: r.img || '', price: +r.price || 0, site: ''};
     G.site = storeName(G.url, r.site);
+    if (/(^|\.)fragrantica\.com$/.test(new URL(G.url).hostname) && /\/perfume\//.test(G.url)) {
+      G.site = 'Fragrantica'; G.price = 0; G.frag = true;
+      G.name = G.name.replace(/\s+(perfume|cologne)\s+-\s+a\s+.*$/i, '').replace(/\s+for\s+(women and men|women|men)$/i, '').trim();
+    }
   } catch (e) {
     G = {url: tab && tab.url ? cleanUrl(tab.url) : '', name: (tab && tab.title) || '', img: '', price: 0, site: tab && tab.url ? storeName(tab.url, '') : ''};
     if (!tab || !/^https?:/.test(tab.url || '')) say('Open a product page first', 'bad');
   }
-  showPreview(); await catsP;
+  showPreview(); await loadCats();
 }
 start();
