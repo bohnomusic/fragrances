@@ -475,6 +475,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         </div>
       </div>
       <a href="#/bookmarks" data-p="bookmarks" class="own"><svg viewBox="0 0 24 24"><path d="M7 4h10v17l-5-4-5 4z"/></svg>Bookmarks<span class="tag">Only you</span></a>
+      <a href="#/newadds" data-p="newadds" class="own"><svg viewBox="0 0 24 24"><path d="M4 13h4l2 3h4l2-3h4"/><path d="M5 13 7 5h10l2 8v6H5z"/></svg>New adds<span class="tag">Only you</span></a>
     </nav>
     <div class="navk mono">Fragrances at a glance</div>
     <div class="glance">
@@ -500,6 +501,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
     <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>Paul's fragrance wantlist at a glance. Discount sites are the way to go, so the best deals are right here.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
+    <section class="page" id="p-newadds" hidden><div class="phead"><div><h1>New adds</h1><p>Things you added with the Chrome extension, newest first. Claude checks each one, finds the best stores, then moves it into its category. Only you see this page.</p></div></div><div class="chost"></div></section>
     <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday, newest first. Saved from Chrome and TikTok. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
       <div class="phead">
@@ -951,7 +953,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const h = location.hash.replace(/^#\/?/, '') || 'overview';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' ? 'detail' : parts[0] === 'i' ? 'item' : parts[0];
-    const pg = ['overview', 'fragrances', ...CATS.filter((c) => c.k !== 'fragrances').map((c) => c.k), 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
+    const pg = ['overview', 'fragrances', ...CATS.filter((c) => c.k !== 'fragrances').map((c) => c.k), 'bookmarks', 'newadds', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
     const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg === 'item' ? itemBack() : pg)));
@@ -1112,7 +1114,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     firebase.initializeApp(FBCFG);
     firebase.auth().onAuthStateChanged(async (u) => {
       fbUser = u || null; setSync('');
-      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); if (P.length) seedItems(); } else { BM = []; bmLoaded = false; }
+      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); await loadNA(); if (P.length) seedItems(); } else { BM = []; bmLoaded = false; NA = []; naLoaded = false; }
+      renderNewAdds();
       renderBookmarks(); renderOverview(); renderAuth(); if (location.hash.startsWith('#/i/')) route();
     });
   }
@@ -1290,6 +1293,40 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (!L.length) g.append(el('p', 'empty0', bmQ ? 'No bookmarks match that search.' : 'Nothing here yet.'));
     host.append(section('bmk', bmFilter === 'all' ? 'Newest first' : BMN[bmFilter], L.length + ' bookmarks', null, g, true, 'Tap the × to remove a bookmark. Use the menu on a card to change its category.'));
   }
+  /* ===== New adds. Firestore collection newadds, one doc per add (field json). Paul-only read and write. The Chrome extension creates them. Claude checks each one, publishes it to the items collection and deletes it here. ===== */
+  let NA = [], naLoaded = false;
+  async function loadNA() {
+    try {
+      const tok = await fbUser.getIdToken(); let out = [], pt = '';
+      for (let i = 0; i < 10; i++) { const r = await fetch(FSU + '/newadds?pageSize=300' + (pt ? '&pageToken=' + encodeURIComponent(pt) : ''), {cache: 'no-store', headers: {Authorization: 'Bearer ' + tok}}); if (!r.ok) { naLoaded = false; return; } const j = await r.json(); (j.documents || []).forEach((d) => { try { const v = JSON.parse(d.fields.json.stringValue); v.id = d.name.split('/').pop(); out.push(v); } catch (e) {} }); pt = j.nextPageToken; if (!pt) break; }
+      NA = out.sort((a, b) => (b.at || 0) - (a.at || 0)); naLoaded = true;
+    } catch (e) { naLoaded = false; }
+  }
+  async function delNA(id) {
+    try { const tok = await fbUser.getIdToken(); const r = await fetch(FSU + '/newadds/' + encodeURIComponent(id), {method: 'DELETE', headers: {Authorization: 'Bearer ' + tok}}); setSync(r.ok ? 'Saved on every device' : 'Could not save. This Google account is not allowed to edit'); return r.ok; } catch (e) { setSync('Could not save. Check your connection'); return false; }
+  }
+  function renderNewAdds() {
+    const sec = $('p-newadds'); if (!sec) return;
+    const host = sec.querySelector('.chost'); host.replaceChildren();
+    if (!fbUser) { host.append(el('p', 'empty0', 'Sign in with the button at the top right to see your New adds.')); return; }
+    if (!naLoaded) { host.append(el('p', 'empty0', 'Could not load your New adds. Refresh the page.')); return; }
+    const g = el('div', 'tgrid cgrid');
+    NA.forEach((n) => {
+      const c = el('div', 'oc glass hov bmc'); c.dataset.id = n.id;
+      const a = el('a', 'bml'); a.draggable = false; a.href = /^https:\/\//.test(n.url || '') ? n.url : '#/newadds'; a.target = '_blank'; a.rel = 'noopener';
+      const stg = el('div', 'stg'); if (/^https:\/\//.test(n.img || '')) stg.append(img(n.img, null, n.name)); else stg.innerHTML = SV(CICON[n.cat] || TAGICON); a.append(stg);
+      a.append(el('div', 'house', (n.catName || CATN[n.cat] || BMN[n.cat] || n.cat || '') + ' · ' + ago(n.at || 0)), el('div', 'fname', n.name || 'Untitled'));
+      const m = el('div', 'meta'); if (+n.price) m.append(el('span', 'pblue', money(+n.price))); m.append(el('span', 'at', n.site || '')); a.append(m);
+      a.append(el('div', 'bnote', 'Waiting for Claude to check'));
+      a.addEventListener('click', (e) => { if (c.closest('.sec.ed')) e.preventDefault(); });
+      c.append(a);
+      const xb = el('button', 'ob x'); xb.type = 'button'; xb.innerHTML = SV('<path d="M6 6l12 12M18 6 6 18"/>'); xb.setAttribute('aria-label', 'Remove ' + (n.name || 'this add'));
+      xb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); $('dlgL').hidden = true; openDlg('Remove this new add', 'Are you sure you want to remove ' + (n.name || 'this') + ' from your New adds?', [['No', '', closeDlg], ['Yes, remove', 'red', async () => { closeDlg(); if (await delNA(n.id)) { NA = NA.filter((x) => x.id !== n.id); renderNewAdds(); } }]]); });
+      c.append(xb); g.append(c);
+    });
+    if (!NA.length) g.append(el('p', 'empty0', 'Nothing waiting. Add things with the Chrome extension and they show up here.'));
+    host.append(section('na', 'Waiting for a check', NA.length + (NA.length === 1 ? ' item' : ' items'), null, g, true, 'Tap the × to remove an add you did not mean to make.'));
+  }
   const DEALSITES = /tiktok|amazon|ebay|depop|walmart|temu|thriftbooks|poshmark|grailed|woot|mercari|aliexpress/i;
   function itemFind(id) {
     const b = BM.find((x) => x.id === id);
@@ -1343,7 +1380,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     document.title = x.name + ' · Bohno\'s Wantlist';
     document.querySelectorAll('#nav a').forEach((n) => n.classList.toggle('on', n.dataset.p === x.from));
   }
-  function rerender() { applyOrder(); renderOverview(); renderGrid(); renderDeals(); renderRows(); renderOwned(); }
+  function rerender() { applyOrder(); renderNewAdds(); renderOverview(); renderGrid(); renderDeals(); renderRows(); renderOwned(); }
   function renderOverview() {
     applyOrder();
     renderCats();

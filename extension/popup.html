@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bohno's Wantlist</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <b class="word">Bohno's <span>Wantlist</span></b>
+    <img class="me" src="paul.jpg" alt="Paul">
+  </header>
+
+  <section id="connect" class="glass card" hidden>
+    <b>Connect once</b>
+    <p>Open Bohno's Wantlist in this Chrome while you are signed in. Then come back and click the extension again.</p>
+    <button id="openSite" class="btn" type="button">Open Bohno's Wantlist</button>
+  </section>
+
+  <main id="form" hidden>
+    <div class="glass card prev">
+      <div class="pic" id="pic"></div>
+      <div class="pinfo">
+        <span class="mono" id="store"></span>
+        <textarea id="name" rows="3" aria-label="Name" placeholder="Name"></textarea>
+        <label class="price"><span>$</span><input id="price" inputmode="decimal" aria-label="Price" placeholder="0.00"></label>
+      </div>
+    </div>
+
+    <label class="mono lab" for="dest">Save to</label>
+    <div class="selw"><select id="dest"></select></div>
+    <input id="newCat" class="field" placeholder="New category name" aria-label="New category name" hidden maxlength="40">
+
+    <button id="add" class="add" type="button">Add</button>
+    <p id="msg" class="msg" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

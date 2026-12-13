@@ -24,6 +24,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 ## Files
 - index.html is the whole site (plain JavaScript, one file, no build step).
 - CNAME, .nojekyll, assets/paul.jpg.
+- extension/ is the Chrome extension (see Checklists, step 4). Paul's copy lives on his Mac and is loaded unpacked, so after changing it send him a new zip and have him click the reload arrow on chrome://extensions.
 - data/prices.json (80 fragrances), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
 
 ## What is live now (Dec 12 2026)
@@ -70,9 +71,13 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 ### Build progress, Chrome extension prep (Dec 12 2026)
 - [x] 1. Custom categories. index.html reads Firestore doc site/cats (field json, an array of {key, name, one, desc, bm}). bm true means Bookmarks only (EDC, Guns, Misc). Defaults live in CATDEF in index.html and are used until site/cats exists. The sidebar links, category pages (section.page.catp), Overview rows, Your stats and Bookmarks chips are all built from it. saveCats() writes it (Paul signed in). Live Dec 12 2026.
 - [x] 2. Items in Firestore. index.html lists the items collection (one doc per item, field json with the whole item plus cat and at). If it is empty it uses data/items.json, and when Paul is signed in it copies those 52 items in automatically (seedItems, commit endpoint). Items can carry links [{site,url,price}] for Deals and Retail rows. Pushed Dec 12 2026.
-- [ ] 3. Private New adds section (Firestore, Paul-only read and write, needs a new rule Paul pastes in the Firebase console).
-- [ ] 4. The Chrome extension.
-- [ ] 5. Walk Paul through loading it unpacked, one step at a time.
+- [x] 3. New adds page #/newadds (owner only, sidebar link with Only you tag). Firestore collection newadds, one doc per add (field json {cat, catName, name, price, site, url, img, at}, plus cat and at). Rule match /newadds/{id} allow read, write if isPaul(). Cards open the store link, cog edit mode gives × with a Yes or No confirm. No Publish now button.
+- [x] 4. The Chrome extension, folder extension/ in this repo (Manifest V3, loaded unpacked). Popup has the wordmark left and Paul's photo right, a preview card (photo, store, editable name and price), a Save to dropdown (every non-Bookmarks category from site/cats, then Bookmarks, then + New category) and a big blue Add button. It remembers the last pick.
+   - Grabbing. JSON-LD Product, then Amazon selectors (#productTitle, #landingImage data-old-hires, .a-price .a-offscreen), then og and product:price tags, then the page title. Links are cleaned (Amazon becomes /dp/ASIN, utm, ref, tag and similar removed). Store names come from a small map (Amazon, eBay, TikTok Shop and others), then og:site_name, then the domain.
+   - Signing in. connect.js runs on bohnoswantlist.com and copies Paul's Firebase refresh token from the site's IndexedDB (firebaseLocalStorageDb) into chrome.storage.local. The popup trades it for an ID token at securetoken.googleapis.com with the public web API key and calls the Firestore REST API. So Paul only has to open the site once while signed in. If the token stops working the popup shows Connect once with an Open Bohno's Wantlist button.
+   - Saving. A category writes newadds/n-<id>. + New category adds {key, name, desc} to site/cats (before the Bookmarks-only ones) and then writes the new add. Bookmarks reads bookmarks/list, appends {id c-<id>, cat misc, src chrome}, and writes it back.
+   - Tested Dec 12 2026 in Chromium with fake Firestore responses (Keychron JSON-LD page, Amazon style page, new category, Bookmarks).
+- [ ] 5. Walk Paul through the Firebase rule and loading it unpacked, one step at a time.
 
 ### Fragrance detail page, notes and info (approved Dec 12 2026, build AFTER the Chrome extension, Paul's call)
 - Fragrantica link on every fragrance. https://www.fragrantica.com/perfume/x/x-FID.html opens the right page for any FID, but store the real canonical address (read it from the page) as fragUrl.
