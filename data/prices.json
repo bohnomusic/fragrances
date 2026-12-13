@@ -4266,7 +4266,68 @@
     "options": [],
     "retailSite": "",
     "retailLink": "",
-    "fid": 100243
+    "fid": 100243,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/atralia/quantum",
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Pineapple",
+          "img": "https://media.parfumo.com/notes_png/21/21_c8b2e7a88752251d10a5ada6a0626047683a6409_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Chinese osmanthus absolute",
+          "img": "https://media.parfumo.com/notes_png/3c/3c_4392b84ad729cb64f3ece6a45355a8fb526218f6_1200.png"
+        },
+        {
+          "n": "Jasmine",
+          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+        },
+        {
+          "n": "Juniper berry",
+          "img": "https://media.parfumo.com/notes_png/22/22_30f004af8c5e505c0cd01e0c88031f30025fbdce_1200.png"
+        },
+        {
+          "n": "Orange blossom",
+          "img": "https://media.parfumo.com/notes_png/77/77_b9e4b4fbf9f4b0465347763a7ff981dd3d336094_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Ambergris",
+          "img": "https://media.parfumo.com/notes_png/04/04_62cd899d4a511c4e74f3c0e0465cfb38d868c5dc_1200.png"
+        },
+        {
+          "n": "El Salvadorian peru balsam",
+          "img": "https://media.parfumo.com/notes_png/85/85_e749c51ee4331418b599a4973586a4b4909e27c8_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Oakmoss",
+          "img": "https://media.parfumo.com/notes_png/25/25_13a7b2d617b89bd3cad484bb4edd58ebf005a95f_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Fresh",
+      "Fruity",
+      "Citrus",
+      "Floral",
+      "Spicy"
+    ],
+    "about": "Pineapple, blackcurrant and bergamot open fresh and fruity in a familiar, crowd pleasing way. Osmanthus, jasmine and orange blossom add a soft floral glow, with juniper keeping it crisp. Ambergris, musk and oakmoss give a clean, mineral dry down warmed by a little peru balsam. A confident daytime scent for spring and summer."
   },
   {
     "id": "chemin-damande",
@@ -7531,7 +7592,68 @@
     ],
     "retailSite": "",
     "retailLink": "",
-    "fid": 56324
+    "fid": 56324,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Dior/sauvage-parfum",
+    "notes": {
+      "top": [
+        {
+          "n": "Mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Calabrian bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Sichuan pepper",
+          "img": "https://media.parfumo.com/notes_png/72/72_3ae82440d4f760189519c49ce4cc3012afb613a0_1200.png"
+        },
+        {
+          "n": "Lavender",
+          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
+        },
+        {
+          "n": "Nutmeg",
+          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Ambroxan",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        },
+        {
+          "n": "Virginia cedar",
+          "img": "https://media.parfumo.com/notes_png/e2/e2_9e422e09a228d3b61f9b92095e97d5c501c3a7ac_1200.png"
+        },
+        {
+          "n": "Papua New Guinean vanilla absolute",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Sri Lankan sandalwood",
+          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Spicy",
+      "Fresh",
+      "Woody",
+      "Synthetic",
+      "Sweet"
+    ],
+    "about": "Mandarin and bergamot open smooth and rounded rather than sharp. Sichuan pepper, lavender and nutmeg give the heart a gentle spice. The dry down is the star, with sandalwood, vanilla, tonka and ambroxan making it creamy, woody and warm. A richer, cozier Sauvage for evenings and cooler months."
   },
   {
     "id": "clean-getaway",
