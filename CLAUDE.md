@@ -58,6 +58,13 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Dec 13 2026. Bookmarks to New adds (Paul's request). Each bookmark card has a Move to New adds button, the bookmark's item page #/i/<id> has a big Move to New adds button, and on desktop a bookmark card can be dragged onto the New adds link in the sidebar (it gets a dashed blue outline while dragging). bmToNA() writes newadds/n-<id> with from bookmarks, bmCat, note and links kept, then removes it from bookmarks/list. Bookmark categories that are real categories (Tech, Books, Clothes, Home Things) carry over. EDC, Guns and Misc bookmarks go to Misc (Paul's call, no need for lots of categories). A small toast confirms the move.
 - Dec 13 2026. Dropdown search (Paul's pick, nothing on the page moves). Overview has Search everything (wantlist fragrances, every category item, and Already own for the owner). Fragrances home has Search the wantlist (wantlist only, never owned). Up to 8 matches with picture, name, tag and house or store, and price. Arrow keys, Enter and Esc work. qsMake() in index.html.
 
+## Saving credits (Paul's rule Dec 13 2026, same accuracy)
+- Reuse saved scripts in tools/ instead of rewriting them. tools/parfumo.js (notes lookup, paste into one page.evaluate in a parfumo.com tab), tools/merge_notes.py (merges result lines into data/prices.json and data/owned.json). After the next price check, save that in-page Shopify matcher as tools/shopify-check.js the same way.
+- Browser. Open a tab with about:blank then page.goto, never tabs.create(url) or tabs.get, because those print the whole page outline (thousands of tokens). One tab per site, reused. Scripts return only short result lines.
+- Search. WebSearch standard mode first, and only fetch pages that are needed for a price or a check.
+- Screenshots. Look at only the one or two that show the change, not every size.
+- Replies to Paul stay short.
+
 ## Owner mode
 - https://bohnoswantlist.com/?owner=on sets localStorage pfw-owner. ?owner=off clears it. It is ON in Paul's laptop Chrome and on his iPhone.
 - Owner mode hides unrevealed Bought marks and the I bought this box (surprise mode), and shows the cogs, Your stats and Bookmarks. Visitors get body.visitor, which hides those.
