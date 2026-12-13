@@ -233,15 +233,25 @@ body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!importan
 #dlgF textarea{width:100%;min-height:90px;font:inherit;font-size:14px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:8px;padding:10px}
 @media(max-width:900px){.pfgrid{columns:1}}
 @media(max-width:600px){.pfr{grid-template-columns:1fr;gap:6px}}
-.sfoot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding:12px 18px;border-radius:16px}
-.sfl{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.sfoot .mono{color:#a9d6e7}
-.sft{font-size:13px;color:#cfe6ee}
-.sfn{display:flex;gap:6px;flex-wrap:wrap}
-.sfn a{font-size:12.5px;color:#fff;text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid transparent}
-.sfn a::after{content:' ↗';color:#a9d6e7}
-.sfn a:hover{border-color:rgba(169,214,231,.4)}
-@media(max-width:600px){.sfoot{padding:12px 14px}.sfn a{padding:6px 8px 6px 0}}
+.main{display:flex;flex-direction:column;min-height:calc(100vh - 36px);padding-bottom:0!important}
+.main>.page:not([hidden]){margin-bottom:34px}
+.sfoot{margin-top:auto;padding:10px 16px 10px;border-radius:16px}
+.sfr{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap}
+.sfn{display:flex;gap:4px;flex-wrap:wrap;margin-left:-8px}
+.sfn a{font-size:13px;color:var(--fg);text-decoration:none;padding:5px 8px;border-radius:8px;border:1px solid transparent}
+.sfn a::after{content:' ↗';color:var(--muted)}
+.sfn a:hover{border-color:var(--line)}
+.sfl{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sft{font-size:13px;color:var(--fg)}
+.sfb{display:flex;gap:6px 18px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:8px;padding-top:8px;font-size:10px;color:var(--dim)}
+.sfb a{color:var(--muted);text-decoration:none}
+.sfb a:hover{color:var(--fg);text-decoration:underline}
+.prv{max-width:720px;display:flex;flex-direction:column;gap:16px}
+.prv .glass{padding:20px 22px}
+.prv h2{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:16px;margin:0 0 8px}
+.prv p{margin:0 0 8px;color:var(--muted);line-height:1.55}
+.prv p:last-child{margin-bottom:0}
+@media(max-width:980px){.main{min-height:calc(100vh - 28px)}}
 .soon{padding:28px;max-width:640px}
 .soon p{margin:8px 0 0;color:var(--muted)}
 
@@ -601,6 +611,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>Paul's fragrance wantlist at a glance. Discount sites are the way to go, so the best deals are right here.</p></div><div class="phr"><div class="qs"><label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="frQ" placeholder="Search the wantlist" aria-label="Search the wantlist" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="frQL"></label><div class="qsl glass" id="frQL" role="listbox" hidden></div></div></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-newadds" hidden><div class="phead"><div><h1>New adds</h1><p>Things you added here or with the Chrome extension, newest first. Claude checks each one, finds the best stores, then moves it into its category. Only you see this page.</p></div><div class="phr own"><button class="dbtn pri" id="naAdd" type="button">Add item</button></div></div><div class="chost"></div></section>
     <section class="page" id="p-prefs" hidden><div class="phead"><div><h1>Gift preferences</h1><p>Sizes, favorites and the stuff Paul is into, for when you want to get him something that is not on the wantlist.</p></div><div class="phr own pfbar"><button class="dbtn pri" id="pfSave" type="button" hidden>Save</button><button class="cog" id="pfCog" type="button" aria-label="Edit gift preferences" aria-pressed="false"></button></div></div><div class="pfgrid" id="pfHost"></div></section>
+    <section class="page" id="p-privacy" hidden><div class="phead"><div><h1>Privacy</h1><p>A personal wantlist. No ads, no visitor accounts and no tracking.</p></div></div><div class="prv">
+      <div class="glass"><h2>What gets saved</h2><p>When you mark a gift with I bought this, the site saves that it was bought, the time, and your first name if you type one. Paul sees your name 30 days later, so the surprise stays a surprise.</p><p>Your browser also keeps a small note so you can undo your mark for 24 hours. That note stays on your device.</p></div>
+      <div class="glass"><h2>Where it lives</h2><p>Gift marks are stored with Google Firebase. The site also loads fonts from Google Fonts and product pictures from the stores that sell each item, and those sites can see a visit the way any website does.</p></div>
+      <div class="glass"><h2>Want your name taken off</h2><p>Message Paul on <a href="https://www.instagram.com/bohnomusic" target="_blank" rel="noopener">Instagram</a> and he will remove it.</p></div>
+      <div class="glass"><h2>Prices</h2><p>Prices are checked by hand from time to time and change often. Always check the store before you buy.</p></div>
+    </div></section>
     <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday, newest first. Saved from Chrome and TikTok. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
       <div class="phead">
@@ -723,7 +739,10 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         <thead><tr><th class="num" data-t="retail" data-k="rank" data-type="rank">#</th><th data-t="retail" data-k="name" data-type="text">Site</th><th data-t="retail" data-k="type" data-type="text">Type</th><th data-t="retail" data-k="note" data-type="text">Notes</th></tr></thead>
         <tbody id="retailrows"></tbody></table></div></div>
     </section>
-    <footer class="sfoot lit"><div class="sfl"><span class="mono">Thank you</span><span class="sft">Thanks for stopping by. It means a lot.</span></div><nav class="sfn" aria-label="Paul elsewhere"><a href="https://www.bohnodesign.com/" target="_blank" rel="noopener">bohnodesign.com</a><a href="https://hipsvids.tumblr.com/" target="_blank" rel="noopener">HIPS Vids</a><a href="https://www.tiktok.com/@bohnocreates" target="_blank" rel="noopener">TikTok</a></nav></footer>
+    <footer class="sfoot glass">
+      <div class="sfr"><nav class="sfn" aria-label="Paul elsewhere"><a href="https://www.bohnodesign.com/" target="_blank" rel="noopener">bohnodesign</a><a href="https://hipsvids.tumblr.com/" target="_blank" rel="noopener">HIPS Vids</a><a href="https://www.instagram.com/bohnomusic" target="_blank" rel="noopener">Instagram</a></nav><div class="sfl"><span class="mono">Thank you</span><span class="sft">Thanks for stopping by. It means a lot.</span></div></div>
+      <div class="sfb mono"><span>© <span id="cyr">2026</span> Bohno's Wantlist</span><a href="#/privacy">Privacy</a><span>Prices change often. Check the store before you buy.</span></div>
+    </footer>
   </main>
 </div>
 <script>
@@ -1181,7 +1200,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const h = location.hash.replace(/^#\/?/, '') || 'overview';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' || parts[0] === 'o' ? 'detail' : parts[0] === 'i' ? 'item' : parts[0];
-    const pg = ['overview', 'fragrances', ...CATS.filter((c) => c.k !== 'fragrances').map((c) => c.k), 'bookmarks', 'newadds', 'prefs', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
+    const pg = ['overview', 'fragrances', ...CATS.filter((c) => c.k !== 'fragrances').map((c) => c.k), 'bookmarks', 'newadds', 'prefs', 'privacy', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
     const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? (parts[0] === 'o' ? 'owned' : 'wantlist') : pg === 'item' ? itemBack() : pg)));
@@ -1258,7 +1277,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     {key: 'misc', name: 'Misc', desc: 'Everything else Paul wants that does not fit another category. Tap one to see where to buy it.'},
     {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}
   ];
-  const CATRES = ['overview', 'fragrances', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought', 'f', 'i', 'newadds', 'prefs'];
+  const CATRES = ['overview', 'fragrances', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought', 'f', 'i', 'newadds', 'prefs', 'privacy'];
   const TAGICON = '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>';
   let CATL = [], CATS = [], CATN = {}, BMC = [], BMN = {}, CICON = {};
   /* Misc is a real category (Paul Dec 13 2026). It is always there and always the last main category. */
@@ -1690,7 +1709,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
   $('pfCog').addEventListener('click', () => { pfEd = !pfEd; renderPF(); });
   $('pfSave').addEventListener('click', async () => { $('pfHost').querySelectorAll('[data-k]').forEach((i) => { const v = i.value.trim(); if (v) PF[i.dataset.k] = v; else delete PF[i.dataset.k]; }); if (await savePF()) { pfEd = false; renderPF(); } });
-  renderPF(); loadPF();
+  renderPF(); loadPF(); { const y = $('cyr'); if (y) y.textContent = Math.max(2026, new Date().getFullYear()); }
   function renderNewAdds() {
     const sec = $('p-newadds'); if (!sec) return;
     const host = sec.querySelector('.chost'); host.replaceChildren();
