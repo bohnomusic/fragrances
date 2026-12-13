@@ -69,7 +69,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 
 ### Build progress, Chrome extension prep (Dec 12 2026)
 - [x] 1. Custom categories. index.html reads Firestore doc site/cats (field json, an array of {key, name, one, desc, bm}). bm true means Bookmarks only (EDC, Guns, Misc). Defaults live in CATDEF in index.html and are used until site/cats exists. The sidebar links, category pages (section.page.catp), Overview rows, Your stats and Bookmarks chips are all built from it. saveCats() writes it (Paul signed in). Live Dec 12 2026.
-- [ ] 2. Move published non-fragrance items into the Firestore items collection (data/items.json stays the seed).
+- [x] 2. Items in Firestore. index.html lists the items collection (one doc per item, field json with the whole item plus cat and at). If it is empty it uses data/items.json, and when Paul is signed in it copies those 52 items in automatically (seedItems, commit endpoint). Items can carry links [{site,url,price}] for Deals and Retail rows. Pushed Dec 12 2026.
 - [ ] 3. Private New adds section (Firestore, Paul-only read and write, needs a new rule Paul pastes in the Firebase console).
 - [ ] 4. The Chrome extension.
 - [ ] 5. Walk Paul through loading it unpacked, one step at a time.

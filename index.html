@@ -1112,7 +1112,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     firebase.initializeApp(FBCFG);
     firebase.auth().onAuthStateChanged(async (u) => {
       fbUser = u || null; setSync('');
-      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); } else { BM = []; bmLoaded = false; }
+      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); await loadBM(); if (P.length) seedItems(); } else { BM = []; bmLoaded = false; }
       renderBookmarks(); renderOverview(); renderAuth(); if (location.hash.startsWith('#/i/')) route();
     });
   }
@@ -1135,6 +1135,30 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const byId = (id) => items().find((x) => x.id === id);
   const SV = (d) => '<svg viewBox="0 0 24 24">' + d + '</svg>';
   applyCats(CATDEF);
+  /* ===== Items. Published non-fragrance items live in the Firestore items collection, one doc per item (field json holds the whole item, plus cat and at). Anyone can read, only Paul can write. data/items.json is the seed, used until the collection has items. ===== */
+  let ITEMSRC = 'seed';
+  async function loadItemsRemote() {
+    try {
+      let out = [], tok = '';
+      for (let i = 0; i < 20; i++) {
+        const r = await fetch(FSU + '/items?pageSize=300' + (tok ? '&pageToken=' + encodeURIComponent(tok) : ''), {cache: 'no-store'}); if (!r.ok) return null;
+        const j = await r.json();
+        (j.documents || []).forEach((d) => { try { const v = JSON.parse(d.fields.json.stringValue); v.id = d.name.split('/').pop(); if (v.id && v.name && v.cat) out.push(v); } catch (e) {} });
+        tok = j.nextPageToken; if (!tok) break;
+      }
+      return out;
+    } catch (e) { return null; }
+  }
+  const itemDoc = (x) => ({update: {name: FS + '/items/' + x.id, fields: {json: {stringValue: JSON.stringify(x)}, cat: {stringValue: x.cat}, at: {timestampValue: new Date().toISOString()}}}});
+  async function writeItems(writes) {
+    if (!fbUser || !writes.length) return false;
+    try { const tok = await fbUser.getIdToken(); for (let i = 0; i < writes.length; i += 400) { const r = await fetch(FSU + ':commit', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({writes: writes.slice(i, i + 400)})}); if (!r.ok) return false; } return true; } catch (e) { return false; }
+  }
+  async function seedItems() {
+    if (ITEMSRC !== 'seed' || !ITEMS.length || !fbUser) return;
+    const ok = await writeItems(ITEMS.map(itemDoc));
+    if (ok) { ITEMSRC = 'firestore'; setSync('Copied ' + ITEMS.length + ' items to Firestore'); } else setSync('Could not copy items to Firestore');
+  }
   const COG = SV('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>');
   const STAR = '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>';
   function card(x, opts) {
@@ -1271,7 +1295,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const b = BM.find((x) => x.id === id);
     if (b) return {from: 'bookmarks', cat: b.cat, catName: BMN[b.cat] || 'Misc', name: b.name, img: b.img, note: b.note, at: b.at, links: (Array.isArray(b.links) && b.links.length ? b.links : [{site: b.site, url: b.url, price: b.price}])};
     const t = ITEMS.find((x) => x.id === id);
-    if (t) return {from: t.cat, cat: t.cat, catName: CATN[t.cat] || '', name: t.name, img: t.img, note: '', links: [{site: t.site, url: t.link, price: t.price}]};
+    if (t) return {from: t.cat, cat: t.cat, catName: CATN[t.cat] || '', name: t.name, img: t.img, note: t.note || '', links: (Array.isArray(t.links) && t.links.length ? t.links : [{site: t.site, url: t.link, price: t.price}])};
     return null;
   }
   let ITEMFROM = 'bookmarks';
@@ -1409,9 +1433,10 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   $('ogrid').dataset.list = 'owned';
   $('grid').dataset.list = 'fragrances'; sortable($('grid')); sortable($('ogrid'));
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => []), loadCats()]).then(([p, s, rr, oo, bb, it, cl]) => {
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => []), loadCats(), loadItemsRemote()]).then(([p, s, rr, oo, bb, it, cl, ri]) => {
     if (cl) applyCats(cl);
-    ITEMS = it || []; P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
+    if (ri && ri.length) { ITEMS = ri; ITEMSRC = 'firestore'; } else ITEMS = it || [];
+    if (fbUser) seedItems(); P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
     applyOrder(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
