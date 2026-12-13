@@ -194,6 +194,7 @@ body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!importan
 .search{display:flex;align-items:center;gap:10px;padding:0 14px;height:44px;border-radius:12px;min-width:260px}
 .search svg{width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:1.8;stroke-linecap:round}
 .search input{flex:1;background:transparent;border:0;outline:0;color:var(--fg);font:inherit;font-size:14px;height:100%}
+.bmsearch{margin:0 0 14px;max-width:420px}
 .search:focus-within{box-shadow:var(--edge),var(--lift),0 0 0 1px var(--blue)}
 
 .fbar{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:14px 20px;margin-bottom:20px}
@@ -982,7 +983,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const CICON = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
   let ITEMS = [];
   const CATN = {tech: 'Tech', books: 'Book', clothes: 'Clothes', home: 'Home Things'};
-  let BM = [], bmLoaded = false, bmFilter = 'all';
+  let BM = [], bmLoaded = false, bmFilter = 'all', bmQ = '';
   const BMC = [['tech', 'Tech'], ['books', 'Books'], ['clothes', 'Clothes'], ['home', 'Home Things'], ['edc', 'EDC'], ['guns', 'Guns'], ['misc', 'Misc']];
   const BMN = Object.fromEntries(BMC);
   const ago = (t) => { const d = Math.floor((Date.now() / 1000 - t) / 86400); return d < 1 ? 'Today' : d < 2 ? 'Yesterday' : d < 30 ? d + ' days ago' : d < 365 ? Math.floor(d / 30) + ' months ago' : Math.floor(d / 365) + (d < 730 ? ' year ago' : ' years ago'); };
@@ -1093,7 +1094,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       let host = sec.querySelector('.chost'); if (!host) { host = el('div', 'chost'); sec.append(host); }
       const L = catList(k), g = el('div', 'tgrid cgrid'); g.dataset.list = k;
       L.forEach((x) => g.append(card(x, {x: true})));
-      if (!L.length) g.append(el('p', 'empty0', 'Nothing here yet.'));
+      if (!L.length) g.append(el('p', 'empty0', bmQ ? 'No bookmarks match that search.' : 'Nothing here yet.'));
       host.replaceChildren(section('pg-' + k, 'All items', L.length + ' items', null, g, true, 'Drag to reorder. Star up to 8 top picks. Tap the × to remove an item.'));
     });
     renderFragHome();
@@ -1161,6 +1162,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function renderBookmarks() {
     const sec = $('p-bookmarks'); if (!sec) return;
     const old = sec.querySelector('.soon'); if (old) old.remove();
+    let srch = sec.querySelector('.bmsearch');
+    if (!srch) { srch = el('label', 'search glass bmsearch'); srch.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>'; const qi = el('input'); qi.type = 'search'; qi.placeholder = 'Search bookmarks'; qi.setAttribute('aria-label', 'Search bookmarks'); qi.addEventListener('input', () => { bmQ = qi.value.trim().toLowerCase(); renderBookmarks(); }); srch.append(qi); sec.insertBefore(srch, sec.querySelector('.chost')); }
+    srch.hidden = !(fbUser && bmLoaded && BM.length);
     let host = sec.querySelector('.chost'); if (!host) { host = el('div', 'chost'); sec.append(host); }
     host.replaceChildren();
     if (!fbUser) { host.append(el('p', 'empty0', 'Sign in with the button at the top right to see your Bookmarks.')); return; }
@@ -1182,9 +1186,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     [['all', 'All'], ...BMC].forEach(([k, n]) => { const cnt = k === 'all' ? BM.length : BM.filter((b) => b.cat === k).length; if (k !== 'all' && !cnt) return; const b = el('button', 'chip' + (bmFilter === k ? ' on' : ''), n + ' ' + cnt); b.type = 'button'; b.addEventListener('click', () => { bmFilter = k; renderBookmarks(); }); chips.append(b); });
     imp.classList.add('bmimp2'); imp.firstChild.textContent = 'Import or update from file'; chips.append(imp);
     host.append(chips);
-    const L = BM.filter((b) => bmFilter === 'all' || b.cat === bmFilter), g = el('div', 'tgrid cgrid');
+    const L = BM.filter((b) => (bmFilter === 'all' || b.cat === bmFilter) && (!bmQ || [b.name, b.site, b.note, BMN[b.cat]].concat((b.links || []).map((l) => l.site)).join(' ').toLowerCase().includes(bmQ))), g = el('div', 'tgrid cgrid');
     L.forEach((b) => g.append(bmCard(b)));
-    if (!L.length) g.append(el('p', 'empty0', 'Nothing here yet.'));
+    if (!L.length) g.append(el('p', 'empty0', bmQ ? 'No bookmarks match that search.' : 'Nothing here yet.'));
     host.append(section('bmk', bmFilter === 'all' ? 'Newest first' : BMN[bmFilter], L.length + ' bookmarks', null, g, true, 'Tap the × to remove a bookmark. Use the menu on a card to change its category.'));
   }
   const DEALSITES = /tiktok|amazon|ebay|depop|walmart|temu|thriftbooks|poshmark|grailed|woot|mercari|aliexpress/i;
