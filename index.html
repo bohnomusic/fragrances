@@ -84,8 +84,11 @@ button{font:inherit;color:inherit}
 .oc .meta .at{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .oc .cat{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
 .oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.oc .rk{position:absolute;top:10px;left:10px;z-index:2;width:22px;height:22px;border-radius:50%;background:var(--mustard);color:var(--bg);display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:11px;line-height:1;box-shadow:0 2px 8px rgba(242,179,61,.3)}
-.oc .rk.r2{font-size:9.5px}
+.oc.hasrk{overflow:hidden}
+.oc .rk{position:absolute;top:-1px;left:-1px;z-index:2;width:36px;height:30px;background:var(--bg);color:var(--mustard);border-bottom-right-radius:12px;display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:12px;line-height:1}
+.oc .rk::before,.oc .rk::after{content:"";position:absolute;width:12px;height:12px;border-top-left-radius:12px;box-shadow:-4px -4px 0 4px var(--bg);pointer-events:none}
+.oc .rk::before{top:1px;left:100%}.oc .rk::after{top:100%;left:1px}
+.oc .rk.r2{font-size:11px}
 .oc .was{font-size:12px;color:var(--dim);text-decoration:line-through}
 .oc .dsave{align-self:flex-start;margin-top:8px;padding:4px 9px;border-radius:8px;background:var(--green);border:1px solid var(--green);color:#07140c;font-weight:700;font-size:12.5px;white-space:nowrap}
 .ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
@@ -1352,7 +1355,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const c = el('a', 'oc glass hov'); c.dataset.id = x.id; c.draggable = false;
     c.href = x.fid ? '#/f/' + x.fid : '#/i/' + encodeURIComponent(x.id);
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
-    if (opts.rank) { const rk = el('span', 'rk' + (opts.rank > 9 ? ' r2' : ''), String(opts.rank)); rk.setAttribute('aria-label', 'Number ' + opts.rank); c.append(rk); }
+    if (opts.rank) { const rk = el('span', 'rk' + (opts.rank > 9 ? ' r2' : ''), String(opts.rank)); rk.setAttribute('aria-label', 'Number ' + opts.rank); c.append(rk); c.classList.add('hasrk'); }
     else if (opts.cat) c.append(el('span', 'pill ok cat', (CATS.find((k) => k.k === x.cat) || {n: ''}).n));
     c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
     const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); if (opts.deal) m.append(el('span', 'was', money(opts.deal.retail))); else m.append(el('span', 'at', x.site || '')); c.append(m);
