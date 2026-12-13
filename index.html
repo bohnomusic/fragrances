@@ -84,10 +84,10 @@ button{font:inherit;color:inherit}
 .oc .meta .at{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .oc .cat{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
 .oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.oc .rk{position:absolute;top:10px;left:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:14px;line-height:1;box-shadow:0 2px 10px rgba(93,177,209,.35)}
+.oc .rk{position:absolute;top:10px;left:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--mustard);color:var(--bg);display:grid;place-items:center;font-family:var(--wide);font-weight:800;font-size:14px;line-height:1;box-shadow:0 2px 10px rgba(242,179,61,.35)}
 .oc .rk.r2{font-size:12px}
 .oc .was{font-size:12px;color:var(--dim);text-decoration:line-through}
-.oc .dsave{align-self:flex-start;margin-top:8px;padding:4px 9px;border-radius:8px;background:rgba(91,191,126,.12);border:1px solid rgba(91,191,126,.35);color:var(--green);font-weight:700;font-size:12.5px;white-space:nowrap}
+.oc .dsave{align-self:flex-start;margin-top:8px;padding:4px 9px;border-radius:8px;background:var(--green);border:1px solid var(--green);color:#07140c;font-weight:700;font-size:12.5px;white-space:nowrap}
 .ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
 .ob svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ob.x{left:8px;background:#2a1712;color:var(--orange);box-shadow:inset 0 0 0 1px rgba(240,83,28,.4)}
@@ -112,15 +112,20 @@ button{font:inherit;color:inherit}
 .sec .sh .all{margin-left:6px}
 .orow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) 108px;gap:14px}
 .orow.rec{grid-template-columns:repeat(5,minmax(0,1fr))}
+.sec:not(.ed) .orow.ten>.seeall{grid-column:6;grid-row:1/3}
 .sec.ed .orow{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
 .seeall{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-decoration:none;text-align:center;padding:12px}
 .seeall b{font-size:14px;color:var(--blue)}
 .seeall span{font-family:var(--mono);font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
 .explore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media(max-width:760px){.explore{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.xt{display:flex;flex-direction:column;gap:4px;padding:16px;text-decoration:none}
-.xt .xi{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;margin-bottom:8px;background:rgba(93,177,209,.1);border:1px solid rgba(93,177,209,.3)}
-.xt .xi svg{width:19px;height:19px;fill:none;stroke:var(--blue);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.xt{display:grid;grid-template-columns:76px 1fr;align-items:stretch;padding:0;overflow:hidden;text-decoration:none;--c:var(--blue);--ct:rgba(93,177,209,.12)}
+.xt .xb{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:16px}
+.xt .xi{display:grid;place-items:center;background:var(--ct);border-right:1px solid var(--line)}
+.xt .xi svg{width:32px;height:32px;fill:none;stroke:var(--c);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
+.xt:hover .xi svg{transform:translateY(-3px) scale(1.12)}
+.xt.c-green{--c:var(--green);--ct:rgba(91,191,126,.12)}.xt.c-mustard{--c:var(--mustard);--ct:rgba(242,179,61,.12)}.xt.c-orange{--c:var(--orange);--ct:rgba(240,83,28,.12)}
+@media (prefers-reduced-motion:reduce){.xt .xi svg{transition:none}.xt:hover .xi svg{transform:none}}
 .xt b{font-size:14.5px}.xt span{font-size:13px;color:var(--muted)}
 .chost.ov{display:flex;flex-direction:column;gap:34px}
 .chost .stats{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
@@ -135,7 +140,7 @@ button{font:inherit;color:inherit}
 .cog.on{background:var(--bluegrad);color:#08161c;border-color:transparent}
 .phr{display:flex;gap:10px;align-items:center}
 .wled .card .top .pill{visibility:hidden}
-@media(max-width:760px){.orow,.orow.rec{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sec:not(.ed) .orow>.oc:nth-child(5){display:none}.orow .seeall{grid-column:1/-1;flex-direction:row;gap:10px;min-height:48px}}
+@media(max-width:760px){.orow,.orow.rec{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sec:not(.ed) .orow:not(.ten)>.oc:nth-child(5){display:none}.sec:not(.ed) .orow.ten>.seeall{grid-column:1/-1;grid-row:auto}.orow .seeall{grid-column:1/-1;flex-direction:row;gap:10px;min-height:48px}}
 .bmchips{margin:0 0 18px;flex-wrap:wrap}
 .bmimp{display:inline-flex;align-items:center;margin-top:14px;cursor:pointer}
 .bmv{margin-top:10px;font:inherit;font-size:12.5px;font-weight:600;color:var(--blue);background:rgba(0,0,0,.3);border:1px solid rgba(93,177,209,.45);border-radius:10px;padding:8px 10px;min-height:40px;width:100%;cursor:pointer}
@@ -289,7 +294,7 @@ select option{background:#18181c;color:var(--fg)}
 .owngrid .card .stage{height:150px}
 .owngrid .card .fname{font-size:14px}
 .otop{display:flex;align-items:center;gap:8px;min-height:22px;margin-bottom:6px}
-.orank{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--blue)}
+.orank{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--mustard)}
 .owngrid .card{position:relative}
 .owngrid .card .ob{position:absolute;top:10px;right:10px}
 #p-owned .phead .search{flex:1;max-width:320px;min-width:220px}
@@ -305,7 +310,7 @@ select option{background:#18181c;color:var(--fg)}
 .pill.bad{color:var(--orange);background:rgba(240,83,28,.1);border-color:rgba(240,83,28,.25)}
 .pill.warn{color:var(--mustard);background:rgba(242,179,61,.1);border-color:rgba(242,179,61,.25)}
 .pill.trust{color:var(--green);background:rgba(91,191,126,.1);border-color:rgba(91,191,126,.25)}
-.rank{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.rank{font-family:var(--mono);font-size:11px;color:var(--mustard)}
 .empty{color:var(--muted);padding:30px 4px}
 
 .dnav{display:flex;justify-content:space-between;align-items:center;margin:4px 0 16px;gap:10px}
@@ -402,7 +407,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 
 .deals{display:flex;flex-direction:column;gap:12px}
 .deal{display:grid;grid-template-columns:44px 54px minmax(0,1fr) 150px auto;gap:18px;align-items:center;padding:14px 20px;text-decoration:none}
-.deal .dr{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:20px;color:var(--dim)}
+.deal .dr{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:20px;color:var(--mustard)}
 .deal img{width:54px;height:66px;object-fit:contain}
 .deal .dp{text-align:right}
 .deal .dp b{display:block;font-family:var(--wide);font-stretch:125%;font-size:22px;color:var(--blue)}
@@ -1373,21 +1378,17 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     let host = sec.querySelector('.chost'); if (!host) { host = el('div', 'chost ov'); sec.append(host); }
     host.replaceChildren();
     const A = live(), disc = A.filter((r) => kind(r) === 'disc'), deals = disc.filter((r) => +r.retail > 0).sort((a, b) => saving(b) - saving(a));
-    const best = deals.find((r) => !NO_BIGGEST.includes(r.id));
-    const tiles = el('div', 'stats');
-    [['Wantlist', String(listP().length), '#/wantlist'], ['In stock', String(disc.length), '#/wantlist?show=disc'], ['Best deals', String(Math.min(10, deals.length)), '#/deals'], ['Biggest saving', best ? money(Math.round(saving(best))) : '', best ? '#/f/' + best.id : '#/deals']].forEach(([t, v, h]) => { const a = el('a', 'stat glass hov lk'); a.href = h; a.append(el('span', 'mono', t), el('b', null, v)); tiles.append(a); });
-    host.append(tiles);
     const L = catList('fragrances'), row = el('div', 'orow'); row.dataset.list = 'fragrances';
-    (ED['fh-want'] ? L : L.slice(0, 5)).forEach((x, i) => row.append(card(x, {x: true, rank: i + 1})));
+    row.classList.add('ten'); (ED['fh-want'] ? L : L.slice(0, 10)).forEach((x, i) => row.append(card(x, {x: true, rank: i + 1})));
     if (!ED['fh-want']) row.append(seeAllTile('#/wantlist', L.length));
     host.append(section('fh-want', 'Most wanted', L.length + ' items', '#/wantlist', row, true, 'Drag to reorder. Star up to 8 top picks. Tap the × to remove an item.'));
     const byFid = Object.fromEntries(items().filter((x) => x.fid).map((x) => [x.fid, x]));
-    const drow = el('div', 'orow');
-    let dn = 0; deals.slice(0, 5).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {rank: ++dn, deal: {save: saving(r), retail: +r.retail, pct: Math.round(saving(r) / r.retail * 100)}})); });
+    const drow = el('div', 'orow ten');
+    let dn = 0; deals.slice(0, 10).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {rank: ++dn, deal: {save: saving(r), retail: +r.retail, pct: Math.round(saving(r) / r.retail * 100)}})); });
     drow.append(seeAllTile('#/deals', Math.min(10, deals.length)));
     host.append(section('fh-deals', 'Best deals', null, '#/deals', drow, true, 'Star up to 8 top picks.'));
     const ex = el('div', 'explore');
-    [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic]) => { const a = el('a', 'xt glass hov'); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); a.append(i, el('b', null, t), el('span', null, d)); ex.append(a); });
+    [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic], n) => { const a = el('a', 'xt glass hov ' + ['c-blue', 'c-green', 'c-mustard', 'c-orange', 'c-blue', 'c-green'][n]); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); const tb = el('span', 'xb'); tb.append(el('b', null, t), el('span', null, d)); a.append(i, tb); ex.append(a); });
     host.append(section('fh-more', 'More fragrance pages', null, null, ex, false));
   }
   const WANT0 = {};
