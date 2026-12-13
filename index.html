@@ -79,9 +79,9 @@ button{font:inherit;color:inherit}
 .oc .fname{font-size:14px}
 .oc .meta{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
 .oc .meta .at{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.oc .cat{position:absolute;top:10px;left:12px}
+.oc .cat,.oc .rk{position:static;order:-1;align-self:flex-start;margin:0 0 8px}
 .oc .smp{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.oc .rk{position:absolute;top:10px;left:12px;font-family:var(--mono);font-size:11px;color:var(--blue)}
+.oc .rk{font-family:var(--mono);font-size:11px;color:var(--blue)}
 .ob{display:none;position:absolute;top:8px;width:30px;height:30px;border-radius:50%;place-items:center;border:0;cursor:pointer;z-index:3}
 .ob svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ob.x{left:8px;background:#2a1712;color:var(--orange);box-shadow:inset 0 0 0 1px rgba(240,83,28,.4)}
@@ -90,7 +90,7 @@ button{font:inherit;color:inherit}
 .ob.st.on svg{fill:var(--mustard)}
 .sec.ed .ob{display:grid}
 .sec.ed .oc .rk,.sec.ed .oc .cat,.sec.ed .oc .smp{display:none}
-.sec.ed .oc{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.sec.ed .oc{padding-top:48px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
 .sec.ed .oc .stg img{pointer-events:none}
 .oc.drag{opacity:.55;box-shadow:var(--edge),0 0 0 1px var(--blue)}
 .oc.flash{box-shadow:var(--edge),var(--lift),0 0 0 2px var(--mustard)}
