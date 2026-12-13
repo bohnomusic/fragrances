@@ -87,7 +87,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Parfumo note pictures are transparent PNGs at media.parfumo.com/notes_png/... with a hashed name, so read each address from the perfume page (img inside the pyramid, alt is the note name). Drop the ?width part and add ?width=96&aspect_ratio=1:1 for a sharp 48 pixel display.
 - Parfumo perfume pages look like https://www.parfumo.com/Perfumes/Creed/wild-vetiver. Find each by searching Parfumo, then confirm the house, name and concentration match before using it. Store it as parfumoUrl. Parfumo opens fine in the built-in browser (no verify check).
 - Description. Fragrantica's description text is their writing and Parfumo's is only a one line label, so the site copies neither. Claude writes each one in its own words from the notes and accords, about 4 sentences covering the opening, the heart, the dry down and when to wear it. No em dashes, colons or semicolons. Paul approved this sample for Wild Vetiver on Dec 12 2026. "Bright and green from the first spray. Bergamot and two kinds of pepper give it a cool, tingly start, then a soft rose with geranium and blackcurrant bud takes over. Vetiver sits underneath with cedar and amberwood, so it dries down clean and a little earthy instead of heavy. An easy daytime scent for spring and summer, polished enough for the office."
-- Sample built and live Dec 12 2026 on Bijou Zafran (#1). In the right column under Discount sites, an About this scent card (our description, accord chips, Fragrantica and Parfumo buttons) and a Notes card (Top, Heart, Base rows, centered note pictures with names). renderInfo(r) in index.html. Fragrances without fragUrl link to https://www.fragrantica.com/perfume/x/x-FID.html, which opens the right page. Cards hide parts with no data. Accords come from Parfumo (same source as the notes).
+- Samples live on Bijou Zafran (#1) and Carlisle (7 listings, to see a long page). Dec 13 2026 Paul asked for a slightly smaller Notes card (note pictures 40 pixels, tighter spacing). In the right column under Discount sites, an About this scent card (our description, accord chips, Fragrantica and Parfumo buttons) and a Notes card (Top, Heart, Base rows, centered note pictures with names). renderInfo(r) in index.html. Fragrances without fragUrl link to https://www.fragrantica.com/perfume/x/x-FID.html, which opens the right page. Cards hide parts with no data. Accords come from Parfumo (same source as the notes).
 - Parfumo search page is https://www.parfumo.com/s_perfumes_x.php?in=1&order=&filter=QUERY (checked Dec 12 2026). Parfumo shows a cookie consent box, the page can still be read behind it.
 - Next, fill the other 79 the same way after Paul OKs the sample.
 - Reading Fragrantica. The built-in browser gets a Cloudflare "Verify you are human" check that Claude must not click. WebFetch reads Fragrantica pages (canonical address, accords).
@@ -102,9 +102,9 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 6. Check every link opens. US sites only.
 7. Test locally, overlap check, push, check the live site.
 
-### Running a fragrance check
-1. Prices and stock for every fragrance (see Fragrance data notes).
-2. Fill any missing fragUrl, notes, accords or about.
+### Running a fragrance check ("Run a full check" or "Run a full price check")
+1. Prices and stock only, on our discount and retail sites, for every fragrance and item, plus the new adds (Paul's rule Dec 13 2026). Do NOT recheck fragUrl, Parfumo notes, accords or the about text. Those are filled once when a fragrance is added.
+2. Only fill fragUrl, notes, accords or about where a fragrance is still missing them.
 3. Update checked dates, test locally, push, check live.
 
 ### Before every push

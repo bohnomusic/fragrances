@@ -249,7 +249,69 @@
     ],
     "retailSite": "",
     "retailLink": "",
-    "fid": 33514
+    "fid": 33514,
+    "fragUrl": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Carlisle-33514.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Carlisle",
+    "notes": {
+      "top": [
+        {
+          "n": "Nutmeg",
+          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
+        },
+        {
+          "n": "Green apple",
+          "img": "https://media.parfumo.com/notes_png/84/84_411f124ef477fb6c12319ea1bc99c5c6ed3e2ef7_1200.png"
+        },
+        {
+          "n": "Saffron",
+          "img": "https://media.parfumo.com/notes_png/ba/ba_1940048892689612dd5a157038c42b448395501d_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        },
+        {
+          "n": "Davana",
+          "img": "https://media.parfumo.com/notes_png/10/10_498ba73e43f6be971b592b1815e2ef276ed70f31_1200.png"
+        },
+        {
+          "n": "Osmanthus",
+          "img": "https://media.parfumo.com/notes_png/3c/3c_4392b84ad729cb64f3ece6a45355a8fb526218f6_1200.png"
+        },
+        {
+          "n": "Rose",
+          "img": "https://media.parfumo.com/notes_png/79/79_fe1a4e5d21f0bbfd4c20b78bc2f3ccbe5cf38b59_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Opoponax",
+          "img": "https://media.parfumo.com/notes_png/a1/a1_ba03463f020f6c2f555e6925277c5cbba4c9123b_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Spicy",
+      "Sweet",
+      "Oriental",
+      "Woody",
+      "Gourmand"
+    ],
+    "about": "Rich and spiced right from the start. Nutmeg and saffron warm up a crisp green apple, then tonka and a boozy, fruity davana blend with soft rose and osmanthus. It dries down to creamy vanilla with earthy patchouli, sweet opoponax resin and smooth sandalwood, deep and cozy without turning cloying. A cold weather evening scent for fall and winter."
   },
   {
     "id": "ormonde-man",
