@@ -1314,7 +1314,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     NA.forEach((n) => {
       const c = el('div', 'oc glass hov bmc'); c.dataset.id = n.id;
       const a = el('a', 'bml'); a.draggable = false; a.href = /^https:\/\//.test(n.url || '') ? n.url : '#/newadds'; a.target = '_blank'; a.rel = 'noopener';
-      const stg = el('div', 'stg'); if (/^https:\/\//.test(n.img || '')) stg.append(img(n.img, null, n.name)); else stg.innerHTML = SV(CICON[n.cat] || TAGICON); a.append(stg);
+      const stg = el('div', 'stg'); if (/^https:\/\//.test(n.img || '')) stg.append(img(n.img, null, n.name)); else stg.innerHTML = SV(n.cat === 'fragrances' ? '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/>' : (CICON[n.cat] || TAGICON)); a.append(stg);
       a.append(el('div', 'house', (n.catName || CATN[n.cat] || BMN[n.cat] || n.cat || '') + ' · ' + ago(n.at || 0)), el('div', 'fname', n.name || 'Untitled'));
       const m = el('div', 'meta'); if (+n.price) m.append(el('span', 'pblue', money(+n.price))); m.append(el('span', 'at', n.site || '')); a.append(m);
       a.append(el('div', 'bnote', 'Waiting for Claude to check'));

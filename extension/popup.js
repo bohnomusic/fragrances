@@ -93,6 +93,7 @@ async function loadCats() {
   const sel = $('dest'), last = (await chrome.storage.local.get('bwLast')).bwLast;
   sel.replaceChildren();
   const opt = (v, t) => { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.append(o); };
+  opt('fragrances', 'Fragrances');
   CATL.filter((c) => !c.bm).forEach((c) => opt(c.key, c.name));
   opt('__bm', 'Bookmarks');
   opt('__new', '+ New category');
@@ -129,7 +130,8 @@ async function add() {
         await fsPatch('/site/cats', {json: {stringValue: JSON.stringify(next)}, at: {timestampValue: new Date().toISOString()}}, tok);
         cat = key; catName = nm;
       }
-    } else if (dest !== '__bm') catName = (CATL.find((c) => c.key === dest) || {}).name || '';
+    } else if (dest === 'fragrances') catName = 'Fragrances';
+    else if (dest !== '__bm') catName = (CATL.find((c) => c.key === dest) || {}).name || '';
 
     if (dest === '__bm') {
       const list = (await fsGetJson('/bookmarks/list', tok)) || [];
