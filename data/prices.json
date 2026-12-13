@@ -12,7 +12,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://fragrancelord.com/products/ormonde-jayne-bijou-zafran-eau-de-parfum-spray?variant=52923967406378",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.126910.webp",
@@ -102,7 +102,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.scentsangel.com/products/precious-liquid-sangria-oak-eau-de-parfum?variant=44277211529474",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105059.webp",
@@ -134,11 +134,21 @@
     "bottle": "Tester with cap",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/ex-nihilo-speed-legends?variant=44102009290811",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96549.webp",
-    "options": [],
+    "options": [
+      {
+        "site": "ZGO Perfumery",
+        "price": 385.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://zgoperfumery.com/products/ex-nihilo-speed-legend-eau-de-parfum?variant=50108759245103",
+        "status": "Sold out"
+      }
+    ],
     "retailSite": "",
     "retailLink": "",
     "fid": 96549
@@ -156,7 +166,7 @@
     "bottle": "Boxed, price with coupon",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-full-throttle/eau-de-parfum",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137663.webp",
@@ -178,7 +188,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://fragrance-nevaeh.com/products/parfums-de-marly-carlisle?variant=67884470468915",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.33514.webp",
@@ -195,7 +205,7 @@
       {
         "site": "AuraFragrance",
         "price": 229.99,
-        "size": "125 ml",
+        "size": "124 ml",
         "bottle": "Boxed",
         "stock": "ok",
         "link": "https://www.aurafragrance.com/products/carlisle-parfums-de-marly-unisex-edp?variant=39410524323903",
@@ -229,12 +239,39 @@
         "status": "In stock"
       },
       {
+        "site": "Aromatrail",
+        "price": 199.0,
+        "size": "125 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.aromatrail.com/products/parfums-de-marly-carlisle-eau-de-parfum-4-2-oz?variant=47687764607200",
+        "status": "Sold out"
+      },
+      {
         "site": "Venba Fragrance",
         "price": 219.99,
         "size": "125 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.venbafragrance.com/products/parfums-de-marly-carlisle-edp-new-packaging?variant=47975567589598",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 274.95,
+        "size": "125 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/parfums-de-marly-carlisle-eau-de-parfum-for-men?variant=44740234477749",
+        "status": "Sold out"
+      },
+      {
+        "site": "ForeverLux",
+        "price": 315.37,
+        "size": "124 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.foreverlux.com/products/parfums-de-marly-carlisle-4-2-oz-edp-unisex?variant=45652428062870",
         "status": "Sold out"
       },
       {
@@ -326,7 +363,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://zgoperfumery.com/products/ormonde-jayne-ormonde-man-eau-de-parfum?variant=50327937024303",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.4931.webp",
@@ -371,13 +408,13 @@
     "house": "Guerlain",
     "size": "100 ml",
     "site": "Fragrance Flex",
-    "price": null,
+    "price": 125.03,
     "retail": null,
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 11",
-    "link": "https://fragflex.com/products/guerlainlhommeidealcologneforte-man",
+    "checked": "Dec 13",
+    "link": "https://fragflex.com/products/guerlainlhommeidealcologneforte-man?variant=45735527579705",
     "note": "2025 release. Perfume.com lists it but shows no price",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121205.webp",
     "options": [],
@@ -420,7 +457,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://zgoperfumery.com/products/maison-francis-kurkdjian-amyris-homme-eau-de-toilette?variant=48017960337711",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.15566.webp",
@@ -444,6 +481,15 @@
         "status": "Sold out"
       },
       {
+        "site": "Aromatrail",
+        "price": 165.0,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aromatrail.com/products/maison-francis-kurkdjian-amyris-homme-eau-de-toilette-70ml?variant=47547125170400",
+        "status": "Sold out"
+      },
+      {
         "site": "FragranceLord",
         "price": 190.0,
         "size": "70 ml",
@@ -455,7 +501,7 @@
       {
         "site": "AuraFragrance",
         "price": 214.98,
-        "size": "70 ml",
+        "size": "71 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/amyris-homme-maison-francis-kurkdjian-for-men-edt?variant=41155335389247",
@@ -479,7 +525,7 @@
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://zgoperfumery.com/products/anti-nashi-toro-eau-de-parfum?variant=52134639730991",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.113890.webp",
@@ -501,7 +547,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://fragrance-nevaeh.com/products/torino22?variant=49593938411827",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.77059.webp",
@@ -529,18 +575,18 @@
         "price": 215.0,
         "size": "50 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://parfumsraffy.com/products/xerjoff-torino-22?variant=47378820333800",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Scents Angel",
         "price": 215.0,
         "size": "50 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://www.scentsangel.com/products/xerjoff-torino-22-eau-de-parfum?variant=43619349168386",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Olfactory Factory LLC",
@@ -596,7 +642,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://parfumsraffy.com/products/maison-crivelli-hibiscus-mahajad?variant=47378804965608",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.69069.webp",
@@ -617,6 +663,15 @@
         "bottle": "Tester with cap",
         "stock": "bad",
         "link": "https://www.aromatrail.com/products/maison-crivelli-hibiscus-mahajad-extrait-de-parfum?variant=52131503079648",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 233.72,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/maisoncrivellihibiscusmahajad-man?variant=44778211934265",
         "status": "Sold out"
       },
       {
@@ -686,7 +741,7 @@
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/hellenist-les-bras-de-morphee-edp-copy?variant=48206638645470",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103475.webp",
@@ -718,7 +773,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://ediscountperfumes.com/montale-arabians-tonka-unisex-edp-100ml-new-box/",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.57384.webp",
@@ -751,6 +806,15 @@
         "status": "In stock"
       },
       {
+        "site": "AuraFragrance",
+        "price": 79.98,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/arabians-tonka-montale-unisex-edp?variant=40101277335615",
+        "status": "Sold out"
+      },
+      {
         "site": "Venba Fragrance",
         "price": 89.98,
         "size": "100 ml",
@@ -778,12 +842,30 @@
         "status": "Sold out"
       },
       {
+        "site": "FragranceLord",
+        "price": 106.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancelord.com/products/montale-arabians-tonka-eau-de-parfum-spray?variant=50183864975658",
+        "status": "Sold out"
+      },
+      {
         "site": "Scents Angel",
         "price": 108.0,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.scentsangel.com/products/montale-arabians-tonka-eau-de-parfum?variant=45077381251330",
+        "status": "Sold out"
+      },
+      {
+        "site": "ForeverLux",
+        "price": 120.23,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.foreverlux.com/products/arabians-tonka-by-montale-3-4-oz-edp-unisex?variant=45652525023382",
         "status": "Sold out"
       },
       {
@@ -822,7 +904,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/widian-liwa-extrait-1-7-oz",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.44112.webp",
@@ -863,20 +945,11 @@
     "bottle": "Boxed, price with coupon",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.fragrancenet.com/fragrances/sospiro/sospiro-vibrato/eau-de-parfum",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.75930.webp",
     "options": [
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 169.99,
-        "size": "100 ml",
-        "bottle": "Boxed, pre-order",
-        "stock": "ok",
-        "link": "https://fragrance-nevaeh.com/products/vibrato?variant=49855115198771",
-        "status": "In stock"
-      },
       {
         "site": "Scents Angel",
         "price": 325.0,
@@ -885,6 +958,15 @@
         "stock": "ok",
         "link": "https://www.scentsangel.com/products/sospiro-vibrato-eau-de-parfum?variant=43460364435714",
         "status": "In stock"
+      },
+      {
+        "site": "Fragrance Nevaeh",
+        "price": 169.99,
+        "size": "100 ml",
+        "bottle": "Boxed, pre-order",
+        "stock": "warn",
+        "link": "https://fragrance-nevaeh.com/products/vibrato?variant=49855115198771",
+        "status": "Not confirmed"
       },
       {
         "site": "Olfactory Factory LLC",
@@ -907,7 +989,7 @@
       {
         "site": "AuraFragrance",
         "price": 169.99,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/vibrato-sospiro-unisex-edp?variant=41201479254079",
@@ -920,6 +1002,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.venbafragrance.com/products/sospiro-vibrato-edp?variant=47965821042910",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 199.33,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/sospirovibrato-man?variant=44778262888505",
         "status": "Sold out"
       },
       {
@@ -944,12 +1035,12 @@
     "house": "Day Three",
     "size": "50 ml",
     "site": "BeautyLiv",
-    "price": 170,
+    "price": 170.0,
     "retail": 175,
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 11",
+    "checked": "Dec 13",
     "link": "https://www.beautyliv.com/product/day-three-fragrances-royal-reflection-eau-de-parfum-unisex",
     "note": "BeautyLiv sold out. Venba does not carry it",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.106296.webp",
@@ -993,11 +1084,20 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aromatrail.com/products/initio-parfums-prives-atomic-rose-eau-de-parfum?variant=47585620361440",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.57587.webp",
     "options": [
+      {
+        "site": "Beauty House",
+        "price": 289.99,
+        "size": "90 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://beautyhouse.com/products/initio-atomic-rose-eau-de-parfum-for-everyone?variant=45170145722549",
+        "status": "In stock"
+      },
       {
         "site": "Arvella Fragrance",
         "price": 298.0,
@@ -1013,14 +1113,14 @@
         "size": "90 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.foreverlux.com/products/initio-atomic-rose-3-04-oz-edp-unisex",
+        "link": "https://www.foreverlux.com/products/initio-atomic-rose-3-04-oz-edp-unisex?variant=45652568965270",
         "status": "In stock"
       },
       {
         "site": "Fragrance Nevaeh",
         "price": 194.0,
         "size": "90 ml",
-        "bottle": "Tester with cap, pre-order",
+        "bottle": "Tester with cap",
         "stock": "bad",
         "link": "https://fragrance-nevaeh.com/products/initio-parfums-priv-s-atomic-rose?variant=67781435654451",
         "status": "Sold out"
@@ -1028,7 +1128,7 @@
       {
         "site": "AuraFragrance",
         "price": 199.99,
-        "size": "90 ml",
+        "size": "89 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/atomic-rose-initio-unisex-edp?variant=39419593457727",
@@ -1041,6 +1141,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.venbafragrance.com/products/initio-parfums-atomic-rose-edp?variant=47982249410782",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 233.72,
+        "size": "90 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/initioatomicrose-man?variant=51553818607673",
         "status": "Sold out"
       },
       {
@@ -1079,7 +1188,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/clive-christian-jump-up-and-kiss-me-hedonistic-parfum?variant=47965369925854",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.70767.webp",
@@ -1094,12 +1203,39 @@
         "status": "In stock"
       },
       {
+        "site": "Fragrance Flex",
+        "price": 311.9,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/clivechristianjumpupandkissmehedonistic-man?variant=44778382065721",
+        "status": "Sold out"
+      },
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 315.0,
+        "size": "50 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/clive-christian-jump-up-and-kiss-me-hedonistic?variant=41752679186491",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 349.99,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/clive-christian-jump-up-and-kiss-me-hedonistic-parfum-for-men?variant=43866884702389",
+        "status": "Sold out"
+      },
+      {
         "site": "FragranceLord",
         "price": 610.0,
         "size": "50 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://fragrancelord.com/products/clive-christian-jump-up-and-kiss-me-hedonistic-parfum-spray",
+        "link": "https://fragrancelord.com/products/clive-christian-jump-up-and-kiss-me-hedonistic-parfum-spray?variant=50889383248170",
         "status": "Sold out"
       }
     ],
@@ -1142,7 +1278,7 @@
     "bottle": "Boxed",
     "status": "Out of stock",
     "stock": "bad",
-    "checked": "Dec 11",
+    "checked": "Dec 13",
     "link": "https://www.jomashop.com/aesop-mens-marrakech-intense-edp-spray-3-4-oz-fragrances-9319944037333.html",
     "note": "FragranceNet 50 ml $162.49 with coupon, low stock",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.9547.webp",
@@ -1164,7 +1300,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.scentsangel.com/products/precious-liquid-white-incense-eau-de-parfum?variant=46738031935746",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.46160.webp",
@@ -1230,7 +1366,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.scentsangel.com/products/precious-liquid-juniper-oud-eau-de-parfum?variant=48249679216898",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105062.webp",
@@ -1252,8 +1388,8 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://fragflex.com/products/ahmedoudrosesauric-man",
+    "checked": "Dec 13",
+    "link": "https://fragflex.com/products/ahmedoudrosesauric-man?variant=51478654746681",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.144981.webp",
     "options": [],
@@ -1274,7 +1410,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.giftexpress.com/oud-and-roses-gxp-14861.html",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.66616.webp",
@@ -1296,7 +1432,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/scents-of-wood-apricot-in-cognac-edp?variant=48359469449438",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.101420.webp",
@@ -1312,17 +1448,26 @@
     "fragrance": "Blonde Amber",
     "house": "Clive Christian",
     "size": "50 ml",
-    "site": "Venba Fragrance",
-    "price": 449.99,
+    "site": "Beauty House",
+    "price": 394.95,
     "retail": 610,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://www.venbafragrance.com/products/clive-christian-blonde-amber-parfum?variant=48042530111710",
+    "checked": "Dec 13",
+    "link": "https://beautyhouse.com/products/clive-christian-xxi-art-deco-blonde-amber-parfum-for-everyone?variant=43866893582517",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.73595.webp",
     "options": [
+      {
+        "site": "Venba Fragrance",
+        "price": 449.99,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.venbafragrance.com/products/clive-christian-blonde-amber-parfum?variant=48042530111710",
+        "status": "In stock"
+      },
       {
         "site": "ZGO Perfumery",
         "price": 580.0,
@@ -1348,6 +1493,15 @@
         "bottle": "Tester with cap",
         "stock": "bad",
         "link": "https://www.aromatrail.com/products/clive-christian-blonde-amber-eau-de-parfum?variant=48772936204512",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 350.98,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/clivechristiannoblexxiartdecoblondeamber-man?variant=44778382262329",
         "status": "Sold out"
       },
       {
@@ -1389,24 +1543,24 @@
     "fragrance": "Town & Country",
     "house": "Clive Christian",
     "size": "50 ml",
-    "site": "ZGO Perfumery",
-    "price": 475.0,
+    "site": "Fragrance Nevaeh",
+    "price": 314.99,
     "retail": 500,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://zgoperfumery.com/products/clive-christian-town-country-eau-de-parfum?variant=48018383077679",
+    "checked": "Dec 13",
+    "link": "https://fragrance-nevaeh.com/products/town-country?variant=50071079026995",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.83240.webp",
     "options": [
       {
-        "site": "Fragrance Nevaeh",
-        "price": 314.99,
+        "site": "ZGO Perfumery",
+        "price": 475.0,
         "size": "50 ml",
-        "bottle": "Boxed, pre-order",
+        "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://fragrance-nevaeh.com/products/town-country?variant=50071079026995",
+        "link": "https://zgoperfumery.com/products/clive-christian-town-country-eau-de-parfum?variant=48018383077679",
         "status": "In stock"
       },
       {
@@ -1455,6 +1609,15 @@
         "status": "Sold out"
       },
       {
+        "site": "Beauty House",
+        "price": 314.9,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/clive-christian-crown-collection-town-country-parfum-for-everyone?variant=52333891453109",
+        "status": "Sold out"
+      },
+      {
         "site": "Arvella Fragrance",
         "price": 451.0,
         "size": "50 ml",
@@ -1469,7 +1632,7 @@
         "size": "50 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://fragrancelord.com/products/clive-christian-town-country-parfum-spray",
+        "link": "https://fragrancelord.com/products/clive-christian-town-country-parfum-spray?variant=49335809114410",
         "status": "Sold out"
       }
     ],
@@ -1490,7 +1653,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://parfumsraffy.com/products/1872-cologne-for-men-by-clive-christian-fragrances?variant=47378959794408",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.4646.webp",
@@ -1505,18 +1668,27 @@
         "status": "In stock"
       },
       {
-        "site": "ForeverLux",
-        "price": 210.71,
+        "site": "Fragrance Flex",
+        "price": 210.28,
         "size": "50 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://www.foreverlux.com/products/1872-by-clive-christian-1-6-oz-perfume-men",
+        "link": "https://fragflex.com/products/clivechristian1872-man?variant=44779946770489",
+        "status": "Sold out"
+      },
+      {
+        "site": "ForeverLux",
+        "price": 210.71,
+        "size": "47 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.foreverlux.com/products/1872-by-clive-christian-1-6-oz-perfume-men?variant=45652248821910",
         "status": "Sold out"
       },
       {
         "site": "AuraFragrance",
         "price": 219.98,
-        "size": "50 ml",
+        "size": "47 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/clive-christian-1872-for-men-edp",
@@ -1538,6 +1710,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragrance-nevaeh.com/products/1872-masculine?variant=48411525349683",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 234.95,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/clive-christian-1872-masculine-original-collection-parfum-for-men?variant=43866882080949",
         "status": "Sold out"
       },
       {
@@ -1567,7 +1748,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://theperfumespot.com/loewe-7-cobalt-by-loewe-3-4-oz-edp-spray-for-men/",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.66229.webp",
@@ -1599,7 +1780,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.beautyliv.com/product/vivamor-parfums-reserve-exclusif-extrait-de-parfum-unisex",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81649.webp",
@@ -1621,11 +1802,20 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.beautyliv.com/product/scents-of-wood-plum-in-cognac-eau-de-parfum-unisex",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.69978.webp",
     "options": [
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 159.0,
+        "size": "75 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/scents-of-wood-plum-in-cognac-vintage-24?variant=42225197744187",
+        "status": "Sold out"
+      },
       {
         "site": "Venba Fragrance",
         "price": 179.99,
@@ -1641,7 +1831,7 @@
         "size": "75 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://www.aromatrail.com/products/scents-of-wood-plum-in-cognac-eau-de-parfum-vintage-2024",
+        "link": "https://www.aromatrail.com/products/scents-of-wood-plum-in-cognac-eau-de-parfum-vintage-2024?variant=46760423686368",
         "status": "Sold out"
       }
     ],
@@ -1662,7 +1852,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/imaginary-authors-cape-heartache?variant=40703932104763",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.22477.webp",
@@ -1694,7 +1884,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/day-three-fragrances-edge-of-eden?variant=48157509157086",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.129820.webp",
@@ -1738,7 +1928,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/maison-francis-kurkdjian-grand-soir?variant=40703950979131",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40816.webp",
@@ -1755,10 +1945,10 @@
       {
         "site": "ForeverLux",
         "price": 383.33,
-        "size": "70 ml",
+        "size": "71 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.foreverlux.com/products/grand-soir-by-maison-francis-2-4-oz-edp",
+        "link": "https://www.foreverlux.com/products/grand-soir-by-maison-francis-2-4-oz-edp?variant=45652676509846",
         "status": "In stock"
       },
       {
@@ -1768,6 +1958,42 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragrancelord.com/products/maison-francis-kurkdjian-grand-soir-eau-de-parfum?variant=39923278053410",
+        "status": "Sold out"
+      },
+      {
+        "site": "AuraFragrance",
+        "price": 219.98,
+        "size": "71 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/maisonfranciskurkdjiangrandsoirunisexedp?variant=31968082886719",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 257.18,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/franciskurkdjiangrandsoir-man?variant=44779956666425",
+        "status": "Sold out"
+      },
+      {
+        "site": "ZGO Perfumery",
+        "price": 275.0,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://zgoperfumery.com/products/maison-francis-kurkdjian-grand-soir-eau-de-parfum?variant=48018014798127",
+        "status": "Sold out"
+      },
+      {
+        "site": "Arvella Fragrance",
+        "price": 293.0,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://arvellafragrance.com/products/maison-francis-kurkdijan-grand-soir-edp-2-4-oz-70ml?variant=45167085912255",
         "status": "Sold out"
       }
     ],
@@ -1782,17 +2008,62 @@
     "fragrance": "Beau de Jour EDP",
     "house": "Tom Ford",
     "size": "100 ml",
-    "site": "Beauty Encounter",
-    "price": 145.0,
+    "site": "Olfactory Factory LLC",
+    "price": 125.0,
     "retail": 245,
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
-    "link": "https://beautyencounter.com/products/tom-ford-beau-de-jour-for-men?variant=48020061913376",
+    "checked": "Dec 13",
+    "link": "https://www.olfactoryfactoryllc.com/products/tf-bj50?variant=41552470442043",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.59064.webp",
     "options": [
+      {
+        "site": "AuraFragrance",
+        "price": 129.98,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/tomfordbeaudejourformenedp?variant=39245927022655",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty Encounter",
+        "price": 145.0,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.beautyencounter.com/products/tom-ford-beau-de-jour-for-men?variant=48020061913376",
+        "status": "Sold out"
+      },
+      {
+        "site": "ForeverLux",
+        "price": 151.96,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.foreverlux.com/products/tom-ford-beau-de-jour-3-4-edp-m?variant=45652449493142",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 159.0,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancemarket.com/products/tom-ford-beau-de-jour-eau-de-parfum-spray-for-men-by-tom-ford?variant=43049226240178",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 171.97,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/tomfordbeaujour-man?variant=44779413143609",
+        "status": "Sold out"
+      },
       {
         "site": "Perfumania",
         "price": 199.99,
@@ -1820,11 +2091,20 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/argos-fall-of-phaeton?variant=42391566450747",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96868.webp",
     "options": [
+      {
+        "site": "Fragrance Flex",
+        "price": 194.64,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/argosfallofphaeton-man?variant=44778296705081",
+        "status": "Sold out"
+      },
       {
         "site": "Fragrance Nevaeh",
         "price": 195.0,
@@ -1852,7 +2132,7 @@
     "bottle": "Boxed",
     "status": "Not re-checked yet",
     "stock": "warn",
-    "checked": "Dec 11",
+    "checked": "Dec 13",
     "link": "https://www.perfume.com/atralia/atralia-albert-einstein-quantum/women-perfume",
     "note": "Price with coupon",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.100243.webp",
@@ -1874,7 +2154,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/une-nuit-nomade-chemin-damande-extrait-1?variant=47965733880030",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.104562.webp",
@@ -1884,9 +2164,9 @@
         "price": 310.0,
         "size": "100 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://zgoperfumery.com/products/une-nuit-nomade-chemin-damande-extrait-de-parfum?variant=51155693732143",
-        "status": "In stock"
+        "status": "Not confirmed"
       }
     ],
     "retailSite": "",
@@ -1906,7 +2186,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.beautyliv.com/product/the-harmonist-desired-earth-parfum-unisex",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.36715.webp",
@@ -1921,12 +2201,21 @@
         "status": "In stock"
       },
       {
+        "site": "Beauty House",
+        "price": 149.49,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/the-harmonist-desired-earth-parfum-for-everyone?variant=52960957759669",
+        "status": "Sold out"
+      },
+      {
         "site": "Olfactory Factory LLC",
         "price": 199.0,
         "size": "50 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/the-harmonist-desired-earth",
+        "link": "https://www.olfactoryfactoryllc.com/products/the-harmonist-desired-earth?variant=42018545762363",
         "status": "Sold out"
       }
     ],
@@ -1947,7 +2236,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://fragflex.com/products/nishaneani-man?variant=44779526750265",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.54785.webp",
@@ -1957,23 +2246,23 @@
         "price": 219.47,
         "size": "100 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://www.foreverlux.com/products/nishane-ani-3-4-oz-extrait-de-parfum-unisex",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Scents Angel",
         "price": 390.0,
         "size": "100 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://www.scentsangel.com/products/nishane-ani-extrait-de-parfum?variant=48038258508034",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "AuraFragrance",
         "price": 154.98,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/nishaneaniun?variant=39273549758527",
@@ -2033,18 +2322,27 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://theperfumespot.com/game-of-spades-wildcard-by-jo-milano-3-4-oz-parfum-spray-for-unisex/",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103910.webp",
     "options": [
       {
-        "site": "ForeverLux",
-        "price": 80.6,
+        "site": "Beauty House",
+        "price": 75.5,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.foreverlux.com/products/game-of-spades-wildcard-parfum-3-4-oz-unisex",
+        "link": "https://beautyhouse.com/products/jo-milano-game-of-spades-wildcard-parfum-for-everyone?variant=43410593579189",
+        "status": "In stock"
+      },
+      {
+        "site": "ForeverLux",
+        "price": 80.6,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.foreverlux.com/products/game-of-spades-wildcard-parfum-3-4-oz-unisex?variant=45652497334422",
         "status": "In stock"
       },
       {
@@ -2057,12 +2355,30 @@
         "status": "In stock"
       },
       {
-        "site": "Perfumania",
-        "price": 69.95,
+        "site": "Fragrance Flex",
+        "price": 66.44,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://perfumania.com/products/game-of-spades-wildcard-unisex-fragrance",
+        "link": "https://fragflex.com/products/jomilanogameofspadewildcard-man?variant=44778297032761",
+        "status": "Sold out"
+      },
+      {
+        "site": "Perfumania",
+        "price": 69.95,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://perfumania.com/products/game-of-spades-wildcard-unisex-fragrance?variant=41547328585861",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 69.95,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancemarket.com/products/game-of-spades-wildcard-parfum?variant=47179754700978",
         "status": "Sold out"
       }
     ],
@@ -2083,7 +2399,7 @@
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aurafragrance.com/products/blazing-mister-sam-penhaligons-for-men-edp?variant=40249065144383",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.50255.webp",
@@ -2095,6 +2411,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragrance-nevaeh.com/products/penhaligons-mr-sam?variant=51205262639411",
+        "status": "Sold out"
+      },
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 235.0,
+        "size": "75 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/penhaligons-the-blazing-mr-sam?variant=42355037241403",
         "status": "Sold out"
       },
       {
@@ -2113,6 +2438,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.venbafragrance.com/products/sample-penhaligons-the-blazing-mister-sam-edp?variant=48691724419294",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 272.8,
+        "size": "75 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/penhaligonstheblazingmrsam-man?variant=44779565416505",
         "status": "Sold out"
       },
       {
@@ -2136,14 +2470,14 @@
     "fragrance": "Torino24",
     "house": "Xerjoff",
     "size": "50 ml",
-    "site": "Fragrance Flex",
-    "price": 125.07,
+    "site": "Beauty House",
+    "price": 125.0,
     "retail": 230,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://fragflex.com/products/xerjofftorino24-man?variant=44778195189817",
+    "checked": "Dec 13",
+    "link": "https://beautyhouse.com/products/xerjoff-torino24-eau-de-parfum-for-everyone?variant=51729113186485",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.99380.webp",
     "options": [
@@ -2157,31 +2491,40 @@
         "status": "In stock"
       },
       {
+        "site": "Fragrance Flex",
+        "price": 125.07,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "warn",
+        "link": "https://fragflex.com/products/xerjofftorino24-man?variant=44778195189817",
+        "status": "Not confirmed"
+      },
+      {
         "site": "Aromatrail",
         "price": 155.0,
         "size": "50 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://www.aromatrail.com/products/xerjoff-atp-torino-24-eau-de-parfum-1-7-oz?variant=47573917728992",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Scents Angel",
         "price": 158.97,
         "size": "50 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://www.scentsangel.com/products/xerjoff-torino-24-for-unisex-samples?variant=46047230689538",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Arvella Fragrance",
         "price": 186.0,
         "size": "50 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://arvellafragrance.com/products/torino-24-edp?variant=45191625801919",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "Olfactory Factory LLC",
@@ -2219,7 +2562,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/imaginary-authors-every-storm-a-serenade-edp?variant=41856504168507",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.34470.webp",
@@ -2241,7 +2584,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/amouage-lustre?variant=43188894629947",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.97927.webp",
@@ -2274,12 +2617,21 @@
         "status": "In stock"
       },
       {
+        "site": "Scents Angel",
+        "price": 475.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.scentsangel.com/products/amouage-lustre-eau-de-parfum?variant=47954630246658",
+        "status": "In stock"
+      },
+      {
         "site": "Arvella Fragrance",
         "price": 360.0,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://arvellafragrance.com/products/lustre-edp",
+        "link": "https://arvellafragrance.com/products/lustre-edp?variant=45253833097407",
         "status": "Sold out"
       }
     ],
@@ -2300,7 +2652,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.scentsangel.com/products/montri?variant=43645221961986",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74414.webp",
@@ -2359,7 +2711,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://theperfumespot.com/reef-33-by-reef-perfumes-3-4-oz-parfum-spray-for-men/",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.89358.webp",
@@ -2370,7 +2722,7 @@
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://arvellafragrance.com/products/reef-33-edp",
+        "link": "https://arvellafragrance.com/products/reef-33-edp?variant=45361018372287",
         "status": "In stock"
       },
       {
@@ -2409,7 +2761,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://zgoperfumery.com/products/atelier-materi-tonka-kumaru-eau-de-parfum?variant=56272634806575",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125906.webp",
@@ -2425,17 +2777,26 @@
     "fragrance": "L'Eau d'Issey Pour Homme EDT",
     "house": "Issey Miyake",
     "size": "125 ml",
-    "site": "Perfumania",
-    "price": 95.95,
+    "site": "Fragrance Market",
+    "price": 46.95,
     "retail": 130,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://perfumania.com/products/issey-miyake-l-eau-dissey-mens-eau-de-toilette-spray?variant=31838851563653",
+    "checked": "Dec 13",
+    "link": "https://fragrancemarket.com/products/issey-miyake-l-eau-dissey-mens-eau-de-toilette-spray?variant=38015164417",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.721.webp",
     "options": [
+      {
+        "site": "ForeverLux",
+        "price": 60.56,
+        "size": "124 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.foreverlux.com/products/issey-miyake-42-men?variant=45651331285142",
+        "status": "In stock"
+      },
       {
         "site": "BeautyLiv",
         "price": 107.0,
@@ -2444,6 +2805,33 @@
         "stock": "ok",
         "link": "https://www.beautyliv.com/product/issey-miyake-l-eau-d-issey-pour-homme-eau-de-toilette-men",
         "status": "In stock"
+      },
+      {
+        "site": "Perfumania",
+        "price": 95.95,
+        "size": "125 ml",
+        "bottle": "Boxed",
+        "stock": "warn",
+        "link": "https://perfumania.com/products/issey-miyake-l-eau-dissey-mens-eau-de-toilette-spray?variant=31838851563653",
+        "status": "Not confirmed"
+      },
+      {
+        "site": "AuraFragrance",
+        "price": 33.98,
+        "size": "124 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/leau-dissey-for-men-by-issey-miyake-edt-4-2-oz?variant=31851250881",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 42.89,
+        "size": "125 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-for-men?variant=43558385221813",
+        "status": "Sold out"
       },
       {
         "site": "Scents Angel",
@@ -2466,26 +2854,17 @@
     "fragrance": "Tygar",
     "house": "Bvlgari",
     "size": "125 ml",
-    "site": "Aromatrail",
-    "price": 399.0,
+    "site": "Fragrance Nevaeh",
+    "price": 405.0,
     "retail": 495,
-    "bottle": "Tester with cap",
+    "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://www.aromatrail.com/products/bvlgari-le-gemme-tygar-eau-de-parfum-1?variant=48751392620768",
+    "checked": "Dec 13",
+    "link": "https://fragrance-nevaeh.com/products/tygar?variant=53670650609971",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.41222.webp",
     "options": [
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 405.0,
-        "size": "125 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://fragrance-nevaeh.com/products/tygar?variant=53670650609971",
-        "status": "In stock"
-      },
       {
         "site": "Fragrance Flex",
         "price": 429.15,
@@ -2494,6 +2873,15 @@
         "stock": "ok",
         "link": "https://fragflex.com/products/bvlgaritygar-man?variant=50555302019129",
         "status": "In stock"
+      },
+      {
+        "site": "Aromatrail",
+        "price": 399.0,
+        "size": "125 ml",
+        "bottle": "Tester with cap",
+        "stock": "warn",
+        "link": "https://www.aromatrail.com/products/bvlgari-le-gemme-tygar-eau-de-parfum-1?variant=48751392620768",
+        "status": "Not confirmed"
       },
       {
         "site": "Venba Fragrance",
@@ -2522,7 +2910,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/boadicea-the-victorious-blue-sapphire-parfum?variant=40704136413243",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.18518.webp",
@@ -2546,12 +2934,30 @@
         "status": "In stock"
       },
       {
+        "site": "Scents Angel",
+        "price": 935.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.scentsangel.com/products/boadicea-the-victorious-blue-sapphire-perfume?variant=46799331524866",
+        "status": "In stock"
+      },
+      {
         "site": "Fragrance Nevaeh",
         "price": 379.99,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragrance-nevaeh.com/products/boadicea-the-victorious-blue-sapphire?variant=67681882177843",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 438.92,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/boadiceathevictoriousbluesapphire-man?variant=44779649728569",
         "status": "Sold out"
       }
     ],
@@ -2572,7 +2978,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/boadicea-the-victorious-blue-sapphire-supercharged-edp?variant=43381179154491",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74434.webp",
@@ -2594,6 +3000,24 @@
         "stock": "ok",
         "link": "https://www.beautyliv.com/product/boadicea-the-victorious-blue-sapphire-supercharged-eau-de-parfum-unisex",
         "status": "In stock"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 616.75,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/boadiceathevictoriousbluesapphiresupercharged-man?variant=44778154721337",
+        "status": "Sold out"
+      },
+      {
+        "site": "FragranceLord",
+        "price": 1440.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancelord.com/products/boadicea-the-victorious-blue-sapphire-supercharged-eau-de-parfum-spray?variant=50673661903146",
+        "status": "Sold out"
       }
     ],
     "retailSite": "",
@@ -2613,11 +3037,21 @@
     "bottle": "Boxed",
     "status": "Not re-checked yet",
     "stock": "warn",
-    "checked": "Dec 11",
+    "checked": "Dec 13",
     "link": "https://www.jomashop.com/khadlaj-mens-onyx-silver-edp-spray-3-4-oz-fragrances-6298043071161.html",
     "note": "Arvella $47",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121869.webp",
-    "options": [],
+    "options": [
+      {
+        "site": "Arvella Fragrance",
+        "price": 42.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://arvellafragrance.com/products/unknown-onyx-silver-edp-3-4-oz-100ml?variant=45167190212799",
+        "status": "Sold out"
+      }
+    ],
     "retailSite": "",
     "retailLink": "",
     "fid": 121869
@@ -2635,11 +3069,38 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aurafragrance.com/products/acquadigioprofondoformenedp?variant=41246557536319",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105624.webp",
     "options": [
+      {
+        "site": "Beauty House",
+        "price": 96.49,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://beautyhouse.com/products/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-for-men?variant=44914049253557",
+        "status": "In stock"
+      },
+      {
+        "site": "Beauty Encounter",
+        "price": 99.9,
+        "size": "98 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.beautyencounter.com/products/acqua-di-gio-profondo-for-men-3-3-oz-parfum-spray?variant=50303661932832",
+        "status": "In stock"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 104.0,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://fragrancemarket.com/products/acqua-di-gio-profondo-by-giorgio-armani-for-men-edp-spray?variant=44845314179250",
+        "status": "In stock"
+      },
       {
         "site": "Arvella Fragrance",
         "price": 137.0,
@@ -2650,12 +3111,30 @@
         "status": "In stock"
       },
       {
+        "site": "Fragrance Nevaeh",
+        "price": 95.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrance-nevaeh.com/products/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-2024?variant=67719508033843",
+        "status": "Sold out"
+      },
+      {
         "site": "Fragrance Flex",
         "price": 95.92,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragflex.com/products/giorgioarmaniacquadigioprofondo2024edition-man?variant=44778289266745",
+        "status": "Sold out"
+      },
+      {
+        "site": "Scents Angel",
+        "price": 110.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.scentsangel.com/products/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum?variant=47669490188546",
         "status": "Sold out"
       }
     ],
@@ -2676,7 +3155,7 @@
     "bottle": "Boxed",
     "status": "Sold out",
     "stock": "bad",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://beautyencounter.com/products/jo-malone-earl-grey-cucumber-cologne?variant=48019900334368",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.79437.webp",
@@ -2684,7 +3163,7 @@
       {
         "site": "Perfumania",
         "price": 135.95,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://perfumania.com/products/earl-grey-and-cucumber-by-jo-malone-for-unisex-cologne-spray?variant=39490454126725",
@@ -2706,9 +3185,9 @@
     "price": 128.0,
     "retail": 165,
     "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 12",
+    "status": "Not confirmed",
+    "stock": "warn",
+    "checked": "Dec 13",
     "link": "https://beautyencounter.com/products/jo-malone-mimosa-cardamom-cologne-3-4-oz-cologne-spray?variant=51916480086304",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.31825.webp",
@@ -2716,7 +3195,7 @@
       {
         "site": "AuraFragrance",
         "price": 99.98,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/jomalonemimosacardamomedcunisex?variant=39342128103487",
@@ -2732,6 +3211,15 @@
         "status": "Sold out"
       },
       {
+        "site": "Fragrance Flex",
+        "price": 113.34,
+        "size": "100 ml",
+        "bottle": "Unboxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/jomalonemimosacardamom-man?variant=44780073222201",
+        "status": "Sold out"
+      },
+      {
         "site": "Arvella Fragrance",
         "price": 128.0,
         "size": "100 ml",
@@ -2743,10 +3231,10 @@
       {
         "site": "Perfumania",
         "price": 139.99,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://perfumania.com/products/jo-malone-mimosa-and-cardamom-by-jo-malone-for-unisex-cologne-spray",
+        "link": "https://perfumania.com/products/jo-malone-mimosa-and-cardamom-by-jo-malone-for-unisex-cologne-spray?variant=32297193832581",
         "status": "Sold out"
       }
     ],
@@ -2767,7 +3255,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aurafragrance.com/products/pasha-de-cartier-edp-for-men",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.59418.webp",
@@ -2784,11 +3272,20 @@
       {
         "site": "ForeverLux",
         "price": 109.9,
-        "size": "100 ml",
+        "size": "98 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.foreverlux.com/products/pasha-de-cartier-3-3-oz-parfum-men",
+        "link": "https://www.foreverlux.com/products/pasha-de-cartier-3-3-oz-parfum-men?variant=45652427309206",
         "status": "In stock"
+      },
+      {
+        "site": "Beauty House",
+        "price": 104.54,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/cartier-pasha-de-cartier-parfum-for-men?variant=44059940028597",
+        "status": "Sold out"
       }
     ],
     "retailSite": "",
@@ -2808,8 +3305,8 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://fragflex.com/products/brunellocucinellipourhomme-man",
+    "checked": "Dec 13",
+    "link": "https://fragflex.com/products/brunellocucinellipourhomme-man?variant=44778288676921",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.80495.webp",
     "options": [
@@ -2840,18 +3337,36 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aurafragrance.com/products/y-lelixir-yves-saint-lauren-for-men-edp?variant=41352282210367",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.90024.webp",
     "options": [
       {
-        "site": "Beauty Encounter",
-        "price": 109.9,
+        "site": "Beauty House",
+        "price": 101.89,
         "size": "60 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://beautyencounter.com/products/y-lelixir-by-yves-saint-laurent-for-men-2-0-oz-parfum-concentrate-spray",
+        "link": "https://beautyhouse.com/products/yves-saint-laurent-y-lelixir-parfum-for-men?variant=44525565345973",
+        "status": "In stock"
+      },
+      {
+        "site": "Beauty Encounter",
+        "price": 109.9,
+        "size": "59 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.beautyencounter.com/products/y-lelixir-by-yves-saint-laurent-for-men-2-0-oz-parfum-concentrate-spray?variant=50021144428832",
+        "status": "In stock"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 117.95,
+        "size": "59 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://fragrancemarket.com/products/y-lelixir-cologne-for-men?variant=44717322731698",
         "status": "In stock"
       },
       {
@@ -2860,7 +3375,7 @@
         "size": "60 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://arvellafragrance.com/products/yves-saint-laurent-y-elixir-edp-2-0-oz-60ml",
+        "link": "https://arvellafragrance.com/products/yves-saint-laurent-y-elixir-edp-2-0-oz-60ml?variant=45167064219839",
         "status": "In stock"
       },
       {
@@ -2868,9 +3383,18 @@
         "price": 165.95,
         "size": "60 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://perfumania.com/products/y-elixir-cologne-for-men",
-        "status": "In stock"
+        "status": "Not confirmed"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 107.87,
+        "size": "60 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/yvessaintlaurentyelixir-man?variant=44778289233977",
+        "status": "Sold out"
       }
     ],
     "retailSite": "",
@@ -2890,7 +3414,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/fragrance-du-bois-lucius?variant=42196243415099",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.99658.webp",
@@ -2899,7 +3423,7 @@
         "site": "Fragrance Nevaeh",
         "price": 295.0,
         "size": "100 ml",
-        "bottle": "Boxed, pre-order",
+        "bottle": "Boxed",
         "stock": "ok",
         "link": "https://fragrance-nevaeh.com/products/fragrance-du-bois-lucius?variant=67880256373043",
         "status": "In stock"
@@ -2912,6 +3436,15 @@
         "stock": "ok",
         "link": "https://parfumsraffy.com/products/fragrance-du-bois-lucius?variant=47884023333096",
         "status": "In stock"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 257.18,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/fragranceduboislucius-man?variant=44778167861305",
+        "status": "Sold out"
       }
     ],
     "retailSite": "",
@@ -2931,7 +3464,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/goldfield-banks-mystic-bliss?variant=42536112226363",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96106.webp",
@@ -2955,12 +3488,30 @@
         "status": "In stock"
       },
       {
+        "site": "Beauty House",
+        "price": 178.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://beautyhouse.com/products/goldfield-banks-mystic-bliss-eau-de-parfum-for-everyone?variant=52325761515701",
+        "status": "In stock"
+      },
+      {
         "site": "Arvella Fragrance",
         "price": 152.0,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://arvellafragrance.com/products/goldfield-banks-mystic-bliss-edp-3-4-oz-100ml",
+        "link": "https://arvellafragrance.com/products/goldfield-banks-mystic-bliss-edp-3-4-oz-100ml?variant=45167081783487",
+        "status": "Sold out"
+      },
+      {
+        "site": "FragranceLord",
+        "price": 240.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancelord.com/products/goldfield-banks-mystic-bliss-parfum-spray?variant=51157574156586",
         "status": "Sold out"
       }
     ],
@@ -2975,33 +3526,42 @@
     "fragrance": "African Leather",
     "house": "Memo Paris",
     "size": "75 ml",
-    "site": "Fragrance Flex",
-    "price": 179.01,
+    "site": "Scents Angel",
+    "price": 300.0,
     "retail": 350,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://fragflex.com/products/memoafricanleather-man?variant=44779908268089",
+    "checked": "Dec 13",
+    "link": "https://www.scentsangel.com/products/memo-paris-african-leather-eau-de-parfum?variant=45284384899330",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.31383.webp",
     "options": [
       {
-        "site": "Scents Angel",
-        "price": 300.0,
-        "size": "75 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.scentsangel.com/products/memo-paris-african-leather-eau-de-parfum?variant=45284384899330",
-        "status": "In stock"
-      },
-      {
         "site": "AuraFragrance",
         "price": 124.98,
-        "size": "75 ml",
-        "bottle": "No box",
+        "size": "74 ml",
+        "bottle": "Unboxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/african-leather-memo-paris-unisex-edp?variant=39547389444159",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 135.69,
+        "size": "75 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/memo-paris-african-leather-eau-de-parfum-for-everyone?variant=44244746830005",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Nevaeh",
+        "price": 139.99,
+        "size": "75 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://fragrance-nevaeh.com/products/memo-paris-african-leather-1?variant=67880038236467",
         "status": "Sold out"
       },
       {
@@ -3023,12 +3583,12 @@
         "status": "Sold out"
       },
       {
-        "site": "Fragrance Nevaeh",
-        "price": 159.99,
+        "site": "Fragrance Flex",
+        "price": 179.01,
         "size": "75 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://fragrance-nevaeh.com/products/memo-paris-african-leather-1?variant=67880038170931",
+        "link": "https://fragflex.com/products/memoafricanleather-man?variant=44779908268089",
         "status": "Sold out"
       },
       {
@@ -3067,8 +3627,8 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://fragrance-nevaeh.com/products/giorgio-armani-acqua-di-gio-absolu",
+    "checked": "Dec 13",
+    "link": "https://fragrance-nevaeh.com/products/giorgio-armani-acqua-di-gio-absolu?variant=67833019662643",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.48138.webp",
     "options": [
@@ -3084,10 +3644,10 @@
       {
         "site": "Beauty Encounter",
         "price": 105.0,
-        "size": "125 ml",
+        "size": "124 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://beautyencounter.com/products/acqua-di-gio-absolu-by-giorgio-armani-for-men?variant=48020079771936",
+        "link": "https://www.beautyencounter.com/products/acqua-di-gio-absolu-by-giorgio-armani-for-men?variant=48020079771936",
         "status": "Sold out"
       },
       {
@@ -3100,12 +3660,30 @@
         "status": "Sold out"
       },
       {
-        "site": "AuraFragrance",
-        "price": 124.98,
+        "site": "Fragrance Flex",
+        "price": 112.52,
         "size": "125 ml",
         "bottle": "Boxed",
         "stock": "bad",
+        "link": "https://fragflex.com/products/giorgioarmaniacquadigioabsolu-man?variant=44779929370681",
+        "status": "Sold out"
+      },
+      {
+        "site": "AuraFragrance",
+        "price": 124.98,
+        "size": "124 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
         "link": "https://www.aurafragrance.com/products/acqua-di-gio-absolu-for-men-edp?variant=13791662112831",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 134.95,
+        "size": "124 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancemarket.com/products/acqua-di-gio-absolu-eau-de-parfum-spray-for-men-by-giorgio-armani?variant=16214560571441",
         "status": "Sold out"
       },
       {
@@ -3135,7 +3713,7 @@
     "bottle": "Boxed",
     "status": "Not re-checked yet",
     "stock": "warn",
-    "checked": "Dec 11",
+    "checked": "Dec 13",
     "link": "https://www.fragrancenet.com/cologne/bujairami/bujairami-perfect-life/eau-de-parfum",
     "note": "Click Activate Coupon on the page",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.117834.webp",
@@ -3157,18 +3735,18 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aurafragrance.com/products/terre-d-hermes-for-men-by-hermes-edt-6-7-oz?variant=31782135809",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.17.webp",
     "options": [
       {
-        "site": "Scents Angel",
-        "price": 76.15,
+        "site": "Beauty House",
+        "price": 64.99,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.scentsangel.com/products/hermes-terre-dhermes-for-men-samples?variant=45413958844674",
+        "link": "https://beautyhouse.com/products/hermes-terre-dhermes-eau-de-toilette-for-men?variant=43408050585781",
         "status": "In stock"
       },
       {
@@ -3179,6 +3757,15 @@
         "stock": "ok",
         "link": "https://arvellafragrance.com/products/hermes-terre-dhermes-edt-3-4-oz-100ml?variant=45167195783359",
         "status": "In stock"
+      },
+      {
+        "site": "Scents Angel",
+        "price": 76.15,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "warn",
+        "link": "https://www.scentsangel.com/products/hermes-terre-dhermes-for-men-samples?variant=45413958844674",
+        "status": "Not confirmed"
       },
       {
         "site": "Fragrance Flex",
@@ -3196,6 +3783,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://beautyencounter.com/products/terre-dhermes-by-hermes-for-men?variant=51916456558880",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Market",
+        "price": 74.95,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrancemarket.com/products/hermes-terre-d-hermes-mens-eau-de-toilette-spray?variant=29970019457",
         "status": "Sold out"
       },
       {
@@ -3228,34 +3824,34 @@
     "fragrance": "Explorer Extreme",
     "house": "Montblanc",
     "size": "100 ml",
-    "site": "AuraFragrance",
-    "price": 64.98,
+    "site": "The Perfume Spot",
+    "price": 73.89,
     "retail": 146,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://www.aurafragrance.com/products/mont-blanc-explorer-extreme-for-men-parfum?variant=42760737652799",
+    "checked": "Dec 13",
+    "link": "https://theperfumespot.com/explorer-extreme-by-mont-blanc-3-4-oz-parfum-spray-for-men/",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.106403.webp",
     "options": [
       {
-        "site": "The Perfume Spot",
-        "price": 73.89,
+        "site": "AuraFragrance",
+        "price": 64.98,
         "size": "100 ml",
         "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://theperfumespot.com/explorer-extreme-by-mont-blanc-3-4-oz-parfum-spray-for-men/",
-        "status": "In stock"
+        "stock": "warn",
+        "link": "https://www.aurafragrance.com/products/mont-blanc-explorer-extreme-for-men-parfum?variant=42760737652799",
+        "status": "Not confirmed"
       },
       {
         "site": "Arvella Fragrance",
         "price": 103.0,
         "size": "100 ml",
         "bottle": "Boxed",
-        "stock": "ok",
+        "stock": "warn",
         "link": "https://arvellafragrance.com/products/mont-blanc-explorer-extreme-parfum-3-4-oz-100ml?variant=45167073394879",
-        "status": "In stock"
+        "status": "Not confirmed"
       },
       {
         "site": "eDiscountPerfumes",
@@ -3267,12 +3863,21 @@
         "status": "Sold out"
       },
       {
+        "site": "Beauty House",
+        "price": 70.03,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/montblanc-explorer-extreme-parfum-for-men?variant=53883887222965",
+        "status": "Sold out"
+      },
+      {
         "site": "Fragrance Nevaeh",
         "price": 74.99,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://fragrance-nevaeh.com/products/montblanc-explorer-extreme",
+        "link": "https://fragrance-nevaeh.com/products/montblanc-explorer-extreme?variant=67832418304307",
         "status": "Sold out"
       },
       {
@@ -3302,7 +3907,7 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.beautyliv.com/product/montblanc-explorer-infinite-eau-de-parfum-men",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137098.webp",
@@ -3324,11 +3929,20 @@
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.giftexpress.com/dior-sauvage-gxp-11840.html",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.56324.webp",
     "options": [
+      {
+        "site": "Fragrance Market",
+        "price": 159.0,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://fragrancemarket.com/products/sauvage-for-men-by-christian-dior-parfum-spray?variant=42889487515826",
+        "status": "In stock"
+      },
       {
         "site": "Scents Angel",
         "price": 200.0,
@@ -3341,19 +3955,28 @@
       {
         "site": "ForeverLux",
         "price": 207.79,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "ok",
-        "link": "https://www.foreverlux.com/products/sauvage-parfum-by-dior-3-4-oz-men",
+        "link": "https://www.foreverlux.com/products/sauvage-parfum-by-dior-3-4-oz-men?variant=45652343783574",
         "status": "In stock"
       },
       {
         "site": "AuraFragrance",
         "price": 119.98,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/sauvageparfumformenparfum?variant=31450104954943",
+        "status": "Sold out"
+      },
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 125.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/dior-sauvage-parfum?variant=40704173277243",
         "status": "Sold out"
       },
       {
@@ -3390,6 +4013,15 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://arvellafragrance.com/products/dior-sauvage-parfum-3-4-oz-100ml?variant=45167193030847",
+        "status": "Sold out"
+      },
+      {
+        "site": "Beauty House",
+        "price": 193.5,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/dior-sauvage-parfum-for-men?variant=43355215167669",
         "status": "Sold out"
       }
     ],
@@ -3430,13 +4062,23 @@
     "price": 395.0,
     "retail": 360,
     "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 12",
+    "status": "Not confirmed",
+    "stock": "warn",
+    "checked": "Dec 13",
     "link": "https://www.scentsangel.com/products/nishane-papilefiko-extrait-de-parfum?variant=43422817288450",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74667.webp",
-    "options": [],
+    "options": [
+      {
+        "site": "Fragrance Flex",
+        "price": 175.88,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/nishanepapilefiko-man?variant=44778441244729",
+        "status": "Sold out"
+      }
+    ],
     "retailSite": "",
     "retailLink": "",
     "fid": 74667
@@ -3449,12 +4091,12 @@
     "house": "Parfums de Marly",
     "size": "125 ml",
     "site": "Olfactory Factory LLC",
-    "price": 215.0,
+    "price": 213.98,
     "retail": 400,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.olfactoryfactoryllc.com/products/parfums-de-marly-althair?variant=41549562576955",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.84109.webp",
@@ -3472,7 +4114,7 @@
         "site": "Fragrance Nevaeh",
         "price": 229.0,
         "size": "125 ml",
-        "bottle": "Boxed, pre-order",
+        "bottle": "Boxed",
         "stock": "ok",
         "link": "https://fragrance-nevaeh.com/products/parfums-de-marly-althair?variant=47609813696819",
         "status": "In stock"
@@ -3484,6 +4126,15 @@
         "bottle": "Boxed",
         "stock": "ok",
         "link": "https://arvellafragrance.com/products/parfums-de-marly-althair-edp-4-2-oz-125ml?variant=45167090663615",
+        "status": "In stock"
+      },
+      {
+        "site": "Scents Angel",
+        "price": 400.0,
+        "size": "125 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.scentsangel.com/products/parfums-de-marly-althair-eau-de-parfum?variant=45706544480514",
         "status": "In stock"
       },
       {
@@ -3513,7 +4164,7 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.venbafragrance.com/products/byredo-parfums-bal-dafrique-edp-tester-with-cap?variant=46345623208158",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.6458.webp",
@@ -3522,7 +4173,7 @@
         "site": "Aromatrail",
         "price": 205.0,
         "size": "100 ml",
-        "bottle": "No box",
+        "bottle": "Boxed",
         "stock": "ok",
         "link": "https://www.aromatrail.com/products/byredo-bal-dafrique-eau-de-parfum?variant=48621914783968",
         "status": "In stock"
@@ -3555,6 +4206,15 @@
         "status": "In stock"
       },
       {
+        "site": "ZGO Perfumery",
+        "price": 330.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://zgoperfumery.com/products/byredo-bal-dafrique-eau-de-parfum?variant=48018042421551",
+        "status": "In stock"
+      },
+      {
         "site": "Olfactory Factory LLC",
         "price": 189.0,
         "size": "100 ml",
@@ -3564,9 +4224,18 @@
         "status": "Sold out"
       },
       {
+        "site": "Beauty House",
+        "price": 189.89,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/byredo-bal-dafrique-eau-de-parfum-for-everyone?variant=44402588418229",
+        "status": "Sold out"
+      },
+      {
         "site": "AuraFragrance",
         "price": 224.98,
-        "size": "100 ml",
+        "size": "101 ml",
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://www.aurafragrance.com/products/baldafriquebyredoedpunisex?variant=33084907028543",
@@ -3608,11 +4277,20 @@
     "bottle": "Tester with cap",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
+    "checked": "Dec 13",
     "link": "https://www.aromatrail.com/products/byredo-bal-dafrique-absolu-de-parfum?variant=67918191952096",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.108421.webp",
     "options": [
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 365.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.olfactoryfactoryllc.com/products/byredo-parfums-absolu-collection-bal-dafrique?variant=42443154260027",
+        "status": "In stock"
+      },
       {
         "site": "Venba Fragrance",
         "price": 379.99,
@@ -3632,6 +4310,15 @@
         "status": "In stock"
       },
       {
+        "site": "Beauty House",
+        "price": 299.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/byredo-bal-dafrique-absolu-de-parfum-for-everyone?variant=53848370151605",
+        "status": "Sold out"
+      },
+      {
         "site": "Fragrance Nevaeh",
         "price": 355.0,
         "size": "100 ml",
@@ -3641,12 +4328,12 @@
         "status": "Sold out"
       },
       {
-        "site": "Olfactory Factory LLC",
-        "price": 365.0,
+        "site": "Fragrance Flex",
+        "price": 359.54,
         "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/byredo-parfums-absolu-collection-bal-dafrique?variant=42443154260027",
+        "link": "https://fragflex.com/products/byredobaldafriqueabsolu-man?variant=45229585334329",
         "status": "Sold out"
       }
     ],
@@ -3661,17 +4348,26 @@
     "fragrance": "Baccarat Rouge 540 Extrait",
     "house": "Maison Francis Kurkdjian",
     "size": "70 ml",
-    "site": "Venba Fragrance",
-    "price": 424.99,
+    "site": "Olfactory Factory LLC",
+    "price": 399.0,
     "retail": 495,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 12",
-    "link": "https://www.venbafragrance.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait?variant=47967624757470",
+    "checked": "Dec 13",
+    "link": "https://www.olfactoryfactoryllc.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum?variant=40703950487611",
     "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.46066.webp",
     "options": [
+      {
+        "site": "Venba Fragrance",
+        "price": 424.99,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.venbafragrance.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait?variant=47967624757470",
+        "status": "In stock"
+      },
       {
         "site": "Fragrance Flex",
         "price": 468.23,
@@ -3691,6 +4387,15 @@
         "status": "In stock"
       },
       {
+        "site": "Beauty House",
+        "price": 494.89,
+        "size": "70 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://beautyhouse.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum-for-everyone?variant=43636763361461",
+        "status": "In stock"
+      },
+      {
         "site": "AuraFragrance",
         "price": 319.98,
         "size": "70 ml",
@@ -3706,15 +4411,6 @@
         "bottle": "Boxed",
         "stock": "bad",
         "link": "https://fragrancelord.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum?variant=39923292635170",
-        "status": "Sold out"
-      },
-      {
-        "site": "Olfactory Factory LLC",
-        "price": 399.0,
-        "size": "70 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum?variant=40703950487611",
         "status": "Sold out"
       },
       {

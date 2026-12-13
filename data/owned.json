@@ -1,345 +1,1839 @@
 [
-{
-"fid": 125485,
-"house": "Creed",
-"fragrance": "Wild Vetiver",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125485.webp",
-"link": "https://www.fragrantica.com/perfume/Creed/Wild-Vetiver-125485.html"
-},
-{
-"fid": 81895,
-"house": "Goldfield & Banks Australia",
-"fragrance": "Ingenious Ginger",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81895.webp",
-"link": "https://www.fragrantica.com/perfume/Goldfield-Banks-Australia/Ingenious-Ginger-81895.html"
-},
-{
-"fid": 67370,
-"house": "Louis Vuitton",
-"fragrance": "Imagination",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.67370.webp",
-"link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Imagination-67370.html"
-},
-{
-"fid": 103038,
-"house": "Pernoire",
-"fragrance": "Anelo",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103038.webp",
-"link": "https://www.fragrantica.com/perfume/Pernoire/Anelo-103038.html"
-},
-{
-"fid": 103313,
-"house": "Sospiro",
-"fragrance": "Il Padrino",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103313.webp",
-"link": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Il-Padrino-103313.html"
-},
-{
-"fid": 96233,
-"house": "Ex Nihilo",
-"fragrance": "The Hedonist Extrait de Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96233.webp",
-"link": "https://www.fragrantica.com/perfume/Ex-Nihilo/The-Hedonist-Extrait-de-Parfum-96233.html"
-},
-{
-"fid": 137097,
-"house": "Khadlaj",
-"fragrance": "Karus Gold Absolu",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137097.webp",
-"link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Karus-Gold-Absolu-137097.html"
-},
-{
-"fid": 62251,
-"house": "Louis Vuitton",
-"fragrance": "Météore",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.62251.webp",
-"link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Meteore-62251.html"
-},
-{
-"fid": 112338,
-"house": "Day Three",
-"fragrance": "Desert Rain",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112338.webp",
-"link": "https://www.fragrantica.com/perfume/Day-Three/Desert-Rain-112338.html"
-},
-{
-"fid": 112859,
-"house": "Lattafa",
-"fragrance": "Dynasty",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112859.webp",
-"link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Dynasty-112859.html"
-},
-{
-"fid": 123585,
-"house": "Maison Asrar",
-"fragrance": "III Thriller",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.123585.webp",
-"link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/III-THRILLER-123585.html"
-},
-{
-"fid": 119830,
-"house": "Zernell Gillie",
-"fragrance": "Blues",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.119830.webp",
-"link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Blues-119830.html"
-},
-{
-"fid": 101272,
-"house": "Zernell Gillie",
-"fragrance": "Jazz",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.101272.webp",
-"link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Jazz-101272.html"
-},
-{
-"fid": 121661,
-"house": "Maison Asrar",
-"fragrance": "Vanguard",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121661.webp",
-"link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Vanguard-121661.html"
-},
-{
-"fid": 97924,
-"house": "Amouage",
-"fragrance": "Outlands",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.97924.webp",
-"link": "https://www.fragrantica.com/perfume/Amouage/Outlands-97924.html"
-},
-{
-"fid": 31396,
-"house": "Penhaligon's",
-"fragrance": "Halfeti",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.31396.webp",
-"link": "https://www.fragrantica.com/perfume/Penhaligon-s/Halfeti-31396.html"
-},
-{
-"fid": 70776,
-"house": "Parfums de Marly",
-"fragrance": "Haltane",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.70776.webp",
-"link": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Haltane-70776.html"
-},
-{
-"fid": 91166,
-"house": "Fragrance Du Bois",
-"fragrance": "Sirène",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.91166.webp",
-"link": "https://www.fragrantica.com/perfume/Fragrance-Du-Bois/Sirene-91166.html"
-},
-{
-"fid": 30352,
-"house": "Maison Francis Kurkdjian",
-"fragrance": "Oud Satin Mood",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.30352.webp",
-"link": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html"
-},
-{
-"fid": 96552,
-"house": "Matière Première",
-"fragrance": "Radical Rose Extrait",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96552.webp",
-"link": "https://www.fragrantica.com/perfume/Matiere-Premiere/Radical-Rose-Extrait-96552.html"
-},
-{
-"fid": 105774,
-"house": "Etat Libre d'Orange",
-"fragrance": "Above the Waves",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105774.webp",
-"link": "https://www.fragrantica.com/perfume/Etat-Libre-d-Orange/Above-the-Waves-105774.html"
-},
-{
-"fid": 98689,
-"house": "Afnan",
-"fragrance": "Supremacy Collector's Edition Pour Homme",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.98689.webp",
-"link": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Collector-s-Edition-Pour-Homme-98689.html"
-},
-{
-"fid": 81702,
-"house": "Zernell Gillie",
-"fragrance": "Techno",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81702.webp",
-"link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Techno-81702.html"
-},
-{
-"fid": 142996,
-"house": "Bharara",
-"fragrance": "Green Phantom",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.142996.webp",
-"link": "https://www.fragrantica.com/perfume/Bharara/Green-Phantom-142996.html"
-},
-{
-"fid": 75590,
-"house": "Argos",
-"fragrance": "Danaë",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.75590.webp",
-"link": "https://www.fragrantica.com/perfume/Argos/Danae-75590.html"
-},
-{
-"fid": 38739,
-"house": "Loewe",
-"fragrance": "Loewe 7 Anónimo",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.38739.webp",
-"link": "https://www.fragrantica.com/perfume/Loewe/Loewe-7-Anonimo-38739.html"
-},
-{
-"fid": 88867,
-"house": "Mind Games",
-"fragrance": "French Defense",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.88867.webp",
-"link": "https://www.fragrantica.com/perfume/Mind-Games/French-Defense-88867.html"
-},
-{
-"fid": 92270,
-"house": "Zernell Gillie",
-"fragrance": "House",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.92270.webp",
-"link": "https://www.fragrantica.com/perfume/Zernell-Gillie/House-92270.html"
-},
-{
-"fid": 74214,
-"house": "Nikos",
-"fragrance": "Sculpture Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74214.webp",
-"link": "https://www.fragrantica.com/perfume/Nikos/Sculpture-Parfum-74214.html"
-},
-{
-"fid": 105877,
-"house": "Michael Malul London",
-"fragrance": "Wood & Cardamom",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105877.webp",
-"link": "https://www.fragrantica.com/perfume/Michael-Malul-London/Wood-Cardamom-105877.html"
-},
-{
-"fid": 62311,
-"house": "Dolce & Gabbana",
-"fragrance": "K by Dolce & Gabbana Eau de Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.62311.webp",
-"link": "https://www.fragrantica.com/perfume/Dolce-Gabbana/K-by-Dolce-Gabbana-Eau-de-Parfum-62311.html"
-},
-{
-"fid": 71652,
-"house": "Montblanc",
-"fragrance": "Legend Red",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.71652.webp",
-"link": "https://www.fragrantica.com/perfume/Montblanc/Legend-Red-71652.html"
-},
-{
-"fid": 120486,
-"house": "Khadlaj",
-"fragrance": "Onyx Gold",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120486.webp",
-"link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Onyx-Gold-120486.html"
-},
-{
-"fid": 55078,
-"house": "Yves Saint Laurent",
-"fragrance": "La Nuit de L'Homme Eau de Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.55078.webp",
-"link": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/La-Nuit-de-L-Homme-Eau-de-Parfum-55078.html"
-},
-{
-"fid": 72806,
-"house": "Electimuss",
-"fragrance": "Patchouli of the Underworld",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.72806.webp",
-"link": "https://www.fragrantica.com/perfume/Electimuss/Patchouli-of-the-Underworld-72806.html"
-},
-{
-"fid": 106404,
-"house": "Hugo Boss",
-"fragrance": "Boss Bottled Beyond",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.106404.webp",
-"link": "https://www.fragrantica.com/perfume/Hugo-Boss/Boss-Bottled-Beyond-106404.html"
-},
-{
-"fid": 52802,
-"house": "Giorgio Armani",
-"fragrance": "Stronger With You Intensely",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.52802.webp",
-"link": "https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html"
-},
-{
-"fid": 73664,
-"house": "Azzaro",
-"fragrance": "The Most Wanted Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.73664.webp",
-"link": "https://www.fragrantica.com/perfume/Azzaro/The-Most-Wanted-Parfum-73664.html"
-},
-{
-"fid": 102668,
-"house": "Coach",
-"fragrance": "Coach for Men Eau de Parfum",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.102668.webp",
-"link": "https://www.fragrantica.com/perfume/Coach/Coach-for-Men-Eau-de-Parfum-102668.html"
-},
-{
-"fid": 17259,
-"house": "Givenchy",
-"fragrance": "Gentlemen Only",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.17259.webp",
-"link": "https://www.fragrantica.com/perfume/Givenchy/Gentlemen-Only-17259.html"
-},
-{
-"fid": 40031,
-"house": "Versace",
-"fragrance": "Dylan Blue Pour Homme",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40031.webp",
-"link": "https://www.fragrantica.com/perfume/Versace/Versace-Pour-Homme-Dylan-Blue-40031.html"
-},
-{
-"fid": 94713,
-"house": "French Avenue",
-"fragrance": "Liquid Brun",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.94713.webp",
-"link": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-94713.html"
-},
-{
-"fid": 40420,
-"house": "Imaginary Authors",
-"fragrance": "Slow Explosions",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40420.webp",
-"link": "https://www.fragrantica.com/perfume/Imaginary-Authors/Slow-Explosions-40420.html"
-},
-{
-"fid": 88798,
-"house": "Arabiyat Prestige",
-"fragrance": "Blueberry Musk",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.88798.webp",
-"link": "https://www.fragrantica.com/perfume/Arabiyat-Prestige/Blueberry-Musk-88798.html"
-},
-{
-"fid": 120872,
-"house": "French Avenue",
-"fragrance": "Obsidian",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120872.webp",
-"link": "https://www.fragrantica.com/perfume/French-Avenue/Obsidian-120872.html"
-},
-{
-"fid": 121134,
-"house": "Mykonos",
-"fragrance": "Sorrento",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121134.webp",
-"link": "https://www.fragrantica.com/perfume/Mykonos/Sorrento-121134.html"
-},
-{
-"fid": 125036,
-"house": "French Avenue",
-"fragrance": "Ripple",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125036.webp",
-"link": "https://www.fragrantica.com/perfume/French-Avenue/Ripple-125036.html"
-},
-{
-"fid": 136556,
-"house": "Ahmed Al Maghribi",
-"fragrance": "Ghaf",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.136556.webp",
-"link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Ghaf-136556.html"
-},
-{
-"fid": 52002,
-"house": "Montblanc",
-"fragrance": "Explorer",
-"img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.52002.webp",
-"link": "https://www.fragrantica.com/perfume/Montblanc/Explorer-52002.html"
-}
+  {
+    "fid": 125485,
+    "house": "Creed",
+    "fragrance": "Wild Vetiver",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125485.webp",
+    "link": "https://www.fragrantica.com/perfume/Creed/Wild-Vetiver-125485.html",
+    "buy": {
+      "size": "98 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "AuraFragrance",
+          "price": 349.98,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aurafragrance.com/products/creed-wild-vetiver-unisex-edp?variant=44605245521983",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 374.43,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/creedwildvetiver-man?variant=45566558863417",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 385.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/creed-wild-vetiver?variant=53151296258355",
+          "status": "Sold out"
+        },
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 399.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.olfactoryfactoryllc.com/products/creed-wild-vetiver?variant=43255782146107",
+          "status": "Sold out"
+        },
+        {
+          "site": "Aromatrail",
+          "price": 399.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://www.aromatrail.com/products/creed-wild-vetiver-eau-de-parfum?variant=55010559230176",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 81895,
+    "house": "Goldfield & Banks Australia",
+    "fragrance": "Ingenious Ginger",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81895.webp",
+    "link": "https://www.fragrantica.com/perfume/Goldfield-Banks-Australia/Ingenious-Ginger-81895.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 125.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/goldfield-banks-ingenious-ginger-edp?variant=42091965448251",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 135.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/ingenious-ginger?variant=67780513792307",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 193.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/goldfield-banks-ingenious-ginger-eau-de-parfum?variant=43772236955906",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 240.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancelord.com/products/goldfield-banks-australia-ingenious-ginger-parfum-spray?variant=50943844483370",
+          "status": "In stock"
+        },
+        {
+          "site": "ZGO Perfumery",
+          "price": 240.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://zgoperfumery.com/products/goldfield-banks-australia-ingenious-ginger-perfume-concentrate?variant=48018383143215",
+          "status": "In stock"
+        },
+        {
+          "site": "Parfums Raffy",
+          "price": 240.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://parfumsraffy.com/products/goldfield-and-banks-ingenious-ginger?variant=47378815746280",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 144.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/goldfield-banks-ingenious-ginger-parfum-for-everyone?variant=52325758697653",
+          "status": "Sold out"
+        },
+        {
+          "site": "AuraFragrance",
+          "price": 149.98,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aurafragrance.com/products/ingenious-ginger-goldfield-banks-unisex-edp?variant=40776706490431",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 156.3,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/goldfieldbanksingeniousginger-man?variant=44778303553593",
+          "status": "Sold out"
+        },
+        {
+          "site": "Aromatrail",
+          "price": 165.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aromatrail.com/products/goldfield-banks-ingenious-ginger-eau-de-parfum?variant=47808119275744",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 200.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/goldfield-banks-ingenious-ginger-edp-3-4-oz-100ml?variant=45167086305471",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 67370,
+    "house": "Louis Vuitton",
+    "fragrance": "Imagination",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.67370.webp",
+    "link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Imagination-67370.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Aromatrail",
+          "price": 330.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aromatrail.com/products/louis-vuitton-imagination-eau-de-parfum?variant=48479618924768",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 103038,
+    "house": "Pernoire",
+    "fragrance": "Anelo",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103038.webp",
+    "link": "https://www.fragrantica.com/perfume/Pernoire/Anelo-103038.html",
+    "buy": {
+      "size": "50 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 259.99,
+          "size": "50 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/pernoire-anelo?variant=53136990404915",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 103313,
+    "house": "Sospiro",
+    "fragrance": "Il Padrino",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103313.webp",
+    "link": "https://www.fragrantica.com/perfume/Sospiro-Perfumes/Il-Padrino-103313.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Arvella Fragrance",
+          "price": 277.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/sospiro-il-padrino-edp-3-4-oz-100ml?variant=45167081226431",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 326.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancelord.com/products/sospiro-il-padrino-eau-de-parfum-spray?variant=50286281457962",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 326.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/sospiro-il-padrino-eau-de-parfum?variant=46708899741954",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 179.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/sospiro-il-padrino?variant=52522487185715",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty House",
+          "price": 189.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/sospiro-il-padrino-eau-de-parfum-for-everyone?variant=51925046067381",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 218.09,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/sospiroilpadrino-man?variant=44778155049017",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 96233,
+    "house": "Ex Nihilo",
+    "fragrance": "The Hedonist Extrait de Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96233.webp",
+    "link": "https://www.fragrantica.com/perfume/Ex-Nihilo/The-Hedonist-Extrait-de-Parfum-96233.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "ZGO Perfumery",
+          "price": 490.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://zgoperfumery.com/products/ex-nihilo-the-hedonist-extrait-de-parfum?variant=50574422638895",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 286.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/ex-nihilo-the-hedonist-extrait-de-parfum-spray?variant=50576840622378",
+          "status": "Sold out"
+        },
+        {
+          "site": "Aromatrail",
+          "price": 365.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://www.aromatrail.com/products/ex-nihilo-the-hedonist-extrait?variant=53545633743072",
+          "status": "Sold out"
+        },
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 999.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.olfactoryfactoryllc.com/products/ex-nihilo-paris-the-hedonist-extrait?variant=42586014449723",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 137097,
+    "house": "Khadlaj",
+    "fragrance": "Karus Gold Absolu",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137097.webp",
+    "link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Karus-Gold-Absolu-137097.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Arvella Fragrance",
+          "price": 48.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/karus-gold-absolu-edp?variant=45960220344511",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 44.52,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/karusgoldabsolu-man?variant=46473536634937",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 62251,
+    "house": "Louis Vuitton",
+    "fragrance": "Météore",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.62251.webp",
+    "link": "https://www.fragrantica.com/perfume/Louis-Vuitton/Meteore-62251.html"
+  },
+  {
+    "fid": 112338,
+    "house": "Day Three",
+    "fragrance": "Desert Rain",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112338.webp",
+    "link": "https://www.fragrantica.com/perfume/Day-Three/Desert-Rain-112338.html"
+  },
+  {
+    "fid": 112859,
+    "house": "Lattafa",
+    "fragrance": "Dynasty",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112859.webp",
+    "link": "https://www.fragrantica.com/perfume/Lattafa-Perfumes/Dynasty-112859.html",
+    "buy": {
+      "size": "101 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Market",
+          "price": 21.0,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/dynasty-eau-de-parfum?variant=47526601982130",
+          "status": "In stock"
+        },
+        {
+          "site": "Perfumania",
+          "price": 25.95,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://perfumania.com/products/dynasty-unisex-fragrance?variant=41670997672069",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 26.5,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/lattafa-dynasty-eau-de-parfum-for-everyone?variant=51615790432437",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 30.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancelord.com/products/lattafa-perfumes-dynasty-eau-de-parfum-spray?variant=50856967405866",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 29.67,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/lattafadynasty-man?variant=44778114777145",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 48.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/lattafa-dynasty-edp-3-4-oz-100ml?variant=45167190704319",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 123585,
+    "house": "Maison Asrar",
+    "fragrance": "III Thriller",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.123585.webp",
+    "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/III-THRILLER-123585.html"
+  },
+  {
+    "fid": 119830,
+    "house": "Zernell Gillie",
+    "fragrance": "Blues",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.119830.webp",
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Blues-119830.html"
+  },
+  {
+    "fid": 101272,
+    "house": "Zernell Gillie",
+    "fragrance": "Jazz",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.101272.webp",
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Jazz-101272.html"
+  },
+  {
+    "fid": 121661,
+    "house": "Maison Asrar",
+    "fragrance": "Vanguard",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121661.webp",
+    "link": "https://www.fragrantica.com/perfume/MAISON-ASRAR/Vanguard-121661.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Arvella Fragrance",
+          "price": 58.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/vanguard-edp?variant=45904395796671",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 44.2,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/gulforchidmaisonasrarvanguard-man?variant=45342818664505",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 97924,
+    "house": "Amouage",
+    "fragrance": "Outlands",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.97924.webp",
+    "link": "https://www.fragrantica.com/perfume/Amouage/Outlands-97924.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 414.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/outlands?variant=52340862124339",
+          "status": "In stock"
+        },
+        {
+          "site": "ZGO Perfumery",
+          "price": 475.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://zgoperfumery.com/products/amouage-outlands-eau-de-parfum?variant=50971050148143",
+          "status": "In stock"
+        },
+        {
+          "site": "Parfums Raffy",
+          "price": 475.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://parfumsraffy.com/products/amouage-outlands?variant=47744820838632",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 329.0,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancemarket.com/products/outlands-eau-de-parfum?variant=47362237071538",
+          "status": "Sold out"
+        },
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 399.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://www.olfactoryfactoryllc.com/products/amouage-outlands?variant=43188897972283",
+          "status": "Sold out"
+        },
+        {
+          "site": "Perfumania",
+          "price": 489.95,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://perfumania.com/products/outlands-perfume?variant=41609121267845",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 31396,
+    "house": "Penhaligon's",
+    "fragrance": "Halfeti",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.31396.webp",
+    "link": "https://www.fragrantica.com/perfume/Penhaligon-s/Halfeti-31396.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 215.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/penhaligons-trade-routes-halfeti?variant=40703987056699",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 254.89,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/penhaligons-halfeti-eau-de-parfum-for-everyone?variant=51945434120373",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 274.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/penhaligons-halfeti-edp-3-4-oz-100ml?variant=45167098691775",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 70776,
+    "house": "Parfums de Marly",
+    "fragrance": "Haltane",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.70776.webp",
+    "link": "https://www.fragrantica.com/perfume/Parfums-de-Marly/Haltane-70776.html",
+    "buy": {
+      "size": "125 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 199.0,
+          "size": "125 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/parfums-de-marly-haltane?variant=41704543486011",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 219.0,
+          "size": "125 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/parfums-de-marly-haltane?variant=67884468240691",
+          "status": "In stock"
+        },
+        {
+          "site": "Aromatrail",
+          "price": 219.0,
+          "size": "125 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://www.aromatrail.com/products/parfums-de-marly-haltane-eau-de-parfum-4-2oz?variant=46237919576288",
+          "status": "In stock"
+        },
+        {
+          "site": "AuraFragrance",
+          "price": 229.98,
+          "size": "124 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.aurafragrance.com/products/haltane-parfums-de-marly-for-men-edp?variant=39704950571071",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 243.89,
+          "size": "125 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/parfumsdemarlyhaltane-man?variant=51261672161337",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 322.0,
+          "size": "125 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/parfums-de-marly-haltane-eau-de-parfum?variant=42813485089026",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 244.49,
+          "size": "125 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/parfums-de-marly-haltane-eau-de-parfum-for-everyone?variant=44161418723509",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 320.0,
+          "size": "125 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/parfums-de-marly-haltane-edp-4-2-oz-125ml?variant=45167090729151",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 460.0,
+          "size": "125 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/parfums-de-marly-haltane-eau-de-parfum-spray-2?variant=51541346812202",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 91166,
+    "house": "Fragrance Du Bois",
+    "fragrance": "Sirène",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.91166.webp",
+    "link": "https://www.fragrantica.com/perfume/Fragrance-Du-Bois/Sirene-91166.html",
+    "buy": {
+      "size": "75 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 169.0,
+          "size": "75 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/fragrance-du-bois-sirene?variant=41963094245435",
+          "status": "In stock"
+        },
+        {
+          "site": "Parfums Raffy",
+          "price": 355.0,
+          "size": "75 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://parfumsraffy.com/products/fragrance-du-bois-sirene?variant=47378805719272",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 220.0,
+          "size": "75 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.scentsangel.com/products/fragrance-du-bois-sirene-parfum?variant=47383050551554",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 30352,
+    "house": "Maison Francis Kurkdjian",
+    "fragrance": "Oud Satin Mood",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.30352.webp",
+    "link": "https://www.fragrantica.com/perfume/Maison-Francis-Kurkdjian/Oud-Satin-Mood-30352.html",
+    "buy": {
+      "size": "70 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 274.0,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/maison-francis-kurkdjian-oud-satin-mood-eau-de-parfum?variant=40703951241275",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 299.15,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/maison-francis-kurkdjian-oud-satin-mood-eau-de-parfum-for-everyone?variant=43895388438709",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 311.9,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/franciskurkdjianoudsatinmood-man?variant=44779935203385",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 316.0,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/maison-francis-kurkdjian-oud-satin-mood-eau-de-parfum?variant=45265686561026",
+          "status": "In stock"
+        },
+        {
+          "site": "Aromatrail",
+          "price": 235.0,
+          "size": "70 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://www.aromatrail.com/products/maison-francis-kurkdjian-oud-satin-mood-70ml?variant=46234409468128",
+          "status": "Sold out"
+        },
+        {
+          "site": "AuraFragrance",
+          "price": 254.98,
+          "size": "71 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aurafragrance.com/products/oudsatinmoodforwomenandmenedp?variant=39359906971711",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 258.0,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/oud-satin-mood?variant=47780228989235",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 261.0,
+          "size": "70 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/maison-francis-kurkdjian-oud-satin-mood-parfum?variant=39923286999074",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 314.0,
+          "size": "75 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/oud-satin-mood-edp?variant=45954539520191",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 96552,
+    "house": "Matière Première",
+    "fragrance": "Radical Rose Extrait",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.96552.webp",
+    "link": "https://www.fragrantica.com/perfume/Matiere-Premiere/Radical-Rose-Extrait-96552.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 269.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/matiere-premiere-radical-rose-extrait?variant=42048343474235",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 245.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/matiere-premiere-radical-rose-extrait?variant=67879510737203",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 105774,
+    "house": "Etat Libre d'Orange",
+    "fragrance": "Above the Waves",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105774.webp",
+    "link": "https://www.fragrantica.com/perfume/Etat-Libre-d-Orange/Above-the-Waves-105774.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Scents Angel",
+          "price": 190.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/etat-libre-dorange-above-the-waves-eau-de-parfum?variant=48066126938370",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 70.32,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/etatlibredorangeabovethewaves-man?variant=45219863527481",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty House",
+          "price": 129.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/etat-libre-dorange-above-the-waves-eau-de-parfum-for-everyone?variant=52787190694069",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 98689,
+    "house": "Afnan",
+    "fragrance": "Supremacy Collector's Edition Pour Homme",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.98689.webp",
+    "link": "https://www.fragrantica.com/perfume/Afnan/Supremacy-Collector-s-Edition-Pour-Homme-98689.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 49.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/afnan-supremacy-collectors-edition-pour-homme?variant=68071846052147",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 56.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/supremacy-collectors-edition-edp?variant=45253824807103",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 34.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/afnan-supremacy-collectors-edition-eau-de-parfum-spray?variant=50667959124266",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty House",
+          "price": 39.89,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/afnan-supremacy-collectors-edition-eau-de-parfum-for-men?variant=51903097176245",
+          "status": "Sold out"
+        },
+        {
+          "site": "Perfumania",
+          "price": 49.99,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://perfumania.com/products/supremacy-collectors-edition-perfume?variant=42886746603653",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 49.99,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancemarket.com/products/supremacy-collectors-edition-eau-de-parfum?variant=67993087279282",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 81702,
+    "house": "Zernell Gillie",
+    "fragrance": "Techno",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.81702.webp",
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/Techno-81702.html"
+  },
+  {
+    "fid": 142996,
+    "house": "Bharara",
+    "fragrance": "Green Phantom",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.142996.webp",
+    "link": "https://www.fragrantica.com/perfume/Bharara/Green-Phantom-142996.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Arvella Fragrance",
+          "price": 83.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/green-phantom-for-men-eau-de-parfum?variant=46222212530367",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 75590,
+    "house": "Argos",
+    "fragrance": "Danaë",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.75590.webp",
+    "link": "https://www.fragrantica.com/perfume/Argos/Danae-75590.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 165.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/argos-danae-edp?variant=41618039504955",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 164.11,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/argosdanae-man?variant=44778426138681",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 192.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/danae?variant=50417837375795",
+          "status": "Sold out"
+        },
+        {
+          "site": "ZGO Perfumery",
+          "price": 275.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://zgoperfumery.com/products/argos-danae-eau-de-parfum?variant=50566392578351",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 38739,
+    "house": "Loewe",
+    "fragrance": "Loewe 7 Anónimo",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.38739.webp",
+    "link": "https://www.fragrantica.com/perfume/Loewe/Loewe-7-Anonimo-38739.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty House",
+          "price": 51.8,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/loewe-7-anonimo-eau-de-parfum-for-men?variant=43355240693941",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 88867,
+    "house": "Mind Games",
+    "fragrance": "French Defense",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.88867.webp",
+    "link": "https://www.fragrantica.com/perfume/Mind-Games/French-Defense-88867.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 225.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/mind-games-soulmate-collection-french-defense-100ml?variant=41832953413691",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 190.0,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/french-defense?variant=67881834185011",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 253.91,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/mindgamessoulmatecollectionfrenchdefense-man?variant=44778204364857",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 92270,
+    "house": "Zernell Gillie",
+    "fragrance": "House",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.92270.webp",
+    "link": "https://www.fragrantica.com/perfume/Zernell-Gillie/House-92270.html"
+  },
+  {
+    "fid": 74214,
+    "house": "Nikos",
+    "fragrance": "Sculpture Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74214.webp",
+    "link": "https://www.fragrantica.com/perfume/Nikos/Sculpture-Parfum-74214.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Arvella Fragrance",
+          "price": 61.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/sculpture?variant=45959500005567",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 105877,
+    "house": "Michael Malul London",
+    "fragrance": "Wood & Cardamom",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.105877.webp",
+    "link": "https://www.fragrantica.com/perfume/Michael-Malul-London/Wood-Cardamom-105877.html"
+  },
+  {
+    "fid": 62311,
+    "house": "Dolce & Gabbana",
+    "fragrance": "K by Dolce & Gabbana Eau de Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.62311.webp",
+    "link": "https://www.fragrantica.com/perfume/Dolce-Gabbana/K-by-Dolce-Gabbana-Eau-de-Parfum-62311.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Flex",
+          "price": 50.8,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/dolcegabbanak-man?variant=44779506532409",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 71652,
+    "house": "Montblanc",
+    "fragrance": "Legend Red",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.71652.webp",
+    "link": "https://www.fragrantica.com/perfume/Montblanc/Legend-Red-71652.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty House",
+          "price": 34.89,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/montblanc-legend-red-eau-de-parfum-for-men?variant=53703662403765",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 35.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrance-nevaeh.com/products/montblanc-legend-red?variant=67832418992435",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 120486,
+    "house": "Khadlaj",
+    "fragrance": "Onyx Gold",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120486.webp",
+    "link": "https://www.fragrantica.com/perfume/Khadlaj-Perfumes/Onyx-Gold-120486.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Flex",
+          "price": 37.52,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/khadlajonyxgold-man?variant=45590915612729",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 39.49,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/khadlaj-onyx-gold-eau-de-parfum-for-everyone?variant=52151738269877",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 55078,
+    "house": "Yves Saint Laurent",
+    "fragrance": "La Nuit de L'Homme Eau de Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.55078.webp",
+    "link": "https://www.fragrantica.com/perfume/Yves-Saint-Laurent/La-Nuit-de-L-Homme-Eau-de-Parfum-55078.html",
+    "buy": {
+      "size": "98 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty Encounter",
+          "price": 84.9,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.beautyencounter.com/products/la-nuit-de-lhomme-by-yves-saint-laurent-for-men?variant=48019767230752",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 95.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/yves-saint-laurent-la-nuit-de-lhomme-eau-de-parfum-spray?variant=49261179076906",
+          "status": "Sold out"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 189.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/la-nuit-de-lhomme-eau-de-parfum-discontinued?variant=67632086450367",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 72806,
+    "house": "Electimuss",
+    "fragrance": "Patchouli of the Underworld",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.72806.webp",
+    "link": "https://www.fragrantica.com/perfume/Electimuss/Patchouli-of-the-Underworld-72806.html"
+  },
+  {
+    "fid": 106404,
+    "house": "Hugo Boss",
+    "fragrance": "Boss Bottled Beyond",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.106404.webp",
+    "link": "https://www.fragrantica.com/perfume/Hugo-Boss/Boss-Bottled-Beyond-106404.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty House",
+          "price": 97.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/hugo-boss-boss-bottled-beyond-eau-de-parfum-for-men?variant=52325769904309",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 110.0,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/bottled-beyond-eau-de-parfum?variant=45816869224626",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 129.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/boss-bottled-beyond-edp?variant=45455563194559",
+          "status": "In stock"
+        },
+        {
+          "site": "Perfumania",
+          "price": 129.95,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://perfumania.com/products/bottled-beyond-eau-de-parfum?variant=41314985083013",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 93.02,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/hugobossbottledbeyond-man?variant=45279596609593",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 52802,
+    "house": "Giorgio Armani",
+    "fragrance": "Stronger With You Intensely",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.52802.webp",
+    "link": "https://www.fragrantica.com/perfume/Giorgio-Armani/Emporio-Armani-Stronger-With-You-Intensely-52802.html",
+    "buy": {
+      "size": "101 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "AuraFragrance",
+          "price": 85.98,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.aurafragrance.com/products/strongerwithyouintenseformenedp?variant=39342124105791",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty House",
+          "price": 86.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/giorgio-armani-emporio-stronger-with-you-intensely-eau-de-parfum-for-men?variant=43355223326901",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 94.9,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/stronger-with-you-intensely-cologne-for-men?variant=44673514537138",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 101.85,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/giorgio-armani-stronger-with-you-intensely-eau-de-parfum?variant=47068702114050",
+          "status": "In stock"
+        },
+        {
+          "site": "ForeverLux",
+          "price": 109.6,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.foreverlux.com/products/stronger-with-you-intensely-34-oz-edp-men?variant=45652064632982",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 125.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/giorgio-armani-stronger-with-you-intensely-edp-3-4-oz-100ml?variant=45167085650111",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 84.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/stronger-with-you-intensely?variant=47852002902323",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty Encounter",
+          "price": 93.9,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.beautyencounter.com/products/emporio-armani-stronger-with-you-intensely-for-men-3-4-oz-eau-de-parfum-spray?variant=48020034879776",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 100.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/giorgio-armani-emporio-armani-stronger-with-you-intensely-pour-homme-eau-de-parfum-spray?variant=43721577365802",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 100.84,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/emporiostrongerwithyouintensely-man?variant=44779638325305",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 73664,
+    "house": "Azzaro",
+    "fragrance": "The Most Wanted Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.73664.webp",
+    "link": "https://www.fragrantica.com/perfume/Azzaro/The-Most-Wanted-Parfum-73664.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "ForeverLux",
+          "price": 86.78,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.foreverlux.com/products/azzaro-the-most-wanted-3-38-oz-parfum-men?variant=45652788215958",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 89.8,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/the-most-wanted-parfum-spray-for-men-by-azzaro?variant=43768866046130",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 95.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://arvellafragrance.com/products/azzaro-the-most-wanted-parfum-3-4-oz-100ml?variant=45167086108863",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty House",
+          "price": 99.49,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/azzaro-the-most-wanted-parfum-for-men?variant=43876173611189",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 112.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/azzaro-the-most-wanted-parfum-spray?variant=49367655285034",
+          "status": "Sold out"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 125.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.scentsangel.com/products/the-most-wanted-parfum?variant=45798641533186",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 102668,
+    "house": "Coach",
+    "fragrance": "Coach for Men Eau de Parfum",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.102668.webp",
+    "link": "https://www.fragrantica.com/perfume/Coach/Coach-for-Men-Eau-de-Parfum-102668.html",
+    "buy": {
+      "size": "98 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "AuraFragrance",
+          "price": 48.98,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.aurafragrance.com/products/coach-new-york-for-men-edp?variant=43255138943039",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty Encounter",
+          "price": 49.9,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.beautyencounter.com/products/coach-new-york-for-men?variant=48019985826080",
+          "status": "In stock"
+        },
+        {
+          "site": "Parfums Raffy",
+          "price": 49.99,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://parfumsraffy.com/products/coach-men?variant=47378847072488",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 17259,
+    "house": "Givenchy",
+    "fragrance": "Gentlemen Only",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.17259.webp",
+    "link": "https://www.fragrantica.com/perfume/Givenchy/Gentlemen-Only-17259.html",
+    "buy": {
+      "size": "101 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "AuraFragrance",
+          "price": 41.98,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.aurafragrance.com/products/gentlemen-only-for-men-by-givenchy-edt-5-0-oz?variant=14364891217983",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 50.8,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/givenchygentlemanonly?variant=44780645220409",
+          "status": "In stock"
+        },
+        {
+          "site": "Beauty Encounter",
+          "price": 54.9,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.beautyencounter.com/products/givenchy-gentlemen-only-for-men-3-3-oz-eau-de-toilette-spray?variant=51747605250336",
+          "status": "In stock"
+        },
+        {
+          "site": "ForeverLux",
+          "price": 56.47,
+          "size": "98 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.foreverlux.com/products/givenchy-gentlemen-only-34-oz-men?variant=45651512885398",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 118.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/givenchy-gentlemen-only-eau-de-toilette?variant=47693561430274",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 40031,
+    "house": "Versace",
+    "fragrance": "Dylan Blue Pour Homme",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40031.webp",
+    "link": "https://www.fragrantica.com/perfume/Versace/Versace-Pour-Homme-Dylan-Blue-40031.html",
+    "buy": {
+      "size": "101 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty Encounter",
+          "price": 47.9,
+          "size": "101 ml",
+          "bottle": "Tester with cap",
+          "stock": "ok",
+          "link": "https://www.beautyencounter.com/products/versace-pour-homme-dylan-blue-for-men?variant=51916481102112",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 64.8,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/dylan-blue-eau-de-toilette-spray-for-men-by-versace?variant=29968037377",
+          "status": "In stock"
+        },
+        {
+          "site": "Scents Angel",
+          "price": 65.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.scentsangel.com/products/versace-pour-homme-dylan-blue-eau-de-toilette?variant=43328384860418",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 80.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/versace-dylan-blue-edt-3-4-oz-100ml?variant=45167071002815",
+          "status": "In stock"
+        },
+        {
+          "site": "AuraFragrance",
+          "price": 52.98,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.aurafragrance.com/products/versace-dylan-blue-for-men-by-versace-edt-3-4-oz-tester?variant=31782124673",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 54.68,
+          "size": "100 ml",
+          "bottle": "Tester with cap",
+          "stock": "bad",
+          "link": "https://fragflex.com/products/versacedylanblue-man?variant=44780104253497",
+          "status": "Sold out"
+        },
+        {
+          "site": "Fragrance Nevaeh",
+          "price": 65.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrance-nevaeh.com/products/versace-pour-homme-dylan-blue?variant=67832733368627",
+          "status": "Sold out"
+        },
+        {
+          "site": "Beauty House",
+          "price": 69.24,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://beautyhouse.com/products/versace-dylan-blue-eau-de-toilette-for-men?variant=43408072671413",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 94713,
+    "house": "French Avenue",
+    "fragrance": "Liquid Brun",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.94713.webp",
+    "link": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-94713.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty House",
+          "price": 29.89,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/french-avenue-liquid-brun-eau-de-parfum-for-men?variant=52214426435765",
+          "status": "In stock"
+        },
+        {
+          "site": "AuraFragrance",
+          "price": 29.98,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.aurafragrance.com/products/liquid-brun-french-avenue-for-men-edp?variant=43059791953983",
+          "status": "In stock"
+        },
+        {
+          "site": "Arvella Fragrance",
+          "price": 39.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://arvellafragrance.com/products/french-avenue-liquid-brun-edp-3-4-oz-100ml?variant=45167069233343",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Market",
+          "price": 39.95,
+          "size": "101 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragrancemarket.com/products/liquid-brun-eau-de-parfum?variant=47713357758642",
+          "status": "In stock"
+        },
+        {
+          "site": "FragranceLord",
+          "price": 45.0,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://fragrancelord.com/products/french-avenue-liquid-brun-eau-de-parfum-spray?variant=50665588293930",
+          "status": "Sold out"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 40420,
+    "house": "Imaginary Authors",
+    "fragrance": "Slow Explosions",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40420.webp",
+    "link": "https://www.fragrantica.com/perfume/Imaginary-Authors/Slow-Explosions-40420.html",
+    "buy": {
+      "size": "50 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Olfactory Factory LLC",
+          "price": 89.0,
+          "size": "50 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.olfactoryfactoryllc.com/products/imaginary-authors-slow-explosions?variant=40703932301371",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 88798,
+    "house": "Arabiyat Prestige",
+    "fragrance": "Blueberry Musk",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.88798.webp",
+    "link": "https://www.fragrantica.com/perfume/Arabiyat-Prestige/Blueberry-Musk-88798.html"
+  },
+  {
+    "fid": 120872,
+    "house": "French Avenue",
+    "fragrance": "Obsidian",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120872.webp",
+    "link": "https://www.fragrantica.com/perfume/French-Avenue/Obsidian-120872.html"
+  },
+  {
+    "fid": 121134,
+    "house": "Mykonos",
+    "fragrance": "Sorrento",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121134.webp",
+    "link": "https://www.fragrantica.com/perfume/Mykonos/Sorrento-121134.html"
+  },
+  {
+    "fid": 125036,
+    "house": "French Avenue",
+    "fragrance": "Ripple",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125036.webp",
+    "link": "https://www.fragrantica.com/perfume/French-Avenue/Ripple-125036.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Fragrance Flex",
+          "price": 31.27,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://fragflex.com/products/frenchavenueripple-man?variant=45508177854521",
+          "status": "In stock"
+        }
+      ]
+    }
+  },
+  {
+    "fid": 136556,
+    "house": "Ahmed Al Maghribi",
+    "fragrance": "Ghaf",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.136556.webp",
+    "link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Ghaf-136556.html"
+  },
+  {
+    "fid": 52002,
+    "house": "Montblanc",
+    "fragrance": "Explorer",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.52002.webp",
+    "link": "https://www.fragrantica.com/perfume/Montblanc/Explorer-52002.html",
+    "buy": {
+      "size": "100 ml",
+      "checked": "Dec 13",
+      "listings": [
+        {
+          "site": "Beauty House",
+          "price": 54.54,
+          "size": "100 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://beautyhouse.com/products/montblanc-explorer-eau-de-parfum-for-men?variant=53703647592629",
+          "status": "In stock"
+        }
+      ]
+    }
+  }
 ]

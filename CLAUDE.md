@@ -107,6 +107,14 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 2. Only fill fragUrl, notes, accords or about where a fragrance is still missing them.
 3. Update checked dates, test locally, push, check live.
 
+### How the Dec 13 2026 price check was run (repeat this way)
+- Built-in browser, one store at a time. Open the store's home page, then run fetch inside the page (same site, so no blocking) against Shopify /search/suggest.json?q=NAME&resources[type]=product and /products/HANDLE.js for title matches. Matching happens in the page, only the best match per fragrance per store comes back (keeps the data small). Variant ids are sent in base 36 because long number strings get hidden by the browser tool.
+- Strict match. Brand word in the title or vendor, size within 8 percent of the wantlist size, no samples, decants, travel, sets or body products, no flankers (Elixir, Intense, Absolu, Extreme, Supercharged and similar unless in our name), concentration must agree (EDT, EDP, Parfum, Extrait), plain testers dropped (testers only with cap), knockoff brands like Bujairami dropped.
+- Stores that answered (15). FragranceLord, Arvella Fragrance, Fragrance Nevaeh, Olfactory Factory LLC, AuraFragrance, Fragrance Flex, ZGO Perfumery, Beauty House, Aromatrail, Perfumania, ForeverLux, Fragrance Market, Parfums Raffy, Scents Angel, Beauty Encounter.
+- Stores that could not be checked this way (kept their last prices). Venba Fragrance (blocks the search with 403, do not get around it), eDiscountPerfumes, Gift Express, The Perfume Spot, BeautyLiv (not Shopify search), plus FragranceNet, FragranceX, MaxAroma, Jomashop, Perfume.com.
+- A listing at a checked store that the search did not find again is kept as Not confirmed (or stays Sold out if it already was).
+- Owned bottles get price checks too. data/owned.json entries carry buy {size, checked, listings} (the most common full bottle size across stores, prefer 100 ml).
+
 ### Before every push
 - Local test with python3 -m http.server and Playwright, no page errors.
 - Overlap check on every page at 1440, 1100 and 390 widths, cog edit mode on and off. Nothing may overlap.
