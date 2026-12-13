@@ -255,6 +255,15 @@ select option{background:#18181c;color:var(--fg)}
 .owngrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 .owngrid .card .stage{height:150px}
 .owngrid .card .fname{font-size:14px}
+.otop{display:flex;align-items:center;gap:8px;min-height:22px;margin-bottom:6px}
+.orank{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--blue)}
+.owngrid .card{position:relative}
+.owngrid .card .ob{position:absolute;top:10px;right:10px}
+#p-owned .phead .search{flex:1;max-width:320px}
+#p-owned .phead{align-items:center}
+.oed .owngrid .card{cursor:grab;touch-action:none}
+.oed .owngrid .ob{display:grid}
+.oed #oq{opacity:.4;pointer-events:none}
 .ownk{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:auto;padding-top:12px}
 .pblue{color:var(--blue);font-weight:600;font-size:13.5px}
 .was{color:var(--muted);font-size:13.5px}
@@ -361,7 +370,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .tip strong{display:block}.tip span{display:block;color:var(--muted)}
 
 .main{position:relative}
-.aud{position:absolute;top:8px;right:4px;z-index:5;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
+.aud{position:static;margin:0 0 14px auto;width:max-content;display:flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.3);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
 .aud:hover,.aum:hover{border-color:var(--blue)}
 .adot{width:8px;height:8px;border-radius:50%;background:var(--dim);flex:none}
 .aud.in .adot,.aum.in .adot{background:var(--green)}
@@ -382,6 +391,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .mbtn:hover{border-color:var(--blue)}
 .side .sclose{display:none}
+.side.scrolls{-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent)}
+.side.scrolls.atend{-webkit-mask-image:none;mask-image:none}
 @media (max-width:980px){
   .mbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:40;margin:10px 10px 0;padding:8px 8px 8px 12px;border-radius:18px}
   .mbar .brand{padding:0}
@@ -598,8 +609,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 
     <section class="page" id="p-owned" hidden>
       <div class="phead">
-        <div><h1>Already own</h1><p>Bottles Paul already has. Please skip these when picking a gift.</p></div>
-        <label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="oq" placeholder="Search name or brand" aria-label="Search owned"></label>
+        <div><h1>Already own</h1><p>Bottles Paul already has, most loved first. Please skip these when picking a gift.</p></div>
+        <label class="search glass"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><input type="search" id="oq" placeholder="Search name or brand" aria-label="Search owned"></label><button class="cog" id="ownCog" type="button" aria-label="Reorder Already own" aria-pressed="false"></button>
       </div>
       <div class="grid owngrid" id="ogrid"></div>
     </section>
@@ -625,7 +636,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const revealed = (b) => b && Date.now() - b.at >= REVEAL_DAYS * DAY;
   const gone = (r) => revealed(B[r.id]);
   const taken = (r) => !OWNER && !!B[r.id] && !gone(r);
-  const listP = () => P.filter((r) => !gone(r));
+  const mineIds = () => new Set((OV.mine || []).map((m) => m.id));
+  const listP = () => { const M = mineIds(); return P.filter((r) => !gone(r) && !M.has(r.id)); };
   const live = () => P.filter((r) => !gone(r) && !taken(r));
   const boughtForMe = () => P.filter(gone).sort((a, b) => B[b.id].at - B[a.id].at);
   const myKey = (id) => { try { return JSON.parse(store.get('pfw-undo-' + id) || 'null'); } catch (e) { return null; } };
@@ -772,7 +784,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function renderGift(r) {
     const box = $('dGift'); box.replaceChildren(); box.hidden = false;
     const b = B[r.id], mine = myKey(r.id);
-    if (OWNER && !gone(r)) { box.hidden = true; return; }
+    if (OWNER && !gone(r)) { box.classList.remove('on'); const b = el('button', 'giftbtn', 'I own this'); b.type = 'button'; b.addEventListener('click', () => markOwned(r)); box.append(el('div', 'gt', 'Got this one?'), el('div', 'gs', 'Move it to the top of Already own. You can drag it into place there.'), b); return; }
     if (gone(r)) { box.append(el('div', 'gt', 'Bought for Paul' + (b.name ? ' by ' + b.name : '')), el('div', 'gs', 'Marked ' + dstr(b.at))); return; }
     if (b) {
       box.classList.add('on');
@@ -899,16 +911,38 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     box.append(svg, tip);
   }
 
+  function ownList() {
+    const seen = new Set(), all = [];
+    (OV.mine || []).concat(O.map((o) => ({fid: o.fid, house: o.house, fragrance: o.fragrance, img: o.img, link: o.link}))).forEach((o) => { const k = 'o-' + o.fid; if (o.fid && !seen.has(k)) { seen.add(k); all.push(Object.assign({key: k}, o)); } });
+    const ord = (OV.order || {}).owned || [];
+    if (!ord.length) return all;
+    const pos = (k) => { const i = ord.indexOf(k); return i < 0 ? -1 : i; };
+    const fresh = all.filter((o) => pos(o.key) < 0), kept = all.filter((o) => pos(o.key) >= 0).sort((a, b) => pos(a.key) - pos(b.key));
+    return fresh.concat(kept);
+  }
   function renderOwned() {
-    const g = $('ogrid'), q = ($('oq').value || '').trim().toLowerCase(); g.replaceChildren();
-    const rows = O.filter((o) => !q || (o.fragrance + ' ' + o.house).toLowerCase().includes(q)).sort((a, b) => a.house.localeCompare(b.house) || a.fragrance.localeCompare(b.fragrance));
+    const g = $('ogrid'), ed = !!ED.owned, q = ed ? '' : ($('oq').value || '').trim().toLowerCase(); g.replaceChildren();
+    $('p-owned').classList.toggle('oed', ed); $('ownCog').setAttribute('aria-pressed', ed); $('ownCog').classList.toggle('on', ed);
+    const L = ownList(); $('cOwned').textContent = L.length;
+    const rows = L.map((o, i) => Object.assign({rank: i + 1}, o)).filter((o) => !q || (o.fragrance + ' ' + o.house).toLowerCase().includes(q));
     if (!rows.length) { g.append(el('p', 'empty', 'Nothing matches.')); return; }
     rows.forEach((o) => {
-      const c = ext(okUrl(o.link) ? o.link : '#', 'card glass hov');
+      const c = okUrl(o.link) ? ext(o.link, 'card glass hov') : el('a', 'card glass hov'); if (!okUrl(o.link)) c.href = '#/f/' + o.id; c.dataset.id = o.key; c.draggable = false;
+      c.addEventListener('click', (e) => { if (ED.owned) e.preventDefault(); });
       const s = el('div', 'stage'); if (okUrl(o.img)) s.append(img(o.img, null, o.fragrance));
-      c.append(s, el('div', 'house', o.house), el('div', 'fname', o.fragrance), el('div', 'ownk', 'View on Fragrantica'));
+      const top = el('div', 'otop'); top.append(el('span', 'orank', '#' + o.rank)); if (o.id) top.append(el('span', 'pill ok', 'Just added'));
+      c.append(top, s, el('div', 'house', o.house), el('div', 'fname', o.fragrance), el('div', 'ownk', ed ? 'Drag to reorder' : okUrl(o.link) ? 'View on Fragrantica' : 'View details'));
+      if (o.id && OWNER) { const xb = el('button', 'ob x'); xb.type = 'button'; xb.innerHTML = SV('<path d="M6 6l12 12M18 6 6 18"/>'); xb.setAttribute('aria-label', 'Move ' + o.fragrance + ' back to the wantlist'); xb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); $('dlgL').hidden = true; openDlg('Move back to the wantlist', 'Are you sure you want to move ' + o.fragrance + ' back to your wantlist?', [['No', '', closeDlg], ['Yes, move it', 'red', () => { OV.mine = (OV.mine || []).filter((m) => m.id !== o.id); if (OV.order && OV.order.owned) OV.order.owned = OV.order.owned.filter((k) => k !== o.key); saveOV(); closeDlg(); renderAll(); renderOwned(); }]]); }); c.append(xb); }
       g.append(c);
     });
+  }
+  function markOwned(r) {
+    $('dlgL').hidden = true;
+    openDlg('Add to Already own', 'Add ' + r.fragrance + ' to the top of your Already own list? It comes off your wantlist.', [['No', '', closeDlg], ['Yes, I own it', '', () => {
+      OV.mine = (OV.mine || []).filter((m) => m.id !== r.id); OV.mine.unshift({id: r.id, fid: r.fid, house: r.house, fragrance: r.fragrance, img: r.img, at: Math.floor(Date.now() / 1000)});
+      OV.order = OV.order || {}; const k = 'o-' + r.fid; OV.order.owned = [k].concat((OV.order.owned || ownList().map((o) => o.key)).filter((x) => x !== k));
+      OV.stars = stars().filter((i) => i !== 'f-' + r.id && i !== r.id); saveOV(); closeDlg(); renderAll(); renderOwned(); location.hash = '#/owned';
+    }]]);
   }
 
   const gF = $('gFrag'), gA = gF.querySelector('.garr');
@@ -943,6 +977,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   drawRange();
   $('oq').addEventListener('input', renderOwned);
   const side = $('side'), scrim = $('scrim'), mb = $('menuBtn');
+  const sideFit = () => { const o = side.scrollHeight > side.clientHeight + 2; side.classList.toggle('scrolls', o); side.classList.toggle('atend', o && side.scrollTop + side.clientHeight >= side.scrollHeight - 4); };
+  side.addEventListener('scroll', sideFit, {passive: true}); window.addEventListener('resize', sideFit); try { new ResizeObserver(sideFit).observe(side); new MutationObserver(sideFit).observe(side, {subtree: true, attributes: true, attributeFilter: ['class']}); } catch (e) {} setTimeout(sideFit, 500);
   function menu(open) {
     side.classList.toggle('open', open); document.body.classList.toggle('locked', open); mb.setAttribute('aria-expanded', open);
     if (open) { scrim.hidden = false; requestAnimationFrame(() => scrim.classList.add('on')); $('menuClose').focus(); }
@@ -1244,7 +1280,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     document.title = x.name + ' · Bohno\'s Wantlist';
     document.querySelectorAll('#nav a').forEach((n) => n.classList.toggle('on', n.dataset.p === x.from));
   }
-  function rerender() { applyOrder(); renderOverview(); renderGrid(); renderDeals(); renderRows(); }
+  function rerender() { applyOrder(); renderOverview(); renderGrid(); renderDeals(); renderRows(); renderOwned(); }
   function renderOverview() {
     applyOrder();
     renderCats();
@@ -1304,8 +1340,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     box.addEventListener('dragstart', (e) => e.preventDefault());
     box.addEventListener('pointerdown', (e) => {
       if (box.id === 'grid' && !$('p-wantlist').classList.contains('wled')) return;
+      if (box.id === 'ogrid' && !ED.owned) return;
       const c = e.target.closest(SEL); if (!c || !box.contains(c) || e.target.closest('.ob') || e.button > 0) return;
-      if (box.id === 'grid') e.preventDefault();
+      if (box.id === 'grid' || box.id === 'ogrid') e.preventDefault();
       drag = c; sx = e.clientX; sy = e.clientY; moved = false; c.setPointerCapture(e.pointerId);
     });
     box.addEventListener('pointermove', (e) => {
@@ -1329,7 +1366,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
   }
   $('wlCog').innerHTML = COG; $('wlCog').addEventListener('click', () => { const on = $('p-wantlist').classList.toggle('wled'); $('wlCog').setAttribute('aria-pressed', on); $('wlCog').classList.toggle('on', on); if (on) { Object.assign(st, {q: '', min: 0, max: BUDGET_MAX, filter: 'all', sort: 'want'}); $('q').value = ''; $('min').value = 0; $('max').value = BUDGET_MAX; $('sort').value = 'want'; drawRange(); document.querySelectorAll('.fbar .chips:not(#cchips) .chip').forEach((o) => o.classList.toggle('on', o.dataset.f === 'all')); renderGrid(); } });
-  $('grid').dataset.list = 'fragrances'; sortable($('grid'));
+  $('ownCog').innerHTML = COG; $('ownCog').addEventListener('click', () => { ED.owned = !ED.owned; if (ED.owned) $('oq').value = ''; renderOwned(); });
+  $('ogrid').dataset.list = 'owned';
+  $('grid').dataset.list = 'fragrances'; sortable($('grid')); sortable($('ogrid'));
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
   Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => [])]).then(([p, s, rr, oo, bb, it]) => {
     ITEMS = it || []; P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
