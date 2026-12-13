@@ -132,6 +132,16 @@ button{font:inherit;color:inherit}
 @media(max-width:760px){.orow,.orow.rec{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sec:not(.ed) .orow>.oc:nth-child(5){display:none}.orow .seeall{grid-column:1/-1;flex-direction:row;gap:10px;min-height:48px}}
 .bmchips{margin:0 0 18px;flex-wrap:wrap}
 .bmimp{display:inline-flex;align-items:center;margin-top:14px;cursor:pointer}
+.bmv{margin-top:10px;font:inherit;font-size:12.5px;font-weight:600;color:var(--blue);background:rgba(0,0,0,.3);border:1px solid rgba(93,177,209,.45);border-radius:10px;padding:8px 10px;min-height:40px;width:100%;cursor:pointer}
+.bmv:hover{border-color:var(--blue)}
+.bmv:disabled{opacity:.5;cursor:default}
+.sec.ed .bmv{display:none}
+.bmc[draggable=true]{cursor:grab}
+.bmc.dragging{opacity:.45}
+.side a.drop{outline:2px dashed var(--blue);outline-offset:-2px;border-radius:10px}
+.side a.drop.over{background:rgba(93,177,209,.18)}
+#iMove{margin-top:14px;width:100%}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:#141418;border:1px solid rgba(93,177,209,.5);color:var(--fg);border-radius:12px;padding:12px 18px;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .bnote{font-size:11.5px;color:var(--mustard);margin-top:6px;line-height:1.35}
 .bsel{display:none;margin-top:10px;font:inherit;font-size:13px;color:var(--fg);background:#141418;border:1px solid var(--line);border-radius:10px;padding:8px;min-height:40px;width:100%}
 .sec.ed .bsel{display:block}
@@ -595,6 +605,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
           <div class="meta" id="iMeta"></div>
           <div class="showcase"><div class="halo"></div><div class="floor"></div><img id="iImg" alt=""></div>
           <div class="bigstat"><div><div class="num" id="iNum"></div><div class="lbl" id="iLbl"></div></div></div>
+          <button class="dbtn pri own" id="iMove" type="button" hidden>Move to New adds</button>
         </div>
         <div class="sites" id="iSites"></div>
       </div>
@@ -1396,6 +1407,14 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     BMC.forEach(([k, n]) => { const o = el('option', null, n); o.value = k; if (k === b.cat) o.selected = true; sel.append(o); });
     sel.addEventListener('change', () => { b.cat = sel.value; saveBM(); renderBookmarks(); });
     c.append(sel);
+    const mv = el('button', 'bmv', 'Move to New adds'); mv.type = 'button'; mv.setAttribute('aria-label', 'Move ' + b.name + ' to New adds');
+    mv.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); mv.disabled = true; bmToNA(b.id).then((ok) => { if (!ok) mv.disabled = false; }); });
+    c.append(mv);
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+      c.draggable = true;
+      c.addEventListener('dragstart', (e) => { if (c.closest('.sec.ed')) { e.preventDefault(); return; } e.dataTransfer.setData('text/x-bm', b.id); e.dataTransfer.effectAllowed = 'move'; c.classList.add('dragging'); naDropOn(true); });
+      c.addEventListener('dragend', () => { c.classList.remove('dragging'); naDropOn(false); });
+    }
     const xb = el('button', 'ob x'); xb.type = 'button'; xb.innerHTML = SV('<path d="M6 6l12 12M18 6 6 18"/>'); xb.setAttribute('aria-label', 'Remove ' + b.name);
     xb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); $('dlgL').hidden = true; openDlg('Remove this bookmark', 'Are you sure you want to remove ' + b.name + ' from your Bookmarks?', [['No', '', closeDlg], ['Yes, remove', 'red', () => { BM = BM.filter((x) => x.id !== b.id); saveBM(); closeDlg(); renderBookmarks(); renderOverview(); }]]); });
     c.append(xb);
@@ -1445,6 +1464,35 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   async function delNA(id) {
     try { const tok = await fbUser.getIdToken(); const r = await fetch(FSU + '/newadds/' + encodeURIComponent(id), {method: 'DELETE', headers: {Authorization: 'Bearer ' + tok}}); setSync(r.ok ? 'Saved on every device' : 'Could not save. This Google account is not allowed to edit'); return r.ok; } catch (e) { setSync('Could not save. Check your connection'); return false; }
   }
+  /* Move a bookmark into New adds. It leaves Bookmarks and waits there for Claude to price it, sort it and publish it. */
+  function toast(m) { let t = $('toast'); if (!t) { t = el('div', 'toast'); t.id = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2600); }
+  async function bmToNA(bid) {
+    const b = BM.find((x) => x.id === bid); if (!b) return false;
+    if (!fbUser) { toast('Sign in first'); return false; }
+    const real = CATN[b.cat] ? b.cat : '';
+    const doc = {cat: real, catName: real ? CATN[real] : 'Needs a category', name: b.name, price: +b.price || 0, site: b.site || '', url: b.url || '', img: b.img || '', at: Math.floor(Date.now() / 1000), from: 'bookmarks', bmCat: b.cat};
+    if (b.note) doc.note = b.note;
+    if (Array.isArray(b.links) && b.links.length) doc.links = b.links;
+    const id = 'n-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    setSync('Saving');
+    try {
+      const tok = await fbUser.getIdToken();
+      const r = await fetch(FSU + '/newadds/' + id + '?updateMask.fieldPaths=json&updateMask.fieldPaths=cat&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(doc)}, cat: {stringValue: real || 'unsorted'}, at: {timestampValue: new Date().toISOString()}}})});
+      if (!r.ok) throw 0;
+    } catch (e) { setSync('Could not save. Check your connection'); toast('Could not move it. Try again'); return false; }
+    if (naLoaded) NA.unshift({...doc, id});
+    BM = BM.filter((x) => x.id !== bid); await saveBM();
+    renderBookmarks(); renderNewAdds(); renderOverview();
+    toast(b.name + ' moved to New adds');
+    return true;
+  }
+  function naDropOn(on) { document.querySelectorAll('.side a[data-p="newadds"]').forEach((a) => { a.classList.toggle('drop', on); if (!on) a.classList.remove('over'); }); }
+  document.querySelectorAll('.side a[data-p="newadds"]').forEach((a) => {
+    a.addEventListener('dragover', (e) => { if (![...e.dataTransfer.types].includes('text/x-bm')) return; e.preventDefault(); e.dataTransfer.dropEffect = 'move'; a.classList.add('over'); });
+    a.addEventListener('dragleave', () => a.classList.remove('over'));
+    a.addEventListener('drop', (e) => { const id = e.dataTransfer.getData('text/x-bm'); if (!id) return; e.preventDefault(); naDropOn(false); bmToNA(id); });
+  });
+  $('iMove').addEventListener('click', async () => { const id = $('iMove').dataset.id; $('iMove').disabled = true; const ok = await bmToNA(id); $('iMove').disabled = false; if (ok) location.hash = '#/bookmarks'; });
   function openAddItem() {
     if (!fbUser) { setSync('Sign in first to add items'); return; }
     openDlg('Add item', 'Paste a link, or just type the name. For a fragrance, type the name and tap Find on Fragrantica, then add it from that page with the Chrome extension. Claude checks every add before it goes on the site.', [['Cancel', '', closeDlg], ['Add', 'pri', saveAddItem]]);
@@ -1522,11 +1570,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const host = $('iSites'); host.replaceChildren();
     const x = itemFind(id);
     if (!x) {
-      ['iCat', 'iName', 'iMeta', 'iNum', 'iLbl'].forEach((k) => { $(k).textContent = ''; }); $('iImg').hidden = true;
+      ['iCat', 'iName', 'iMeta', 'iNum', 'iLbl'].forEach((k) => { $(k).textContent = ''; }); $('iImg').hidden = true; $('iMove').hidden = true;
       $('iName').textContent = id.startsWith('t') || id.startsWith('c') ? (fbUser ? (bmLoaded ? 'This bookmark is gone' : 'Loading') : 'Sign in to see this bookmark') : 'Not found';
       return;
     }
     ITEMFROM = x.from;
+    $('iMove').hidden = x.from !== 'bookmarks'; $('iMove').dataset.id = id;
     const list = x.from === 'bookmarks' ? BM.filter((b) => bmFilter === 'all' || b.cat === bmFilter).map((b) => b.id) : catList(x.from).map((c) => c.id);
     let i = list.indexOf(id); if (i < 0) { list.push(id); i = list.length - 1; }
     $('iBack').href = '#/' + x.from; $('iBack').textContent = '← ' + (x.from === 'bookmarks' ? 'Bookmarks' : x.catName);
