@@ -74,6 +74,9 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 6. Price checking for every category wherever cheaper ways exist (for example https://www.thriftbooks.com/ for books, used is fine for older novels, not for design books).
 - Bookmarks is for things Paul might want someday. Owner only. One button moves an item from Bookmarks into a real category.
 
+## Parked ideas (Paul said not now, Dec 12 2026)
+- An owner Add a fragrance box (paste a Fragrantica link) and Check buttons (everything, one category, one item) with a queue. Paul will just ask Claude in chat to add or check things. Revisit only if a better way to run checks without his Mac shows up (a GitHub Actions price robot that rechecks known links was discussed, not built).
+
 ## Still open (ask Paul)
 - Does the I bought this button and 30 day surprise reveal apply to non-fragrance items?
 - Which sub-pages do Tech, Books, Clothes and Home Things get?
