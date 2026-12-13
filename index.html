@@ -233,6 +233,15 @@ body.visitor .own,body.visitor .cog,body.visitor #secStats{display:none!importan
 #dlgF textarea{width:100%;min-height:90px;font:inherit;font-size:14px;color:var(--fg);background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:8px;padding:10px}
 @media(max-width:900px){.pfgrid{columns:1}}
 @media(max-width:600px){.pfr{grid-template-columns:1fr;gap:6px}}
+.sfoot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding:12px 18px;border-radius:16px}
+.sfl{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sfoot .mono{color:#a9d6e7}
+.sft{font-size:13px;color:#cfe6ee}
+.sfn{display:flex;gap:6px;flex-wrap:wrap}
+.sfn a{font-size:12.5px;color:#fff;text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid transparent}
+.sfn a::after{content:' ↗';color:#a9d6e7}
+.sfn a:hover{border-color:rgba(169,214,231,.4)}
+@media(max-width:600px){.sfoot{padding:12px 14px}.sfn a{padding:6px 8px 6px 0}}
 .soon{padding:28px;max-width:640px}
 .soon p{margin:8px 0 0;color:var(--muted)}
 
@@ -714,6 +723,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         <thead><tr><th class="num" data-t="retail" data-k="rank" data-type="rank">#</th><th data-t="retail" data-k="name" data-type="text">Site</th><th data-t="retail" data-k="type" data-type="text">Type</th><th data-t="retail" data-k="note" data-type="text">Notes</th></tr></thead>
         <tbody id="retailrows"></tbody></table></div></div>
     </section>
+    <footer class="sfoot lit"><div class="sfl"><span class="mono">Thank you</span><span class="sft">Thanks for stopping by. It means a lot.</span></div><nav class="sfn" aria-label="Paul elsewhere"><a href="https://www.bohnodesign.com/" target="_blank" rel="noopener">bohnodesign.com</a><a href="https://hipsvids.tumblr.com/" target="_blank" rel="noopener">HIPS Vids</a><a href="https://www.tiktok.com/@bohnocreates" target="_blank" rel="noopener">TikTok</a></nav></footer>
   </main>
 </div>
 <script>
@@ -1362,6 +1372,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     return all.sort((a, b) => { const ia = ord.indexOf(a.id), ib = ord.indexOf(b.id); return (ia < 0 ? 1e6 : ia) - (ib < 0 ? 1e6 : ib); });
   }
   function stars() {
+    if (!P.length) return (OV.stars || []).slice();
     if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(CATS.slice(1).map((c) => c.k).map((c) => (catList(c)[0] || {}).id).filter(Boolean)); }
     const ids = items().map((x) => x.id); OV.stars = OV.stars.filter((i) => ids.includes(i)); return OV.stars;
   }
@@ -1758,6 +1769,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
   function rerender() { applyOrder(); renderNewAdds(); renderOverview(); renderGrid(); renderDeals(); renderRows(); renderOwned(); }
   function renderOverview() {
+    if (!P.length) return;
     applyOrder();
     renderCats();
     const ov = $('ov'); if (!ov) return; ov.replaceChildren();
@@ -1852,7 +1864,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (cl) applyCats(cl);
     if (ri && ri.length) { ITEMS = ri; ITEMSRC = 'firestore'; } else ITEMS = it || [];
     if (fbUser) seedItems(); P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
-    applyOrder(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
+    [applyOrder, renderSide, renderGrid, renderDeals, renderRows, renderSites, renderRetail, renderOwned, renderBought, renderOverview, route].forEach((f) => { try { f(); } catch (e) { console.error('render failed', f.name, e); } });
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch((e) => { console.error('load failed', e); $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
