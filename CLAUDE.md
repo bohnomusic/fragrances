@@ -113,6 +113,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Stores that answered (15). FragranceLord, Arvella Fragrance, Fragrance Nevaeh, Olfactory Factory LLC, AuraFragrance, Fragrance Flex, ZGO Perfumery, Beauty House, Aromatrail, Perfumania, ForeverLux, Fragrance Market, Parfums Raffy, Scents Angel, Beauty Encounter.
 - Stores that could not be checked this way (kept their last prices). Venba Fragrance (blocks the search with 403, do not get around it), eDiscountPerfumes, Gift Express, The Perfume Spot, BeautyLiv (not Shopify search), plus FragranceNet, FragranceX, MaxAroma, Jomashop, Perfume.com.
 - A listing at a checked store that the search did not find again is kept as Not confirmed (or stays Sold out if it already was).
+- Owned bottles have their own pages at #/o/<fid> (renderOwnedDetail, Dec 13 2026). Same layout as a wantlist fragrance but no retail box and no gift box, back link goes to Already own, the big number is the lowest in-stock price to buy again. Already own cards open these pages and show Buy again from $X. Bottles Paul moved over with I own this still open #/f/<id>.
 - Owned bottles get price checks too. data/owned.json entries carry buy {size, checked, listings} (the most common full bottle size across stores, prefer 100 ml).
 
 ### Before every push
