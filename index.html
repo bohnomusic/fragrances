@@ -474,10 +474,6 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         <a href="#/owned" data-p="owned">Already own<span class="cnt" id="cOwned"></span></a>
         </div>
       </div>
-      <a href="#/tech" data-p="tech"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>Tech</a>
-      <a href="#/books" data-p="books"><svg viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></svg>Books</a>
-      <a href="#/clothes" data-p="clothes"><svg viewBox="0 0 24 24"><path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/></svg>Clothes</a>
-      <a href="#/home" data-p="home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/></svg>Home Things</a>
       <a href="#/bookmarks" data-p="bookmarks" class="own"><svg viewBox="0 0 24 24"><path d="M7 4h10v17l-5-4-5 4z"/></svg>Bookmarks<span class="tag">Only you</span></a>
     </nav>
     <div class="navk mono">Fragrances at a glance</div>
@@ -504,10 +500,6 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
     <div class="dlg" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox glass"><h3 id="dlgT"></h3><p id="dlgP"></p><ul class="swap" id="dlgL" hidden></ul><div class="btns" id="dlgB"></div></div></div>
     <section class="page" id="p-fragrances" hidden><div class="phead"><div><h1>Fragrances</h1><p>Paul's fragrance wantlist at a glance. Discount sites are the way to go, so the best deals are right here.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-tech" hidden><div class="phead"><div><h1>Tech</h1><p>Tech and music gear Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-books" hidden><div class="phead"><div><h1>Books</h1><p>Books Paul wants. Tap one to see where to buy it. Used copies are fine for older novels.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-clothes" hidden><div class="phead"><div><h1>Clothes</h1><p>Clothes Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
-    <section class="page" id="p-home" hidden><div class="phead"><div><h1>Home Things</h1><p>Things for the home Paul wants. Tap one to see where to buy it.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-bookmarks" hidden><div class="phead"><div><h1>Bookmarks</h1><p>Things you might want someday, newest first. Saved from Chrome and TikTok. Only you see this page.</p></div></div><div class="glass soon"><b>Preview</b><p>This page gets built in a later step.</p></div></section>
     <section class="page" id="p-wantlist">
       <div class="phead">
@@ -959,7 +951,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const h = location.hash.replace(/^#\/?/, '') || 'overview';
     const [path, query] = h.split('?'), parts = path.split('/');
     const page = parts[0] === 'f' ? 'detail' : parts[0] === 'i' ? 'item' : parts[0];
-    const pg = ['overview', 'fragrances', 'tech', 'books', 'clothes', 'home', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
+    const pg = ['overview', 'fragrances', ...CATS.filter((c) => c.k !== 'fragrances').map((c) => c.k), 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(page) ? page : 'overview';
     const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? 'wantlist' : pg === 'item' ? itemBack() : pg)));
@@ -1022,13 +1014,52 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 
   const get = (u) => fetch(u, {cache: 'no-cache'}).then((r) => r.json());
   /* ===== Overview preview ===== */
-  const CATS = [{k: 'fragrances', n: 'Fragrances'}, {k: 'tech', n: 'Tech'}, {k: 'books', n: 'Books'}, {k: 'clothes', n: 'Clothes'}, {k: 'home', n: 'Home Things'}];
-  const CICON = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
+  const CICON0 = {tech: '<rect x="3" y="5" width="18" height="12" rx="1.5"/><path d="M8 21h8M12 17v4"/>', books: '<path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/>', clothes: '<path d="M9 4 4 7l2 4 2-1v10h8V10l2 1 2-4-5-3a3 3 0 0 1-6 0z"/>', home: '<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/>'};
+  /* ===== Categories. The list lives in Firestore doc site/cats (field json, an array of {key, name, desc, bm}). bm true means the category is only used in Bookmarks. Anyone can read it, only Paul can write it. The defaults below are used until it loads or if it is missing. ===== */
+  const CATDEF = [
+    {key: 'tech', name: 'Tech', desc: 'Tech and music gear Paul wants. Tap one to see where to buy it.'},
+    {key: 'books', name: 'Books', one: 'Book', desc: 'Books Paul wants. Tap one to see where to buy it. Used copies are fine for older novels.'},
+    {key: 'clothes', name: 'Clothes', desc: 'Clothes Paul wants. Tap one to see where to buy it.'},
+    {key: 'home', name: 'Home Things', desc: 'Things for the home Paul wants. Tap one to see where to buy it.'},
+    {key: 'edc', name: 'EDC', bm: true}, {key: 'guns', name: 'Guns', bm: true}, {key: 'misc', name: 'Misc', bm: true}
+  ];
+  const CATRES = ['overview', 'fragrances', 'bookmarks', 'item', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought', 'f', 'i', 'newadds'];
+  const TAGICON = '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>';
+  let CATL = [], CATS = [], CATN = {}, BMC = [], BMN = {}, CICON = {};
+  function cleanCats(a) {
+    const seen = new Set(), out = [];
+    (Array.isArray(a) ? a : []).forEach((c) => { if (!c || typeof c.key !== 'string' || typeof c.name !== 'string') return; const k = c.key.toLowerCase(); if (!/^[a-z0-9-]{1,30}$/.test(k) || CATRES.includes(k) || seen.has(k)) return; seen.add(k); out.push({key: k, name: c.name.slice(0, 40), one: typeof c.one === 'string' ? c.one.slice(0, 40) : '', desc: typeof c.desc === 'string' ? c.desc.slice(0, 200) : '', bm: !!c.bm}); });
+    return out.length ? out : CATDEF;
+  }
+  function applyCats(list) {
+    CATL = cleanCats(list);
+    const main = CATL.filter((c) => !c.bm);
+    CATS = [{k: 'fragrances', n: 'Fragrances'}].concat(main.map((c) => ({k: c.key, n: c.name})));
+    CATN = Object.fromEntries(main.map((c) => [c.key, c.one || c.name]));
+    BMC = CATL.map((c) => [c.key, c.name]); BMN = Object.fromEntries(BMC);
+    CICON = Object.fromEntries(CATL.map((c) => [c.key, CICON0[c.key] || TAGICON]));
+    const nav = $('nav'), bmA = nav.querySelector('a[data-p="bookmarks"]');
+    nav.querySelectorAll('a.catl').forEach((a) => a.remove());
+    main.forEach((c) => { const a = el('a', 'catl'); a.href = '#/' + c.key; a.dataset.p = c.key; a.innerHTML = SV(CICON[c.key]); a.append(document.createTextNode(c.name)); nav.insertBefore(a, bmA); });
+    const before = $('p-bookmarks');
+    document.querySelectorAll('section.page.catp').forEach((sec) => { if (!main.some((c) => 'p-' + c.key === sec.id)) sec.remove(); });
+    main.forEach((c) => {
+      let sec = $('p-' + c.key);
+      if (!sec) { sec = el('section', 'page catp'); sec.id = 'p-' + c.key; sec.hidden = true; before.parentNode.insertBefore(sec, before); }
+      let ph = sec.querySelector('.phead'); if (!ph) { ph = el('div', 'phead'); ph.append(el('div')); sec.prepend(ph); }
+      ph.firstChild.replaceChildren(el('h1', null, c.name), el('p', null, c.desc || c.name + ' Paul wants. Tap one to see where to buy it.'));
+    });
+  }
+  const CATDOC = FSU + '/site/cats';
+  async function loadCats() {
+    try { const r = await fetch(CATDOC, {cache: 'no-store'}); if (!r.ok) return null; const j = await r.json(); const v = j.fields && j.fields.json && j.fields.json.stringValue; return v ? JSON.parse(v) : null; } catch (e) { return null; }
+  }
+  async function saveCats() {
+    if (!fbUser) return false;
+    try { const tok = await fbUser.getIdToken(); const r = await fetch(CATDOC + '?updateMask.fieldPaths=json&updateMask.fieldPaths=at', {method: 'PATCH', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + tok}, body: JSON.stringify({fields: {json: {stringValue: JSON.stringify(CATL)}, at: {timestampValue: new Date().toISOString()}}})}); return r.ok; } catch (e) { return false; }
+  }
   let ITEMS = [];
-  const CATN = {tech: 'Tech', books: 'Book', clothes: 'Clothes', home: 'Home Things'};
   let BM = [], bmLoaded = false, bmFilter = 'all', bmQ = '';
-  const BMC = [['tech', 'Tech'], ['books', 'Books'], ['clothes', 'Clothes'], ['home', 'Home Things'], ['edc', 'EDC'], ['guns', 'Guns'], ['misc', 'Misc']];
-  const BMN = Object.fromEntries(BMC);
   const ago = (t) => { const d = Math.floor((Date.now() / 1000 - t) / 86400); return d < 1 ? 'Today' : d < 2 ? 'Yesterday' : d < 30 ? d + ' days ago' : d < 365 ? Math.floor(d / 30) + ' months ago' : Math.floor(d / 365) + (d < 730 ? ' year ago' : ' years ago'); };
   const PV = 'pfw-ov';
   let OV = (() => { try { return JSON.parse(localStorage.getItem(PV)) || {}; } catch (e) { return {}; } })();
@@ -1098,11 +1129,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     return all.sort((a, b) => { const ia = ord.indexOf(a.id), ib = ord.indexOf(b.id); return (ia < 0 ? 1e6 : ia) - (ib < 0 ? 1e6 : ib); });
   }
   function stars() {
-    if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(['tech', 'books', 'clothes', 'home'].map((c) => (catList(c)[0] || {}).id).filter(Boolean)); }
+    if (!OV.stars) { const f = items().filter((x) => x.cat === 'fragrances').slice(0, 4).map((x) => x.id); OV.stars = f.concat(CATS.slice(1).map((c) => c.k).map((c) => (catList(c)[0] || {}).id).filter(Boolean)); }
     const ids = items().map((x) => x.id); OV.stars = OV.stars.filter((i) => ids.includes(i)); return OV.stars;
   }
   const byId = (id) => items().find((x) => x.id === id);
   const SV = (d) => '<svg viewBox="0 0 24 24">' + d + '</svg>';
+  applyCats(CATDEF);
   const COG = SV('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>');
   const STAR = '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>';
   function card(x, opts) {
@@ -1110,7 +1142,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     c.href = x.fid ? '#/f/' + x.fid : '#/i/' + encodeURIComponent(x.id);
     const stg = el('div', 'stg'); if (x.img) stg.append(img(x.img, null, x.name)); else stg.innerHTML = SV(CICON[x.cat] || ''); c.append(stg);
     if (opts.rank) c.append(el('span', 'rk', '#' + opts.rank));
-    else if (opts.cat) c.append(el('span', 'pill ok cat', CATS.find((k) => k.k === x.cat).n));
+    else if (opts.cat) c.append(el('span', 'pill ok cat', (CATS.find((k) => k.k === x.cat) || {n: ''}).n));
     c.append(el('div', 'house', x.sub), el('div', 'fname', x.name));
     const m = el('div', 'meta'); m.append(el('span', 'pblue', x.price ? money(x.price) : '')); m.append(el('span', 'at', x.site || '')); c.append(m);
     const on = stars().includes(x.id);
@@ -1131,7 +1163,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function seeAllTile(href, n) { const a = el('a', 'seeall glass hov'); a.href = href; a.append(el('b', null, 'See all'), el('span', null, n + ' items')); return a; }
   function renderCats() {
     renderBookmarks();
-    ['tech', 'books', 'clothes', 'home'].forEach((k) => {
+    CATS.slice(1).map((c) => c.k).forEach((k) => {
       const sec = $('p-' + k); if (!sec) return;
       const old = sec.querySelector('.soon'); if (old) old.remove();
       let host = sec.querySelector('.chost'); if (!host) { host = el('div', 'chost'); sec.append(host); }
@@ -1377,7 +1409,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   $('ogrid').dataset.list = 'owned';
   $('grid').dataset.list = 'fragrances'; sortable($('grid')); sortable($('ogrid'));
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => [])]).then(([p, s, rr, oo, bb, it]) => {
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => []), loadCats()]).then(([p, s, rr, oo, bb, it, cl]) => {
+    if (cl) applyCats(cl);
     ITEMS = it || []; P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
     applyOrder(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });

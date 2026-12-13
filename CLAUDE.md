@@ -65,6 +65,45 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Reveal after 30 days. Visitors see marked items greyed with a green BOUGHT pill at the bottom of the wantlist, removed from deals, details, chart and counts. After 30 days they move to Bought for me with the giver's name.
 - Honor system. Paul won't peek in Firebase.
 
+## Checklists (keep these current, Claude follows them every time)
+
+### Build progress, Chrome extension prep (Dec 12 2026)
+- [x] 1. Custom categories. index.html reads Firestore doc site/cats (field json, an array of {key, name, one, desc, bm}). bm true means Bookmarks only (EDC, Guns, Misc). Defaults live in CATDEF in index.html and are used until site/cats exists. The sidebar links, category pages (section.page.catp), Overview rows, Your stats and Bookmarks chips are all built from it. saveCats() writes it (Paul signed in). Live Dec 12 2026.
+- [ ] 2. Move published non-fragrance items into the Firestore items collection (data/items.json stays the seed).
+- [ ] 3. Private New adds section (Firestore, Paul-only read and write, needs a new rule Paul pastes in the Firebase console).
+- [ ] 4. The Chrome extension.
+- [ ] 5. Walk Paul through loading it unpacked, one step at a time.
+
+### Fragrance detail page, notes and info (approved Dec 12 2026, build AFTER the Chrome extension, Paul's call)
+- Fragrantica link on every fragrance. https://www.fragrantica.com/perfume/x/x-FID.html opens the right page for any FID, but store the real canonical address (read it from the page) as fragUrl.
+- Notes pyramid built in our own design, using Parfumo (https://www.parfumo.com/) for BOTH the notes and their pictures (Paul's pick Dec 12 2026, the pictures are small with no background so they look clean on our dark cards). Parfumo note names can differ from Fragrantica (Timur shows as Nepalese sichuan pepper), so never mix notes from one site with pictures from the other.
+- Parfumo note pictures are transparent PNGs at media.parfumo.com/notes_png/... with a hashed name, so read each address from the perfume page (img inside the pyramid, alt is the note name). Drop the ?width part and add ?width=96&aspect_ratio=1:1 for a sharp 48 pixel display.
+- Parfumo perfume pages look like https://www.parfumo.com/Perfumes/Creed/wild-vetiver. Find each by searching Parfumo, then confirm the house, name and concentration match before using it. Store it as parfumoUrl. Parfumo opens fine in the built-in browser (no verify check).
+- Description. Fragrantica's description text is their writing and Parfumo's is only a one line label, so the site copies neither. Claude writes each one in its own words from the notes and accords, about 4 sentences covering the opening, the heart, the dry down and when to wear it. No em dashes, colons or semicolons. Paul approved this sample for Wild Vetiver on Dec 12 2026. "Bright and green from the first spray. Bergamot and two kinds of pepper give it a cool, tingly start, then a soft rose with geranium and blackcurrant bud takes over. Vetiver sits underneath with cedar and amberwood, so it dries down clean and a little earthy instead of heavy. An easy daytime scent for spring and summer, polished enough for the office."
+- First build one sample fragrance page for Paul to see, then fill all 80.
+- Reading Fragrantica. The built-in browser gets a Cloudflare "Verify you are human" check that Claude must not click. WebFetch reads Fragrantica pages (canonical address, accords).
+- New fields planned for data/prices.json: fragUrl, parfumoUrl, notes {top, mid, base} each a list of {n name, img}, accords (names, strongest first), about (our description).
+
+### Adding a fragrance (order of operations)
+1. Find its Fragrantica FID and canonical address (fragUrl).
+2. Find its Parfumo page (parfumoUrl), pull the notes pyramid with each note picture address, read accords, and write the about text.
+3. Bottle picture https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.FID.webp.
+4. Discount prices with strict matching (brand, size within 8 percent, no clones, samples or used, testers only with cap), then stock.
+5. Retail price and link.
+6. Check every link opens. US sites only.
+7. Test locally, overlap check, push, check the live site.
+
+### Running a fragrance check
+1. Prices and stock for every fragrance (see Fragrance data notes).
+2. Fill any missing fragUrl, notes, accords or about.
+3. Update checked dates, test locally, push, check live.
+
+### Before every push
+- Local test with python3 -m http.server and Playwright, no page errors.
+- Overlap check on every page at 1440, 1100 and 390 widths, cog edit mode on and off. Nothing may overlap.
+- Screenshots to Paul for anything he will see.
+- Update this file, then the project doc and the Mac notes copy.
+
 ## Decided, not built yet (build in this order)
 1. DONE Dec 12 2026. Google sign-in for Paul only, with Firestore saving (see What is live now).
 2. Chrome extension (built from scratch, ours). NEXT TO BUILD. Spec agreed Dec 12 2026 from Paul's GiftHero extension screenshots. Popup from the toolbar icon. Header with the Bohno's Wantlist logo on the left and Paul's photo on the right. A "Save to" label, then one dropdown listing Tech, Books, Clothes, Home Things, Bookmarks and every custom category, plus "+ New category" (type a name, it is created). Above the dropdown a small preview card of what was grabbed (photo, name, price, store), editable name and price. One big Add button in Bohno blue. Our dark design system, clean lines, no decorative shapes. It reads name, photo, price and link from the page Paul is on (JSON-LD Product, og:title, og:image, og:price tags, then page title as fallback), signs in with Paul's Google account (chrome.identity or a Firebase popup) and writes straight to Firestore, into a PRIVATE "New adds" section (owner only, Paul-only read and write in Firestore, like Bookmarks). Decided Dec 12 2026 night. New adds show photo, name, price, store and the chosen category, but visitors never see them. There is NO Publish now button (Paul's call). Every new add MUST be checked by Claude first, and Claude publishes it (moves it into the public items collection in its category with Deals and Retail links) and removes it from New adds. Items picked for Bookmarks can go straight to Bookmarks since Bookmarks is already private. Paul loads it unpacked in Chrome. Before building, the site needs custom categories (a Firestore list of {key, name} that the sidebar, Overview rows, category pages and Bookmarks chips all read) and non-fragrance items stored in Firestore (items collection) instead of only data/items.json.
