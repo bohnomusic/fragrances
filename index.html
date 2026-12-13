@@ -811,7 +811,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href^="#/f/"], a[href^="#/o/"]'); if (!a || a.closest('#p-detail')) return;
     const sec = a.closest('.sec'), pgEl = a.closest('section.page');
-    FROMLIST = (sec && sec.dataset.k === 'fh-deals') || (pgEl && pgEl.id === 'p-deals') ? 'deals' : 'want';
+    FROMLIST = (sec && sec.dataset.k === 'fh-deals') || (pgEl && pgEl.id === 'p-deals') ? 'deals' : sec && sec.dataset.k === 'fh-cheap' ? 'cheap' : 'want';
   }, true);
   function setBack(def, defName) {
     const ok = FROM.pg && FROMNAME[FROM.pg];
@@ -819,6 +819,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
   function renderDetail(id) {
     let order = listP().sort(byWant);
+    if (FROMLIST === 'cheap') { const C = live().filter((r) => kind(r) === 'disc' && +r.price > 0).sort((a, b) => a.price - b.price).slice(0, 10); if (C.some((x) => x.id === id)) order = C; }
     if (FROMLIST === 'deals') { const D = dealList().map((d) => P.find((x) => x.id === d.id)).filter(Boolean); if (D.some((x) => x.id === id)) order = D; } let i = order.findIndex((r) => r.id === id); if (i < 0) { const g = P.find((x) => x.id === id); if (g) { order.push(g); i = order.length - 1; } } const r = order[i];
     if (!r) { location.hash = '#/wantlist'; return; }
     const k = kind(r), inStock = k === 'disc' || k === 'full';
@@ -1136,6 +1137,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? (parts[0] === 'o' ? 'owned' : 'wantlist') : pg === 'item' ? itemBack() : pg)));
     if (pg !== 'detail' && pg !== 'item') FROM = {pg, hash: location.hash || '#/overview'};
+    if (pg === 'wantlist' && query) { const so = new URLSearchParams(query).get('sort'); if (so && $('sort').querySelector('option[value="' + so + '"]')) { st.sort = so; $('sort').value = so; renderGrid(); } }
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
     if (pg === 'item') renderItem(decodeURIComponent(parts[1] || ''));
     if (pg === 'detail') { if (parts[0] === 'o') renderOwnedDetail(decodeURIComponent(parts[1] || '')); else renderDetail(decodeURIComponent(parts[1] || '')); } else if (pg !== 'item') document.title = 'Bohno\'s Wantlist';
@@ -1375,7 +1377,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (cog) { const b = el('button', 'cog'); b.type = 'button'; b.innerHTML = COG; b.setAttribute('aria-label', 'Edit ' + title); b.setAttribute('aria-pressed', !!ED[key]); b.title = ED[key] ? 'Done editing' : 'Edit'; b.addEventListener('click', () => { ED[key] = !ED[key]; rerender(); }); h.append(b); }
     s.append(h); if (hint) s.append(el('p', 'edhint', hint)); s.append(body); return s;
   }
-  function seeAllTile(href, n) { const a = el('a', 'seeall glass hov'); a.href = href; a.append(el('b', null, 'See all'), el('span', null, n + ' items')); return a; }
+  function seeAllTile(href, n, sub) { const a = el('a', 'seeall glass hov'); a.href = href; a.append(el('b', null, 'See all'), el('span', null, sub || n + ' items')); return a; }
   function renderCats() {
     renderBookmarks();
     CATS.slice(1).map((c) => c.k).forEach((k) => {
@@ -1404,12 +1406,16 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     let dn = 0; deals.slice(0, 10).forEach((r) => { const x = byFid[r.id]; if (x) drow.append(card({...x, price: +r.price}, {rank: ++dn, deal: {save: saving(r), retail: +r.retail, pct: Math.round(saving(r) / r.retail * 100)}})); });
     drow.append(seeAllTile('#/deals', Math.min(20, deals.length)));
     host.append(section('fh-deals', 'Best deals', null, '#/deals', drow, true, 'Star up to 8 top picks.'));
+    const cheap = disc.filter((r) => +r.price > 0).sort((a, b) => a.price - b.price), crow = el('div', 'orow ten');
+    let cn = 0; cheap.slice(0, 10).forEach((r) => { const x = byFid[r.id]; if (x) crow.append(card({...x, price: +r.price}, {rank: ++cn})); });
+    crow.append(seeAllTile('#/wantlist?sort=low', 0, 'Cheapest first'));
+    host.append(section('fh-cheap', 'Cheapies', null, '#/wantlist?sort=low', crow, true, 'Star up to 8 top picks.'));
     const ex = el('div', 'explore');
     [['Details', 'Every fragrance with its best price in one table', '#/details', '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/>'], ['Discount vs retail', 'How much each one saves off full price', '#/compare', '<path d="M5 20V10M12 20V4M19 20v-7"/>'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites', '<path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.3"/>'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail', '<path d="M4 9h16l-1.5-5h-13z"/><path d="M5 9v11h14V9M10 20v-6h4v6"/>'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought', '<rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11M12 9c-2-4-6-4-6-1.5S12 9 12 9zM12 9c2-4 6-4 6-1.5S12 9 12 9z"/>'], ['Already own', 'Bottles Paul has, so skip these', '#/owned', '<path d="M9 3h6v3H9z"/><rect x="6" y="6" width="12" height="15" rx="3"/><path d="m9.5 13.5 2 2 3.5-4"/>']].forEach(([t, d, h, ic], n) => { const a = el('a', 'xt glass hov ' + ['c-blue', 'c-green', 'c-mustard', 'c-orange', 'c-blue', 'c-green'][n]); a.href = h; const i = el('span', 'xi'); i.innerHTML = SV(ic); const tb = el('span', 'xb'); tb.append(el('b', null, t), el('span', null, d)); a.append(i, tb); ex.append(a); });
     host.append(section('fh-more', 'More fragrance pages', null, null, ex, false));
   }
   /* Rank tab (Paul picked Dec 13 2026). The card corner stays visible, darker, behind a cut out tab with curved joins and a thin cut edge. */
-  const RKTAB = '<svg viewBox="0 0 50 44" aria-hidden="true"><path d="M0 0 L48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42 Z" fill="#121215"/><path d="M0.5 44 V14 A13.5 13.5 0 0 1 14 0.5 H50" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="1"/><path d="M48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/></svg>';
+  const RKTAB = '<svg viewBox="0 0 50 44" aria-hidden="true"><defs><linearGradient id="rkgo" gradientUnits="userSpaceOnUse" x1="0" y1="44" x2="50" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".4" stop-color="#fff" stop-opacity=".08"/><stop offset=".85" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="rkge" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="0" y2="42"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff" stop-opacity=".12"/><stop offset=".75" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path d="M0 0 L48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42 Z" fill="#121215"/><path d="M0.5 42 V14 A13.5 13.5 0 0 1 14 0.5 H48" fill="none" stroke="url(#rkgo)" stroke-width="1"/><path d="M48 0 A12 12 0 0 0 36 12 L36 18 A12 12 0 0 1 24 30 L12 30 A12 12 0 0 0 0 42" fill="none" stroke="url(#rkge)" stroke-width="1"/></svg>';
   const WANT0 = {};
   function applyOrder() {
     if (!P.length) return;
