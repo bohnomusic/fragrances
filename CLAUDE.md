@@ -39,7 +39,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - data/items.json holds non-fragrance items (id, cat, name, price, site, link, img, added where lower is newer). Imported Dec 12 2026 from GiftHero. 47 books (Paul asked Claude to cut 153 down to the best 1 or 2 per topic), 2 Tech (Retroid Pocket 5, Orbitkey tech pouch on the US orbitkey.com), 3 Home Things (LTT screwdriver, sling puck game, TOTO Washlet C5). Images hotlink GiftHero's Cloudinary. Links have affiliate tags stripped. Clothes is empty.
 - Category pages #/tech #/books #/clothes #/home show an All items section with an owner cog (star, ×, drag, same order as the Overview row). Cards open the store link.
 - #/fragrances is the Fragrances home. Stat tiles (Wantlist, In stock, Best deals, Biggest saving), Most wanted (5 plus See all, cog), Best deals (5 plus See all, cog for stars), More fragrance pages link tiles. #/bookmarks is still a placeholder and the Bookmarks stats are samples.
-- The Fragrances Wantlist page has an owner cog next to its search box. In edit mode each card shows a star (stock pill hidden while editing). No drag there since its order comes from the Sort menu.
+- The Fragrances Wantlist page has an owner cog next to its search box. Edit mode resets search, budget and filters, sets Sort to Most wanted, shows a star on each card (stock pill hidden) and lets Paul drag cards. The drag order saves to OV.order.fragrances, and applyOrder() rewrites each fragrance's want rank from it (original ranks kept in WANT0), so #1 to #80, the detail pages, the Overview Fragrances row and Most wanted on the Fragrances home all follow Paul's order.
 - Section headers read Title, count, See all, then the cog at the far right (Paul's request).
 - Overview rows show 5 items plus a narrower See all tile (no sideways scrolling). On phones 4 items in 2 columns and a full-width See all bar. Edit mode shows every item in a wrapping grid. Recently added shows 5.
 - Giftster (Paul's Christmas 2026 list shared with Courtnee's family) stays OFF the site, except fragrances. Never try to see what has been bought there (no spoilers). The list owner's view does not show purchases anyway.
@@ -70,7 +70,6 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 ## Still open (ask Paul)
 - Does the I bought this button and 30 day surprise reveal apply to non-fragrance items?
 - Which sub-pages do Tech, Books, Clothes and Home Things get?
-- Does dragging fragrances on Overview become the Most wanted order (the want field)?
 
 ## Fragrance data notes
 - prices.json fields: id, want, onlist, fragrance, house, size, site, price, retail, bottle, status, stock (ok, warn = not confirmed, bad), checked, link, note, fid, img (https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.FID.webp), options, retailSite, retailLink.

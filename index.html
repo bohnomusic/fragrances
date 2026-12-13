@@ -118,7 +118,11 @@ button{font:inherit;color:inherit}
 .card{position:relative}
 .card .ob.st{display:none;top:12px;right:12px;left:auto}
 .wled .card .ob.st{display:grid}
-.wled .card{cursor:default}
+.wled .card{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.wled .card img{pointer-events:none}
+.wled .card.drag{opacity:.55;box-shadow:var(--edge),0 0 0 1px var(--blue)}
+.wlhint{display:none;color:var(--blue);font-size:13px;margin:0 0 12px}
+.wled .wlhint{display:block}
 .cog.on{background:var(--bluegrad);color:#08161c;border-color:transparent}
 .phr{display:flex;gap:10px;align-items:center}
 .wled .card .top .pill{visibility:hidden}
@@ -495,6 +499,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
         </div>
         <button class="btn" id="reset" style="margin-left:auto">Reset</button>
       </div>
+      <p class="wlhint">Drag to set your Most wanted order. Tap a star to add it to your top picks.</p>
       <div class="grid" id="grid"></div>
     </section>
 
@@ -683,7 +688,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     rows.forEach((r) => {
       const k = kind(r), inStock = k === 'disc' || k === 'full';
       const tk = taken(r);
-      const c = el('a', 'card glass hov' + (tk ? ' taken' : '')); c.href = '#/f/' + r.id; c.dataset.id = 'f-' + r.id;
+      const c = el('a', 'card glass hov' + (tk ? ' taken' : '')); c.href = '#/f/' + r.id; c.dataset.id = 'f-' + r.id; c.draggable = false;
       if (OWNER && !tk) { const on = (OV.stars || []).includes('f-' + r.id), sb = el('button', 'ob st' + (on ? ' on' : '')); sb.type = 'button'; sb.innerHTML = '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>'; sb.setAttribute('aria-label', (on ? 'Unstar ' : 'Star ') + r.fragrance); sb.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); const x = byId('f-' + r.id); if (x) toggleStar(x); }); c.append(sb); c.addEventListener('click', (e) => { if ($('p-wantlist').classList.contains('wled')) e.preventDefault(); }); }
       const top = el('div', 'top'); top.append(el('span', 'rank', r.onlist ? '#' + r.want : ''), tk ? el('span', 'pill gift', 'Bought') : pill(k)); c.append(top);
       const stg = el('div', 'stage'); if (okUrl(r.img)) stg.append(img(r.img, null, r.fragrance)); c.append(stg);
@@ -1000,11 +1005,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     firebase.initializeApp(FBCFG);
     firebase.auth().onAuthStateChanged(async (u) => {
       fbUser = u || null; setSync('');
-      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} renderOverview(); } else pushOV(); }
+      if (fbUser) { const remote = await loadOVRemote(); if (remote) { OV = remote; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} rerender(); } else pushOV(); }
       renderAuth();
     });
   }
-  loadOVRemote().then((r) => { if (r) { OV = r; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (P.length) renderOverview(); } });
+  loadOVRemote().then((r) => { if (r) { OV = r; try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (P.length) rerender(); } });
   if (OWNER) initAuth().catch(() => setSync('Sign-in could not load. Refresh the page'));
   const ED = {};
   function items() {
@@ -1083,8 +1088,18 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     [['Details', 'Every fragrance with its best price in one table', '#/details'], ['Discount vs retail', 'How much each one saves off full price', '#/compare'], ['Discount sites', 'The trusted discount sites, ranked', '#/sites'], ['Retail sites', 'Full price, for when discounters sell out', '#/retail'], ['Bought for me', 'Gifts people already picked up for Paul', '#/bought'], ['Already own', 'Bottles Paul has, so skip these', '#/owned']].forEach(([t, d, h]) => { const a = el('a', 'xt glass hov'); a.href = h; a.append(el('b', null, t), el('span', null, d)); ex.append(a); });
     host.append(section('fh-more', 'More fragrance pages', null, null, ex, false));
   }
-  function rerender() { renderOverview(); renderGrid(); }
+  const WANT0 = {};
+  function applyOrder() {
+    if (!P.length) return;
+    P.forEach((r) => { if (!(r.id in WANT0)) WANT0[r.id] = r.want; });
+    const ord = ((OV.order || {}).fragrances || []).map((i) => i.replace(/^f-/, ''));
+    if (!ord.length) { P.forEach((r) => { r.want = WANT0[r.id]; }); return; }
+    const rest = P.filter((r) => !ord.includes(r.id)).sort((a, b) => (+WANT0[a.id] || 1e9) - (+WANT0[b.id] || 1e9));
+    let n = 1; ord.forEach((id) => { const r = P.find((x) => x.id === id); if (r) r.want = n++; }); rest.forEach((r) => { r.want = n++; });
+  }
+  function rerender() { applyOrder(); renderOverview(); renderGrid(); renderDeals(); renderRows(); }
   function renderOverview() {
+    applyOrder();
     renderCats();
     const ov = $('ov'); if (!ov) return; ov.replaceChildren();
     const S8 = stars();
@@ -1136,17 +1151,21 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   $('dlg').addEventListener('click', (e) => { if (e.target.id === 'dlg') closeDlg(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('dlg').hidden) closeDlg(); });
   function sortable(box) {
+    if (box._sortable) return; box._sortable = true;
+    const SEL = '.oc, .card';
     let drag = null, sx = 0, sy = 0, moved = false;
     box.addEventListener('dragstart', (e) => e.preventDefault());
     box.addEventListener('pointerdown', (e) => {
-      const c = e.target.closest('.oc'); if (!c || e.target.closest('.ob') || e.button > 0) return;
+      if (box.id === 'grid' && !$('p-wantlist').classList.contains('wled')) return;
+      const c = e.target.closest(SEL); if (!c || !box.contains(c) || e.target.closest('.ob') || e.button > 0) return;
+      if (box.id === 'grid') e.preventDefault();
       drag = c; sx = e.clientX; sy = e.clientY; moved = false; c.setPointerCapture(e.pointerId);
     });
     box.addEventListener('pointermove', (e) => {
       if (!drag) return;
       if (!moved && Math.hypot(e.clientX - sx, e.clientY - sy) < 6) return;
       moved = true; drag.classList.add('drag');
-      const over = document.elementFromPoint(e.clientX, e.clientY), t = over && over.closest('.oc');
+      const over = document.elementFromPoint(e.clientX, e.clientY), t = over && over.closest(SEL);
       if (!t || t === drag || t.parentNode !== box) return;
       const r = t.getBoundingClientRect(), after = (e.clientX - r.left) > r.width / 2;
       box.insertBefore(drag, after ? t.nextSibling : t);
@@ -1154,7 +1173,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const end = () => {
       if (!drag) return; drag.classList.remove('drag');
       if (moved) {
-        const ids = [...box.querySelectorAll('.oc')].map((c) => c.dataset.id), k = box.dataset.list;
+        const ids = [...box.querySelectorAll(SEL)].map((c) => c.dataset.id).filter(Boolean), k = box.dataset.list;
         if (k === 'stars') OV.stars = ids; else { OV.order = OV.order || {}; OV.order[k] = ids; }
         saveOV(); setTimeout(rerender, 0);
       }
@@ -1162,11 +1181,12 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     };
     box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end);
   }
-  $('wlCog').innerHTML = COG; $('wlCog').addEventListener('click', () => { const on = $('p-wantlist').classList.toggle('wled'); $('wlCog').setAttribute('aria-pressed', on); $('wlCog').classList.toggle('on', on); });
+  $('wlCog').innerHTML = COG; $('wlCog').addEventListener('click', () => { const on = $('p-wantlist').classList.toggle('wled'); $('wlCog').setAttribute('aria-pressed', on); $('wlCog').classList.toggle('on', on); if (on) { Object.assign(st, {q: '', min: 0, max: BUDGET_MAX, filter: 'all', sort: 'want'}); $('q').value = ''; $('min').value = 0; $('max').value = BUDGET_MAX; $('sort').value = 'want'; drawRange(); document.querySelectorAll('.fbar .chips:not(#cchips) .chip').forEach((o) => o.classList.toggle('on', o.dataset.f === 'all')); renderGrid(); } });
+  $('grid').dataset.list = 'fragrances'; sortable($('grid'));
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
   Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => [])]).then(([p, s, rr, oo, bb, it]) => {
     ITEMS = it || []; P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
-    renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
+    applyOrder(); renderSide(); renderGrid(); renderDeals(); renderRows(); renderSites(); renderRetail(); renderOwned(); renderBought(); renderOverview(); route();
     document.addEventListener('visibilitychange', async () => { if (document.visibilityState === 'visible') { await loadBought(); renderAll(); } });
   }).catch(() => { $('grid').append(el('p', 'empty', 'Prices failed to load. Refresh the page.')); });
 })();
