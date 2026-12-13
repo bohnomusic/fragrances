@@ -802,11 +802,24 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     });
   }
 
+  /* Where a detail page was opened from (Paul Dec 13 2026). The back link returns there and says its name, and Prev and Next follow that list. */
+  let FROM = {pg: 'wantlist', hash: '#/wantlist'}, FROMLIST = 'want';
+  const FROMNAME = {overview: 'Overview', fragrances: 'Fragrances', wantlist: 'Wantlist', deals: 'Best deals', details: 'Details', compare: 'Discount vs retail', sites: 'Discount sites', retail: 'Retail sites', bought: 'Bought for me', owned: 'Already own'};
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#/f/"], a[href^="#/o/"]'); if (!a || a.closest('#p-detail')) return;
+    const sec = a.closest('.sec'), pgEl = a.closest('section.page');
+    FROMLIST = (sec && sec.dataset.k === 'fh-deals') || (pgEl && pgEl.id === 'p-deals') ? 'deals' : 'want';
+  }, true);
+  function setBack(def, defName) {
+    const ok = FROM.pg && FROMNAME[FROM.pg];
+    $('dBack').href = ok ? FROM.hash : def; $('dBack').textContent = '← ' + (ok ? FROMNAME[FROM.pg] : defName);
+  }
   function renderDetail(id) {
-    const order = listP().sort(byWant); let i = order.findIndex((r) => r.id === id); if (i < 0) { const g = P.find((x) => x.id === id); if (g) { order.push(g); i = order.length - 1; } } const r = order[i];
+    let order = listP().sort(byWant);
+    if (FROMLIST === 'deals') { const D = dealList().map((d) => P.find((x) => x.id === d.id)).filter(Boolean); if (D.some((x) => x.id === id)) order = D; } let i = order.findIndex((r) => r.id === id); if (i < 0) { const g = P.find((x) => x.id === id); if (g) { order.push(g); i = order.length - 1; } } const r = order[i];
     if (!r) { location.hash = '#/wantlist'; return; }
     const k = kind(r), inStock = k === 'disc' || k === 'full';
-    $('dBack').href = '#/wantlist'; $('dBack').textContent = '← Wantlist'; $('dRet').closest('.retailbox').hidden = false;
+    setBack('#/wantlist', 'Wantlist'); $('dRet').closest('.retailbox').hidden = false;
     $('dHouse').textContent = r.house; $('dName').textContent = r.fragrance;
     $('dMeta').textContent = [r.onlist ? '#' + r.want + ' most wanted' : 'Extra pick', r.size].filter(Boolean).join(' · ');
     const im = $('dImg'); if (okUrl(r.img)) { im.src = r.img; im.alt = r.fragrance; im.hidden = false; } else im.hidden = true;
@@ -875,7 +888,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (i < 0) { location.hash = '#/owned'; return; }
     const o = L[i]; if (o.id) { location.hash = '#/f/' + o.id; return; }
     const buy = o.buy || {}, rows = (buy.listings || []).filter((x) => okUrl(x.link) && +x.price > 0).sort((a, b) => ({ok: 0, warn: 1, bad: 2})[a.stock] - ({ok: 0, warn: 1, bad: 2})[b.stock] || a.price - b.price);
-    $('dBack').href = '#/owned'; $('dBack').textContent = '← Already own';
+    setBack('#/owned', 'Already own');
     $('dHouse').textContent = o.house; $('dName').textContent = o.fragrance;
     $('dMeta').textContent = ['#' + (i + 1) + ' in Already own', buy.size].filter(Boolean).join(' · ');
     const im = $('dImg'); if (okUrl(o.img)) { im.src = o.img; im.alt = o.fragrance; im.hidden = false; } else im.hidden = true;
@@ -1119,6 +1132,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     const fp = ['fragrances', 'wantlist', 'detail', 'deals', 'details', 'compare', 'sites', 'retail', 'owned', 'bought'].includes(pg); if (fp) gOpen(true);
     document.querySelectorAll('.page').forEach((s) => { s.hidden = s.id !== 'p-' + pg; });
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.dataset.p === (pg === 'detail' ? (parts[0] === 'o' ? 'owned' : 'wantlist') : pg === 'item' ? itemBack() : pg)));
+    if (pg !== 'detail' && pg !== 'item') FROM = {pg, hash: location.hash || '#/overview'};
     if (pg === 'wantlist' && query) { const f = new URLSearchParams(query).get('show'); if (f) { st.filter = f; chips.forEach((c) => c.classList.toggle('on', c.dataset.f === f)); renderGrid(); } }
     if (pg === 'item') renderItem(decodeURIComponent(parts[1] || ''));
     if (pg === 'detail') { if (parts[0] === 'o') renderOwnedDetail(decodeURIComponent(parts[1] || '')); else renderDetail(decodeURIComponent(parts[1] || '')); } else if (pg !== 'item') document.title = 'Bohno\'s Wantlist';
