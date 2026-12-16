@@ -179,6 +179,240 @@
     "about": "Like a glass of sangria poured in an oak cellar. Juicy pear, pink grapefruit and boozy davana sit on top of rum and warm saffron, with cardamom adding a cool spice. Underneath, oak, labdanum, moss and patchouli give it a dry, earthy depth. Great for fall evenings and dinners out."
   },
   {
+    "id": "vibrato",
+    "want": 3,
+    "onlist": true,
+    "fragrance": "Vibrato",
+    "house": "Sospiro",
+    "size": "100 ml",
+    "site": "FragranceNet",
+    "price": 214.46,
+    "retail": 326,
+    "bottle": "Boxed, price with coupon",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 13",
+    "link": "https://www.fragrancenet.com/fragrances/sospiro/sospiro-vibrato/eau-de-parfum",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.75930.webp",
+    "options": [
+      {
+        "site": "Scents Angel",
+        "price": 325.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.scentsangel.com/products/sospiro-vibrato-eau-de-parfum?variant=43460364435714",
+        "status": "In stock"
+      },
+      {
+        "site": "Fragrance Nevaeh",
+        "price": 169.99,
+        "size": "100 ml",
+        "bottle": "Boxed, pre-order",
+        "stock": "warn",
+        "link": "https://fragrance-nevaeh.com/products/vibrato?variant=49855115198771",
+        "status": "Not confirmed"
+      },
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 159.99,
+        "size": "100 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/sospiro-vibrato-edp?variant=41803189092411",
+        "status": "Sold out"
+      },
+      {
+        "site": "Aromatrail",
+        "price": 165.0,
+        "size": "100 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.aromatrail.com/products/sospiro-vibrato-unisex-eau-de-parfum-spray?variant=54723211329760",
+        "status": "Sold out"
+      },
+      {
+        "site": "AuraFragrance",
+        "price": 169.99,
+        "size": "101 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/vibrato-sospiro-unisex-edp?variant=41201479254079",
+        "status": "Sold out"
+      },
+      {
+        "site": "Venba Fragrance",
+        "price": 179.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.venbafragrance.com/products/sospiro-vibrato-edp?variant=47965821042910",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 199.33,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/sospirovibrato-man?variant=44778262888505",
+        "status": "Sold out"
+      },
+      {
+        "site": "Arvella Fragrance",
+        "price": 245.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://arvellafragrance.com/products/sospiro-vibrato-edp-3-4-oz-100ml?variant=45167091974335",
+        "status": "Sold out"
+      }
+    ],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 75930,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Sospiro/vibrato",
+    "accords": [
+      "Citrus",
+      "Fresh",
+      "Fruity",
+      "Woody",
+      "Floral"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Grapefruit",
+          "img": "https://media.parfumo.com/notes_png/85/85_6577db057b036c78236293d50e0fc2a6fefe6443_1200.png"
+        },
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Rosemary",
+          "img": "https://media.parfumo.com/notes_png/f2/f2_c9f22941e7e9a7a1b1e59ff8e76e30d7a73ccfa8_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Blond woods",
+          "img": "https://media.parfumo.com/notes_png/60/60_88c2fe5b3aedff43bc2a95eac728465f1619eca2_1200.png"
+        },
+        {
+          "n": "Magnolia",
+          "img": "https://media.parfumo.com/notes_png/54/54_ce15011b176991acc30eec5bbde76a8d3c0752ac_1200.png"
+        },
+        {
+          "n": "Damask rose",
+          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Crystal amber",
+          "img": "https://media.parfumo.com/notes_png/7c/7c_d58e2fefd073a7790b2a760ce90c9cbb62891e87_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Indian sandalwood",
+          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "about": "Sparkling grapefruit, ginger and mandarin give it a lively citrus burst. Magnolia and rose over blond woods keep the heart light and polished. Sandalwood, amber, musk and vetiver leave a smooth, clean trail. A bright crowd pleaser for spring and summer."
+  },
+  {
+    "id": "full-throttle",
+    "want": 4,
+    "onlist": true,
+    "fragrance": "Full Throttle",
+    "house": "Bujairami",
+    "size": "100 ml",
+    "site": "FragranceNet",
+    "price": 33.79,
+    "retail": null,
+    "bottle": "Boxed, price with coupon",
+    "status": "Sold out",
+    "stock": "bad",
+    "checked": "Dec 13",
+    "link": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-full-throttle/eau-de-parfum",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137663.webp",
+    "options": [],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 137663,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/bujairami/full-throttle",
+    "accords": [
+      "Spicy",
+      "Fresh",
+      "Fougère",
+      "Aquatic"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Pink pepper",
+          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Clary sage",
+          "img": "https://media.parfumo.com/notes_png/d1/d1_3bb5a0976000a31335cd8fe78f81215b600d57d9_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "about": "Bright and peppery from the start, with bergamot and mandarin giving it a sharp citrus lift. Juicy blackcurrant and herbal clary sage keep the middle fresh and a little fruity. It settles into soft tonka and clean vetiver, smooth and easy to wear. A daytime pick for warm weather and casual days out."
+  },
+  {
     "id": "speed-legends",
     "want": 5,
     "onlist": true,
@@ -258,72 +492,6 @@
       ]
     },
     "about": "Crisp and energetic, opening with mandarin, bergamot and a pinch of pink pepper. Clary sage and blackcurrant bring a green, slightly fruity middle. Amberwood and vetiver give it a clean woody trail with a soft tonka finish. An easy everyday scent for spring and summer."
-  },
-  {
-    "id": "full-throttle",
-    "want": 4,
-    "onlist": true,
-    "fragrance": "Full Throttle",
-    "house": "Bujairami",
-    "size": "100 ml",
-    "site": "FragranceNet",
-    "price": 33.79,
-    "retail": null,
-    "bottle": "Boxed, price with coupon",
-    "status": "Sold out",
-    "stock": "bad",
-    "checked": "Dec 13",
-    "link": "https://www.fragrancenet.com/fragrances/bujairami/bujairami-full-throttle/eau-de-parfum",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137663.webp",
-    "options": [],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 137663,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/bujairami/full-throttle",
-    "accords": [
-      "Spicy",
-      "Fresh",
-      "Fougère",
-      "Aquatic"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Mandarin orange",
-          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
-        },
-        {
-          "n": "Pink pepper",
-          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Blackcurrant",
-          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
-        },
-        {
-          "n": "Clary sage",
-          "img": "https://media.parfumo.com/notes_png/d1/d1_3bb5a0976000a31335cd8fe78f81215b600d57d9_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Tonka bean",
-          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
-        },
-        {
-          "n": "Vetiver",
-          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
-        }
-      ]
-    },
-    "about": "Bright and peppery from the start, with bergamot and mandarin giving it a sharp citrus lift. Juicy blackcurrant and herbal clary sage keep the middle fresh and a little fruity. It settles into soft tonka and clean vetiver, smooth and easy to wear. A daytime pick for warm weather and casual days out."
   },
   {
     "id": "carlisle",
@@ -501,8 +669,80 @@
     "about": "Rich and spiced right from the start. Nutmeg and saffron warm up a crisp green apple, then tonka and a boozy, fruity davana blend with soft rose and osmanthus. It dries down to creamy vanilla with earthy patchouli, sweet opoponax resin and smooth sandalwood, deep and cozy without turning cloying. A cold weather evening scent for fall and winter."
   },
   {
-    "id": "ormonde-man",
+    "id": "matiere-noire",
     "want": 7,
+    "onlist": true,
+    "fragrance": "Matière Noire",
+    "house": "Louis Vuitton",
+    "size": "100 ml",
+    "site": "",
+    "price": 0,
+    "retail": 360,
+    "bottle": "",
+    "status": "Only at Louis Vuitton",
+    "stock": "bad",
+    "checked": "Dec 16",
+    "link": "",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40496.webp",
+    "options": [],
+    "retailSite": "Louis Vuitton",
+    "retailLink": "https://us.louisvuitton.com/eng-us/products/matiere-noire-nvprod7290018v/LP0472",
+    "fid": 40496,
+    "fragUrl": "https://www.fragrantica.com/perfume/Louis-Vuitton/Matiere-Noire-40496.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/Matiere_Noire",
+    "notes": {
+      "all": [
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Benzoin",
+          "img": "https://media.parfumo.com/notes_png/14/14_08a482d3f932d40a6b057ec6bcb0aaae3ffaa248_1200.png"
+        },
+        {
+          "n": "Jasmine sambac",
+          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+        },
+        {
+          "n": "Narcissus",
+          "img": "https://media.parfumo.com/notes_png/eb/eb_28416270d2920be0b4ed64539acb678d0533605f_1200.png"
+        },
+        {
+          "n": "Oud",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
+        },
+        {
+          "n": "Rosa centifolia",
+          "img": "https://media.parfumo.com/notes_png/b8/b8_16d4abd9946b10f81fb37ff5114d8985e0d014ae_1200.png"
+        },
+        {
+          "n": "Cyclamen",
+          "img": "https://media.parfumo.com/notes_png/2e/2e_d53fb4e76b7d07acb306ba192757dbc4fe36c60d_1200.png"
+        },
+        {
+          "n": "Frankincense",
+          "img": "https://media.parfumo.com/notes_png/90/90_87bd8850f13417f9218ff7061e6ec8bc5a141da0_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Floral",
+      "Woody",
+      "Fruity",
+      "Sweet",
+      "Spicy"
+    ],
+    "about": "Dark and rich from the start. Blackcurrant gives it a deep, fruity opening, then rose, jasmine, narcissus and cyclamen build a lush floral heart. Oud, patchouli, frankincense and benzoin carry it into a smoky, resinous dry down. Best for evenings and colder months when you want something bold."
+  },
+  {
+    "id": "ormonde-man",
+    "want": 8,
     "onlist": true,
     "fragrance": "Ormonde Man Parfum",
     "house": "Ormonde Jayne",
@@ -612,8 +852,84 @@
     "about": "A cool, green woody scent that opens with cardamom, juniper and coriander over bright bergamot. Hemlock gives the heart a forest air, with a smooth thread of oud running through it. Cedar, sandalwood and vetiver dry it down clean and refined. Quietly elegant for the office or cooler days."
   },
   {
+    "id": "comus",
+    "want": 9,
+    "onlist": true,
+    "fragrance": "Comus",
+    "house": "Velixir",
+    "size": "100 ml",
+    "site": "Beauty House",
+    "price": 62.99,
+    "retail": 62.99,
+    "bottle": "Boxed",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 16",
+    "link": "https://beautyhouse.com/products/velixir-comus-extrait-de-parfum-for-everyone?variant=54064979968181",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.150133.webp",
+    "options": [],
+    "retailSite": "Ulta",
+    "retailLink": "https://www.ulta.com/p/comus-extrait-de-parfum-spray-unisex-mkt77015973?sku=77024653",
+    "fid": 150133,
+    "fragUrl": "https://www.fragrantica.com/perfume/Velixir/Comus-150133.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/velixir/comus",
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Praliné",
+          "img": "https://media.parfumo.com/notes_png/60/60_9820ba7b4c4df80f2d81fdd1a0f43e0e66f2b66c_1200.png"
+        },
+        {
+          "n": "Violet",
+          "img": "https://media.parfumo.com/notes_png/62/62_f78041730536d4be02fc8f77bfc9a09c1283d06b_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Black amber",
+          "img": "https://media.parfumo.com/notes_png/26/26_4df357dd1d0b1a8bc2205534cadd01d7acac5be1_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Fruity",
+      "Sweet",
+      "Floral",
+      "Powdery",
+      "Citrus"
+    ],
+    "about": "A bright, fruity start with lemon, bergamot and blackcurrant. Soft musk, violet and praline give the heart a smooth, powdery sweetness. Cedarwood, black amber and vetiver add a warm, woody finish. An easy, cozy scent for fall and winter days."
+  },
+  {
     "id": "lhomme-ideal-cologne-forte",
-    "want": 8,
+    "want": 10,
     "onlist": true,
     "fragrance": "L'Homme Idéal Cologne Forte",
     "house": "Guerlain",
@@ -668,7 +984,7 @@
   },
   {
     "id": "sages-rose",
-    "want": 9,
+    "want": 11,
     "onlist": true,
     "fragrance": "Sage's Rose",
     "house": "Tsu Lange Yor",
@@ -747,7 +1063,7 @@
   },
   {
     "id": "amyris-homme",
-    "want": 10,
+    "want": 12,
     "onlist": true,
     "fragrance": "Amyris Homme EDT",
     "house": "Maison Francis Kurkdjian",
@@ -856,7 +1172,7 @@
   },
   {
     "id": "nashi-toro",
-    "want": 11,
+    "want": 13,
     "onlist": true,
     "fragrance": "Nashi Toro",
     "house": "ānti",
@@ -935,7 +1251,7 @@
   },
   {
     "id": "torino22",
-    "want": 12,
+    "want": 14,
     "onlist": true,
     "fragrance": "Torino22",
     "house": "Xerjoff",
@@ -1079,7 +1395,7 @@
   },
   {
     "id": "hibiscus-mahajad",
-    "want": 13,
+    "want": 15,
     "onlist": true,
     "fragrance": "Hibiscus Mahajád",
     "house": "Maison Crivelli",
@@ -1213,7 +1529,7 @@
   },
   {
     "id": "wake-up-world",
-    "want": 14,
+    "want": 16,
     "onlist": true,
     "fragrance": "Wake Up World",
     "house": "Parle Moi de Parfum",
@@ -1280,7 +1596,7 @@
   },
   {
     "id": "les-dieux-aux-bains",
-    "want": 15,
+    "want": 17,
     "onlist": true,
     "fragrance": "Les Dieux aux Bains",
     "house": "Hellenist",
@@ -1365,7 +1681,7 @@
   },
   {
     "id": "arabians-tonka",
-    "want": 16,
+    "want": 18,
     "onlist": true,
     "fragrance": "Arabians Tonka",
     "house": "Montale",
@@ -1553,7 +1869,7 @@
   },
   {
     "id": "liwa",
-    "want": 17,
+    "want": 19,
     "onlist": true,
     "fragrance": "Liwa Extrait",
     "house": "Widian",
@@ -1658,176 +1974,8 @@
     "about": "Rich saffron and jasmine open with a golden, slightly herbal warmth from artemisia. Amberwood and white florals keep the heart smooth and glowing. Oud, sandalwood and patchouli give it a deep, luxurious base. A statement scent for cool evenings and special occasions."
   },
   {
-    "id": "vibrato",
-    "want": 3,
-    "onlist": true,
-    "fragrance": "Vibrato",
-    "house": "Sospiro",
-    "size": "100 ml",
-    "site": "FragranceNet",
-    "price": 214.46,
-    "retail": 326,
-    "bottle": "Boxed, price with coupon",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 13",
-    "link": "https://www.fragrancenet.com/fragrances/sospiro/sospiro-vibrato/eau-de-parfum",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.75930.webp",
-    "options": [
-      {
-        "site": "Scents Angel",
-        "price": 325.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.scentsangel.com/products/sospiro-vibrato-eau-de-parfum?variant=43460364435714",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 169.99,
-        "size": "100 ml",
-        "bottle": "Boxed, pre-order",
-        "stock": "warn",
-        "link": "https://fragrance-nevaeh.com/products/vibrato?variant=49855115198771",
-        "status": "Not confirmed"
-      },
-      {
-        "site": "Olfactory Factory LLC",
-        "price": 159.99,
-        "size": "100 ml",
-        "bottle": "Tester with cap",
-        "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/sospiro-vibrato-edp?variant=41803189092411",
-        "status": "Sold out"
-      },
-      {
-        "site": "Aromatrail",
-        "price": 165.0,
-        "size": "100 ml",
-        "bottle": "Tester with cap",
-        "stock": "bad",
-        "link": "https://www.aromatrail.com/products/sospiro-vibrato-unisex-eau-de-parfum-spray?variant=54723211329760",
-        "status": "Sold out"
-      },
-      {
-        "site": "AuraFragrance",
-        "price": 169.99,
-        "size": "101 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.aurafragrance.com/products/vibrato-sospiro-unisex-edp?variant=41201479254079",
-        "status": "Sold out"
-      },
-      {
-        "site": "Venba Fragrance",
-        "price": 179.99,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.venbafragrance.com/products/sospiro-vibrato-edp?variant=47965821042910",
-        "status": "Sold out"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 199.33,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/sospirovibrato-man?variant=44778262888505",
-        "status": "Sold out"
-      },
-      {
-        "site": "Arvella Fragrance",
-        "price": 245.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://arvellafragrance.com/products/sospiro-vibrato-edp-3-4-oz-100ml?variant=45167091974335",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 75930,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Sospiro/vibrato",
-    "accords": [
-      "Citrus",
-      "Fresh",
-      "Fruity",
-      "Woody",
-      "Floral"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Grapefruit",
-          "img": "https://media.parfumo.com/notes_png/85/85_6577db057b036c78236293d50e0fc2a6fefe6443_1200.png"
-        },
-        {
-          "n": "Ginger",
-          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
-        },
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Mandarin orange",
-          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
-        },
-        {
-          "n": "Rosemary",
-          "img": "https://media.parfumo.com/notes_png/f2/f2_c9f22941e7e9a7a1b1e59ff8e76e30d7a73ccfa8_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Blond woods",
-          "img": "https://media.parfumo.com/notes_png/60/60_88c2fe5b3aedff43bc2a95eac728465f1619eca2_1200.png"
-        },
-        {
-          "n": "Magnolia",
-          "img": "https://media.parfumo.com/notes_png/54/54_ce15011b176991acc30eec5bbde76a8d3c0752ac_1200.png"
-        },
-        {
-          "n": "Damask rose",
-          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Crystal amber",
-          "img": "https://media.parfumo.com/notes_png/7c/7c_d58e2fefd073a7790b2a760ce90c9cbb62891e87_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        },
-        {
-          "n": "Indian sandalwood",
-          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
-        },
-        {
-          "n": "Patchouli",
-          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
-        },
-        {
-          "n": "Tonka bean",
-          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
-        },
-        {
-          "n": "Vetiver",
-          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
-        }
-      ]
-    },
-    "about": "Sparkling grapefruit, ginger and mandarin give it a lively citrus burst. Magnolia and rose over blond woods keep the heart light and polished. Sandalwood, amber, musk and vetiver leave a smooth, clean trail. A bright crowd pleaser for spring and summer."
-  },
-  {
     "id": "royal-reflection",
-    "want": 18,
+    "want": 20,
     "onlist": true,
     "fragrance": "Royal Reflection",
     "house": "Day Three",
@@ -1877,8 +2025,124 @@
     "about": "Juicy passion fruit opens it with a tropical tang. A soft rose blooms in the middle, keeping it pretty and fresh. It settles into clean, creamy white musk. A simple, easy scent for warm days."
   },
   {
+    "id": "afternoon-swim",
+    "want": 21,
+    "onlist": true,
+    "fragrance": "Afternoon Swim",
+    "house": "Louis Vuitton",
+    "size": "100 ml",
+    "site": "",
+    "price": 0,
+    "retail": 360,
+    "bottle": "",
+    "status": "Only at Louis Vuitton",
+    "stock": "bad",
+    "checked": "Dec 16",
+    "link": "",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.53947.webp",
+    "options": [],
+    "retailSite": "Louis Vuitton",
+    "retailLink": "https://us.louisvuitton.com/eng-us/products/afternoon-swim-nvprod7330060v/LP0484",
+    "fid": 53947,
+    "fragUrl": "https://www.fragrantica.com/perfume/Louis-Vuitton/Afternoon-Swim-53947.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/Afternoon_Swim",
+    "notes": {
+      "all": [
+        {
+          "n": "Mandarin orange",
+          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
+        },
+        {
+          "n": "Sicilian orange",
+          "img": "https://media.parfumo.com/notes_png/bb/bb_b75702eb39a368654110edfa20e0746c134d89de_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Ambergris",
+          "img": "https://media.parfumo.com/notes_png/04/04_62cd899d4a511c4e74f3c0e0465cfb38d868c5dc_1200.png"
+        },
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Fresh",
+      "Citrus",
+      "Aquatic",
+      "Fruity",
+      "Sweet"
+    ],
+    "about": "A bright burst of orange from the first spray. Sicilian orange and mandarin feel juicy and sunny, with bergamot adding a clean, zesty edge. Ginger brings a little warmth and ambergris leaves a soft, salty skin feel as it settles. A pure summer scent for hot days, beach trips and easy weekends."
+  },
+  {
+    "id": "limmensite",
+    "want": 22,
+    "onlist": true,
+    "fragrance": "L'Immensité",
+    "house": "Louis Vuitton",
+    "size": "100 ml",
+    "site": "",
+    "price": 0,
+    "retail": 360,
+    "bottle": "",
+    "status": "Only at Louis Vuitton",
+    "stock": "bad",
+    "checked": "Dec 16",
+    "link": "",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.49751.webp",
+    "options": [],
+    "retailSite": "Louis Vuitton",
+    "retailLink": "https://us.louisvuitton.com/eng-us/products/limmensite-nvprod7340014v/LP0474",
+    "fid": 49751,
+    "fragUrl": "https://www.fragrantica.com/perfume/Louis-Vuitton/L-Immensite-49751.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/L_Immensite",
+    "notes": {
+      "all": [
+        {
+          "n": "Ambroxan",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        },
+        {
+          "n": "Grapefruit",
+          "img": "https://media.parfumo.com/notes_png/85/85_6577db057b036c78236293d50e0fc2a6fefe6443_1200.png"
+        },
+        {
+          "n": "Cascalone®",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Ambergris",
+          "img": "https://media.parfumo.com/notes_png/04/04_62cd899d4a511c4e74f3c0e0465cfb38d868c5dc_1200.png"
+        },
+        {
+          "n": "Labdanum",
+          "img": "https://media.parfumo.com/notes_png/49/49_949420811e29a78d43a822cb76daa0cfb9b2c668_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Fresh",
+      "Citrus",
+      "Aquatic",
+      "Spicy",
+      "Woody"
+    ],
+    "about": "Sharp and fresh from the first spray. Grapefruit and ginger give it a bright, zesty kick that feels clean and energizing. Ambroxan, ambergris and labdanum add a warm, slightly salty glow as it settles in. A versatile fresh scent for warm weather, the office and everyday wear."
+  },
+  {
     "id": "lust-oud-delice",
-    "want": 19,
+    "want": 23,
     "onlist": true,
     "fragrance": "Lust Oud Delice",
     "house": "Chris Collins",
@@ -1953,7 +2217,7 @@
   },
   {
     "id": "atomic-rose",
-    "want": 20,
+    "want": 24,
     "onlist": true,
     "fragrance": "Atomic Rose",
     "house": "Initio",
@@ -2090,7 +2354,7 @@
   },
   {
     "id": "juakm-hedonistic",
-    "want": 21,
+    "want": 25,
     "onlist": true,
     "fragrance": "Jump Up And Kiss Me Hedonistic",
     "house": "Clive Christian",
@@ -2247,7 +2511,7 @@
   },
   {
     "id": "steorra",
-    "want": 22,
+    "want": 26,
     "onlist": true,
     "fragrance": "Above Us, Steorra",
     "house": "Aesop",
@@ -2322,7 +2586,7 @@
   },
   {
     "id": "marrakech-intense",
-    "want": 23,
+    "want": 27,
     "onlist": true,
     "fragrance": "Marrakech Intense",
     "house": "Aesop",
@@ -2396,8 +2660,72 @@
     "about": "Bright bergamot, neroli and jasmine open with a sunny floral glow. Cardamom, rose and patchouli give the heart a warm, spiced character. Clove, cedar and sandalwood make the dry down dry and woody. An easy spiced scent for fall and winter days."
   },
   {
+    "id": "attrape-reves",
+    "want": 28,
+    "onlist": true,
+    "fragrance": "Attrape-Rêves",
+    "house": "Louis Vuitton",
+    "size": "100 ml",
+    "site": "",
+    "price": 0,
+    "retail": 510,
+    "bottle": "",
+    "status": "Only at Louis Vuitton",
+    "stock": "bad",
+    "checked": "Dec 16",
+    "link": "",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.51016.webp",
+    "options": [],
+    "retailSite": "Louis Vuitton",
+    "retailLink": "https://us.louisvuitton.com/eng-us/products/attrape-reves-nvprod7330061v/LP0488",
+    "fid": 51016,
+    "fragUrl": "https://www.fragrantica.com/perfume/Louis-Vuitton/Attrape-Reves-51016.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/Attrape_Rves",
+    "notes": {
+      "all": [
+        {
+          "n": "Lychee",
+          "img": "https://media.parfumo.com/notes_png/ca/ca_64bcd8549ac3f5a557baf0ffa91f0a6a29d5ddcc_1200.png"
+        },
+        {
+          "n": "Turkish rose",
+          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
+        },
+        {
+          "n": "Peony",
+          "img": "https://media.parfumo.com/notes_png/85/85_95a4b4694f0106eb00b50b336f7ceae6678492bf_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Cocoa blossom",
+          "img": "https://media.parfumo.com/notes_png/33/33_a217f9403a4e3be3585a050e540c4ac6313c9cdb_1200.png"
+        },
+        {
+          "n": "Ginger",
+          "img": "https://media.parfumo.com/notes_png/a8/a8_b5794f225ce67ad67f50baa702c18257163e629b_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Floral",
+      "Sweet",
+      "Fruity",
+      "Fresh",
+      "Gourmand"
+    ],
+    "about": "Sweet, fruity and floral. Lychee and bergamot open it with a juicy sparkle while ginger keeps it lively. Turkish rose and peony form a soft floral heart, and cocoa blossom with patchouli adds a smooth, chocolatey depth. A playful scent for date nights and cooler evenings."
+  },
+  {
     "id": "white-incense",
-    "want": 24,
+    "want": 29,
     "onlist": true,
     "fragrance": "White Incense",
     "house": "Precious Liquid",
@@ -2456,7 +2784,7 @@
   },
   {
     "id": "soie-malaquais",
-    "want": 25,
+    "want": 30,
     "onlist": true,
     "fragrance": "Soie Malaquais",
     "house": "Dries Van Noten",
@@ -2523,7 +2851,7 @@
   },
   {
     "id": "dark-is-night",
-    "want": 26,
+    "want": 31,
     "onlist": true,
     "fragrance": "Dark is Night",
     "house": "Henry Rose",
@@ -2582,7 +2910,7 @@
   },
   {
     "id": "juniper-oud",
-    "want": 27,
+    "want": 32,
     "onlist": true,
     "fragrance": "Juniper Oud",
     "house": "Precious Liquid",
@@ -2649,7 +2977,7 @@
   },
   {
     "id": "oud-roses-auric",
-    "want": 28,
+    "want": 33,
     "onlist": true,
     "fragrance": "Oud & Roses Auric",
     "house": "Ahmed Al Maghribi",
@@ -2748,7 +3076,7 @@
   },
   {
     "id": "oud-roses",
-    "want": 29,
+    "want": 34,
     "onlist": true,
     "fragrance": "Oud & Roses",
     "house": "Ahmed Al Maghribi",
@@ -2835,7 +3163,7 @@
   },
   {
     "id": "apricot-in-cognac",
-    "want": 30,
+    "want": 35,
     "onlist": true,
     "fragrance": "Apricot in Cognac",
     "house": "Scents of Wood",
@@ -2906,7 +3234,7 @@
   },
   {
     "id": "blonde-amber",
-    "want": 31,
+    "want": 36,
     "onlist": true,
     "fragrance": "Blonde Amber",
     "house": "Clive Christian",
@@ -3041,8 +3369,71 @@
     "about": "Bitter orange and dried fruits open with a rich, honeyed warmth. Creamy tuberose and jasmine bloom over blond tobacco. Amber and tonka make the base sweet, smooth and glowing. A luxurious scent for cold evenings."
   },
   {
+    "id": "explorer-infinite",
+    "want": 37,
+    "onlist": true,
+    "fragrance": "Explorer Infinite",
+    "house": "Montblanc",
+    "size": "100 ml",
+    "site": "BeautyLiv",
+    "price": 136.0,
+    "retail": 136,
+    "bottle": "Boxed",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 13",
+    "link": "https://www.beautyliv.com/product/montblanc-explorer-infinite-eau-de-parfum-men",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137098.webp",
+    "options": [],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 137098,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Montblanc/explorer-infinite",
+    "accords": [
+      "Fresh",
+      "Woody",
+      "Citrus",
+      "Fruity",
+      "Spicy"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        },
+        {
+          "n": "Sage",
+          "img": "https://media.parfumo.com/notes_png/89/89_1a58e61e3236b296af44106497c50ef9c1f0e4a1_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Sulawesi patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        }
+      ]
+    },
+    "about": "Bergamot, lemon and sage give it a crisp, clean start. Patchouli adds a smooth, earthy heart. Vetiver and musk leave a fresh woody trail. An easy everyday scent for the office and weekends."
+  },
+  {
     "id": "town-country",
-    "want": 33,
+    "want": 38,
     "onlist": true,
     "fragrance": "Town & Country",
     "house": "Clive Christian",
@@ -3211,7 +3602,7 @@
   },
   {
     "id": "clive-1872-men",
-    "want": 34,
+    "want": 39,
     "onlist": true,
     "fragrance": "1872 For Men",
     "house": "Clive Christian",
@@ -3415,7 +3806,7 @@
   },
   {
     "id": "loewe-7-cobalt",
-    "want": 35,
+    "want": 40,
     "onlist": true,
     "fragrance": "Loewe 7 Cobalt",
     "house": "Loewe",
@@ -3488,7 +3879,7 @@
   },
   {
     "id": "reserve-exclusif",
-    "want": 36,
+    "want": 41,
     "onlist": true,
     "fragrance": "Reserve Exclusif",
     "house": "Vivamor Parfums",
@@ -3558,8 +3949,64 @@
     "about": "Spiced gingerbread and palm sugar open like a holiday bakery. Whisky, davana and rose give the heart a boozy, fruity warmth. Amber and cashmere wood leave a soft, cozy trail. A festive scent for cold weather."
   },
   {
+    "id": "orage",
+    "want": 42,
+    "onlist": true,
+    "fragrance": "Orage",
+    "house": "Louis Vuitton",
+    "size": "100 ml",
+    "site": "",
+    "price": 0,
+    "retail": 360,
+    "bottle": "",
+    "status": "Only at Louis Vuitton",
+    "stock": "bad",
+    "checked": "Dec 16",
+    "link": "",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.49752.webp",
+    "options": [],
+    "retailSite": "Louis Vuitton",
+    "retailLink": "https://us.louisvuitton.com/eng-us/products/Orage-nvprod7340021v/LP0469",
+    "fid": 49752,
+    "fragUrl": "https://www.fragrantica.com/perfume/Louis-Vuitton/Orage-49752.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Louis_Vuitton/Orage",
+    "notes": {
+      "all": [
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Ambrette",
+          "img": "https://media.parfumo.com/notes_png/ff/ff_269bb8310dda02c6ba29d854896f2d587adfd64e_1200.png"
+        },
+        {
+          "n": "Iris",
+          "img": "https://media.parfumo.com/notes_png/5b/5b_6a637834250b38f00a5f88bb71936fe399425a71_1200.png"
+        }
+      ]
+    },
+    "accords": [
+      "Green",
+      "Fresh",
+      "Woody",
+      "Citrus",
+      "Earthy"
+    ],
+    "about": "Fresh and green with an earthy twist. Bergamot opens it up, then iris and ambrette bring a soft, clean, almost powdery feel. Vetiver and patchouli sit underneath, so it dries down woody and a little damp, like the air after a storm. A polished everyday scent for the office and cool spring days."
+  },
+  {
     "id": "plum-in-cognac",
-    "want": 37,
+    "want": 43,
     "onlist": true,
     "fragrance": "Plum in Cognac",
     "house": "Scents of Wood",
@@ -3658,7 +4105,7 @@
   },
   {
     "id": "cape-heartache",
-    "want": 38,
+    "want": 44,
     "onlist": true,
     "fragrance": "Cape Heartache",
     "house": "Imaginary Authors",
@@ -3731,7 +4178,7 @@
   },
   {
     "id": "edge-of-eden",
-    "want": 39,
+    "want": 45,
     "onlist": true,
     "fragrance": "Edge of Eden Extrait",
     "house": "Day Three",
@@ -3818,7 +4265,7 @@
   },
   {
     "id": "african-rooibos",
-    "want": 40,
+    "want": 46,
     "onlist": true,
     "fragrance": "African Rooibos",
     "house": "Chris Collins",
@@ -3889,7 +4336,7 @@
   },
   {
     "id": "grand-soir",
-    "want": 41,
+    "want": 47,
     "onlist": true,
     "fragrance": "Grand Soir",
     "house": "Maison Francis Kurkdjian",
@@ -4016,7 +4463,7 @@
   },
   {
     "id": "beau-de-jour",
-    "want": 42,
+    "want": 48,
     "onlist": true,
     "fragrance": "Beau de Jour EDP",
     "house": "Tom Ford",
@@ -4142,7 +4589,7 @@
   },
   {
     "id": "fall-of-phaeton",
-    "want": 43,
+    "want": 49,
     "onlist": true,
     "fragrance": "Fall of Phaeton",
     "house": "Argos",
@@ -4248,7 +4695,7 @@
   },
   {
     "id": "einstein-quantum",
-    "want": 44,
+    "want": 50,
     "onlist": true,
     "fragrance": "Albert Einstein Quantum",
     "house": "Atralia",
@@ -4331,7 +4778,7 @@
   },
   {
     "id": "chemin-damande",
-    "want": 45,
+    "want": 51,
     "onlist": true,
     "fragrance": "Chemin d'Amande",
     "house": "Une Nuit Nomade",
@@ -4388,7 +4835,7 @@
   },
   {
     "id": "desired-earth",
-    "want": 46,
+    "want": 52,
     "onlist": true,
     "fragrance": "Desired Earth",
     "house": "The Harmonist",
@@ -4491,7 +4938,7 @@
   },
   {
     "id": "ani",
-    "want": 47,
+    "want": 53,
     "onlist": true,
     "fragrance": "Ani",
     "house": "Nishane",
@@ -4650,7 +5097,7 @@
   },
   {
     "id": "game-of-spades-wildcard",
-    "want": 48,
+    "want": 54,
     "onlist": true,
     "fragrance": "Game of Spades Wildcard",
     "house": "Jo Milano",
@@ -4780,7 +5227,7 @@
   },
   {
     "id": "blazing-mr-sam",
-    "want": 49,
+    "want": 55,
     "onlist": true,
     "fragrance": "The Blazing Mr Sam",
     "house": "Penhaligon's",
@@ -4857,7 +5304,7 @@
   },
   {
     "id": "torino24",
-    "want": 50,
+    "want": 56,
     "onlist": true,
     "fragrance": "Torino24",
     "house": "Xerjoff",
@@ -5000,7 +5447,7 @@
   },
   {
     "id": "every-storm-a-serenade",
-    "want": 51,
+    "want": 57,
     "onlist": true,
     "fragrance": "Every Storm a Serenade",
     "house": "Imaginary Authors",
@@ -5059,7 +5506,7 @@
   },
   {
     "id": "lustre",
-    "want": 52,
+    "want": 58,
     "onlist": true,
     "fragrance": "Lustre",
     "house": "Amouage",
@@ -5196,7 +5643,7 @@
   },
   {
     "id": "montri",
-    "want": 53,
+    "want": 59,
     "onlist": true,
     "fragrance": "Montri",
     "house": "Parfums Dusita",
@@ -5312,7 +5759,7 @@
   },
   {
     "id": "reef-33",
-    "want": 54,
+    "want": 60,
     "onlist": true,
     "fragrance": "Reef 33",
     "house": "Reef Perfumes",
@@ -5391,7 +5838,7 @@
   },
   {
     "id": "tonka-kumaru",
-    "want": 55,
+    "want": 61,
     "onlist": true,
     "fragrance": "Tonka Kumaru",
     "house": "Atelier Materi",
@@ -5470,7 +5917,7 @@
   },
   {
     "id": "leau-dissey-ph",
-    "want": 56,
+    "want": 62,
     "onlist": true,
     "fragrance": "L'Eau d'Issey Pour Homme EDT",
     "house": "Issey Miyake",
@@ -5600,7 +6047,7 @@
   },
   {
     "id": "tygar",
-    "want": 57,
+    "want": 63,
     "onlist": true,
     "fragrance": "Tygar",
     "house": "Bvlgari",
@@ -5675,7 +6122,7 @@
   },
   {
     "id": "blue-sapphire",
-    "want": 58,
+    "want": 64,
     "onlist": true,
     "fragrance": "Blue Sapphire",
     "house": "Boadicea the Victorious",
@@ -5804,7 +6251,7 @@
   },
   {
     "id": "blue-sapphire-supercharged",
-    "want": 59,
+    "want": 65,
     "onlist": true,
     "fragrance": "Blue Sapphire Supercharged",
     "house": "Boadicea the Victorious",
@@ -5924,7 +6371,7 @@
   },
   {
     "id": "onyx-silver",
-    "want": 60,
+    "want": 66,
     "onlist": true,
     "fragrance": "Onyx Silver",
     "house": "Khadlaj",
@@ -6009,7 +6456,7 @@
   },
   {
     "id": "adg-profondo-edp",
-    "want": 61,
+    "want": 67,
     "onlist": true,
     "fragrance": "Acqua di Giò Profondo EDP (2024)",
     "house": "Giorgio Armani",
@@ -6140,7 +6587,7 @@
   },
   {
     "id": "earl-grey-cucumber",
-    "want": 62,
+    "want": 68,
     "onlist": true,
     "fragrance": "Earl Grey & Cucumber",
     "house": "Jo Malone",
@@ -6209,7 +6656,7 @@
   },
   {
     "id": "mimosa-cardamom",
-    "want": 63,
+    "want": 69,
     "onlist": true,
     "fragrance": "Mimosa & Cardamom",
     "house": "Jo Malone",
@@ -6314,7 +6761,7 @@
   },
   {
     "id": "pasha-parfum",
-    "want": 64,
+    "want": 70,
     "onlist": true,
     "fragrance": "Pasha de Cartier Parfum",
     "house": "Cartier",
@@ -6393,7 +6840,7 @@
   },
   {
     "id": "brunello-cucinelli-ph",
-    "want": 65,
+    "want": 71,
     "onlist": true,
     "fragrance": "Brunello Cucinelli Pour Homme",
     "house": "Brunello Cucinelli",
@@ -6478,7 +6925,7 @@
   },
   {
     "id": "y-elixir",
-    "want": 66,
+    "want": 72,
     "onlist": true,
     "fragrance": "Y Elixir",
     "house": "Yves Saint Laurent",
@@ -6584,7 +7031,7 @@
   },
   {
     "id": "lucius",
-    "want": 67,
+    "want": 73,
     "onlist": true,
     "fragrance": "Lucius",
     "house": "Fragrance du Bois",
@@ -6683,7 +7130,7 @@
   },
   {
     "id": "mystic-bliss",
-    "want": 68,
+    "want": 74,
     "onlist": true,
     "fragrance": "Mystic Bliss",
     "house": "Goldfield & Banks",
@@ -6832,7 +7279,7 @@
   },
   {
     "id": "african-leather",
-    "want": 69,
+    "want": 75,
     "onlist": true,
     "fragrance": "African Leather",
     "house": "Memo Paris",
@@ -6984,7 +7431,7 @@
   },
   {
     "id": "adg-absolu",
-    "want": 70,
+    "want": 76,
     "onlist": true,
     "fragrance": "Acqua di Giò Absolu",
     "house": "Giorgio Armani",
@@ -7099,7 +7546,7 @@
   },
   {
     "id": "perfect-life",
-    "want": 71,
+    "want": 77,
     "onlist": true,
     "fragrance": "Perfect Life",
     "house": "Bujairami",
@@ -7150,7 +7597,7 @@
   },
   {
     "id": "terre-dhermes",
-    "want": 72,
+    "want": 78,
     "onlist": true,
     "fragrance": "Terre d'Hermès EDT",
     "house": "Hermès",
@@ -7298,7 +7745,7 @@
   },
   {
     "id": "explorer-extreme",
-    "want": 73,
+    "want": 79,
     "onlist": true,
     "fragrance": "Explorer Extreme",
     "house": "Montblanc",
@@ -7419,514 +7866,8 @@
     "about": "Bergamot and sage open fresh and aromatic. A warm amber woods heart with patchouli adds depth. Vetiver and soft leather give it a stronger, darker finish. A versatile evening scent."
   },
   {
-    "id": "explorer-infinite",
-    "want": 32,
-    "onlist": true,
-    "fragrance": "Explorer Infinite",
-    "house": "Montblanc",
-    "size": "100 ml",
-    "site": "BeautyLiv",
-    "price": 136.0,
-    "retail": 136,
-    "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 13",
-    "link": "https://www.beautyliv.com/product/montblanc-explorer-infinite-eau-de-parfum-men",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.137098.webp",
-    "options": [],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 137098,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Montblanc/explorer-infinite",
-    "accords": [
-      "Fresh",
-      "Woody",
-      "Citrus",
-      "Fruity",
-      "Spicy"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Lemon",
-          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
-        },
-        {
-          "n": "Sage",
-          "img": "https://media.parfumo.com/notes_png/89/89_1a58e61e3236b296af44106497c50ef9c1f0e4a1_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Sulawesi patchouli",
-          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Vetiver",
-          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        }
-      ]
-    },
-    "about": "Bergamot, lemon and sage give it a crisp, clean start. Patchouli adds a smooth, earthy heart. Vetiver and musk leave a fresh woody trail. An easy everyday scent for the office and weekends."
-  },
-  {
-    "id": "sauvage-parfum",
-    "want": 74,
-    "onlist": true,
-    "fragrance": "Sauvage Parfum",
-    "house": "Dior",
-    "size": "100 ml",
-    "site": "Gift Express",
-    "price": 144.95,
-    "retail": 199,
-    "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 13",
-    "link": "https://www.giftexpress.com/dior-sauvage-gxp-11840.html",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.56324.webp",
-    "options": [
-      {
-        "site": "Fragrance Market",
-        "price": 159.0,
-        "size": "101 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://fragrancemarket.com/products/sauvage-for-men-by-christian-dior-parfum-spray?variant=42889487515826",
-        "status": "In stock"
-      },
-      {
-        "site": "Scents Angel",
-        "price": 200.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.scentsangel.com/products/christian-dior-sauvage-parfum?variant=44810481139970",
-        "status": "In stock"
-      },
-      {
-        "site": "ForeverLux",
-        "price": 207.79,
-        "size": "101 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.foreverlux.com/products/sauvage-parfum-by-dior-3-4-oz-men?variant=45652343783574",
-        "status": "In stock"
-      },
-      {
-        "site": "AuraFragrance",
-        "price": 119.98,
-        "size": "101 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.aurafragrance.com/products/sauvageparfumformenparfum?variant=31450104954943",
-        "status": "Sold out"
-      },
-      {
-        "site": "Olfactory Factory LLC",
-        "price": 125.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/dior-sauvage-parfum?variant=40704173277243",
-        "status": "Sold out"
-      },
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 129.99,
-        "size": "100 ml",
-        "bottle": "No box",
-        "stock": "bad",
-        "link": "https://fragrance-nevaeh.com/products/dior-sauvage-parfum-combined-preview?variant=67719400915251",
-        "status": "Sold out"
-      },
-      {
-        "site": "FragranceLord",
-        "price": 139.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragrancelord.com/products/christian-dior-sauvage-parfum-1?variant=40929524940834",
-        "status": "Sold out"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 155.56,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/sauvageparfum-man?variant=44779498405945",
-        "status": "Sold out"
-      },
-      {
-        "site": "Arvella Fragrance",
-        "price": 192.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://arvellafragrance.com/products/dior-sauvage-parfum-3-4-oz-100ml?variant=45167193030847",
-        "status": "Sold out"
-      },
-      {
-        "site": "Beauty House",
-        "price": 193.5,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://beautyhouse.com/products/dior-sauvage-parfum-for-men?variant=43355215167669",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 56324,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Dior/sauvage-parfum",
-    "notes": {
-      "top": [
-        {
-          "n": "Mandarin orange",
-          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
-        },
-        {
-          "n": "Calabrian bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Sichuan pepper",
-          "img": "https://media.parfumo.com/notes_png/72/72_3ae82440d4f760189519c49ce4cc3012afb613a0_1200.png"
-        },
-        {
-          "n": "Lavender",
-          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
-        },
-        {
-          "n": "Nutmeg",
-          "img": "https://media.parfumo.com/notes_png/de/de_7cdb127b68bb3b302ac052b5bc753934cc335224_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Ambroxan",
-          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
-        },
-        {
-          "n": "Tonka bean",
-          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
-        },
-        {
-          "n": "Virginia cedar",
-          "img": "https://media.parfumo.com/notes_png/e2/e2_9e422e09a228d3b61f9b92095e97d5c501c3a7ac_1200.png"
-        },
-        {
-          "n": "Papua New Guinean vanilla absolute",
-          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
-        },
-        {
-          "n": "Patchouli",
-          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
-        },
-        {
-          "n": "Sri Lankan sandalwood",
-          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
-        }
-      ]
-    },
-    "accords": [
-      "Spicy",
-      "Fresh",
-      "Woody",
-      "Synthetic",
-      "Sweet"
-    ],
-    "about": "Mandarin and bergamot open smooth and rounded rather than sharp. Sichuan pepper, lavender and nutmeg give the heart a gentle spice. The dry down is the star, with sandalwood, vanilla, tonka and ambroxan making it creamy, woody and warm. A richer, cozier Sauvage for evenings and cooler months."
-  },
-  {
-    "id": "clean-getaway",
-    "want": 75,
-    "onlist": true,
-    "fragrance": "Clean Getaway",
-    "house": "Notewrks",
-    "size": "30 ml",
-    "site": "Not found",
-    "price": null,
-    "retail": 74,
-    "bottle": "",
-    "status": "Not carried",
-    "stock": "bad",
-    "checked": "Dec 11",
-    "link": "",
-    "note": "None of the 23 sites carry Notewrks",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.123517.webp",
-    "options": [],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 123517,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/snif/notewrks-clean-getaway",
-    "accords": [
-      "Fresh",
-      "Synthetic",
-      "Fruity",
-      "Fougère",
-      "Powdery"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Apple",
-          "img": "https://media.parfumo.com/notes_png/84/84_411f124ef477fb6c12319ea1bc99c5c6ed3e2ef7_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Fresh laundry",
-          "img": "https://media.parfumo.com/notes_png/cf/cf_95c57650ec5add4cfbf25183822b713d7b3774a7_1200.png"
-        },
-        {
-          "n": "Rice",
-          "img": "https://media.parfumo.com/notes_png/d2/d2_b1fbb0afd9d686926a1cdd2e6ce20bf8566ca5c7_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Sublimolide™",
-          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
-        },
-        {
-          "n": "Orcanox",
-          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
-        },
-        {
-          "n": "Amber",
-          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
-        }
-      ]
-    },
-    "about": "Crisp apple opens it with a bright, clean sweetness. A fresh laundry accord and soft rice note make the heart soapy and cozy. Clean musks and amber leave a powdery, skin like trail. A comfy everyday scent."
-  },
-  {
-    "id": "papilefiko",
-    "want": 76,
-    "onlist": true,
-    "fragrance": "Papilefiko",
-    "house": "Nishane",
-    "size": "100 ml",
-    "site": "Scents Angel",
-    "price": 395.0,
-    "retail": 360,
-    "bottle": "Boxed",
-    "status": "Not confirmed",
-    "stock": "warn",
-    "checked": "Dec 13",
-    "link": "https://www.scentsangel.com/products/nishane-papilefiko-extrait-de-parfum?variant=43422817288450",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74667.webp",
-    "options": [
-      {
-        "site": "Fragrance Flex",
-        "price": 175.88,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/nishanepapilefiko-man?variant=44778441244729",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 74667,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Nishane/papilefiko",
-    "accords": [
-      "Spicy",
-      "Sweet",
-      "Woody",
-      "Green",
-      "Resinous"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Cardamom",
-          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
-        },
-        {
-          "n": "Coriander",
-          "img": "https://media.parfumo.com/notes_png/87/87_7e10bbe6f70958e076611458958abab7d9cb4d42_1200.png"
-        },
-        {
-          "n": "Citrus notes",
-          "img": "https://media.parfumo.com/notes_png/3d/3d_3cc8e77f85e59410046f476f59f845b17f2e862d_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Provençal lavender",
-          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
-        },
-        {
-          "n": "Artemisia",
-          "img": "https://media.parfumo.com/notes_png/dc/dc_2adb35bf75b264d1b544054f84f1d85269d474de_1200.png"
-        },
-        {
-          "n": "Jasmine",
-          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Fir balsam",
-          "img": "https://media.parfumo.com/notes_png/5a/5a_89912e4035a0adba2e753a08e9381b23dc0925a2_1200.png"
-        },
-        {
-          "n": "Styrax",
-          "img": "https://media.parfumo.com/notes_png/b6/b6_706c1b1ac09dc93e5f98214078334c95298ae1bb_1200.png"
-        },
-        {
-          "n": "Moss",
-          "img": "https://media.parfumo.com/notes_png/31/31_1192c56c30453be7c7e418211c4b18d1e83f2b95_1200.png"
-        }
-      ]
-    },
-    "about": "Cardamom, coriander and citrus open with a fresh, spiced sparkle. Lavender, artemisia and jasmine make the heart aromatic. Fir balsam, styrax and moss give it a deep, resinous forest finish. A great fall and winter scent."
-  },
-  {
-    "id": "althair",
-    "want": 77,
-    "onlist": false,
-    "fragrance": "Althaïr",
-    "house": "Parfums de Marly",
-    "size": "125 ml",
-    "site": "Olfactory Factory LLC",
-    "price": 213.98,
-    "retail": 400,
-    "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 13",
-    "link": "https://www.olfactoryfactoryllc.com/products/parfums-de-marly-althair?variant=41549562576955",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.84109.webp",
-    "options": [
-      {
-        "site": "Aromatrail",
-        "price": 225.0,
-        "size": "125 ml",
-        "bottle": "Tester with cap",
-        "stock": "ok",
-        "link": "https://www.aromatrail.com/products/parfums-de-marly-althair-eau-de-parfum-125ml?variant=48751420899552",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 229.0,
-        "size": "125 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://fragrance-nevaeh.com/products/parfums-de-marly-althair?variant=47609813696819",
-        "status": "In stock"
-      },
-      {
-        "site": "Arvella Fragrance",
-        "price": 315.0,
-        "size": "125 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://arvellafragrance.com/products/parfums-de-marly-althair-edp-4-2-oz-125ml?variant=45167090663615",
-        "status": "In stock"
-      },
-      {
-        "site": "Scents Angel",
-        "price": 400.0,
-        "size": "125 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.scentsangel.com/products/parfums-de-marly-althair-eau-de-parfum?variant=45706544480514",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 234.47,
-        "size": "125 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/parfumsdemarlyalthair-man?variant=51553818705977",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 84109,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/althair",
-    "accords": [
-      "Sweet",
-      "Gourmand",
-      "Creamy",
-      "Spicy",
-      "Woody"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Cinnamon",
-          "img": "https://media.parfumo.com/notes_png/30/30_f70ab2e7b86ea3671e8088aeb933462918bc58b8_1200.png"
-        },
-        {
-          "n": "Orange blossom",
-          "img": "https://media.parfumo.com/notes_png/77/77_b9e4b4fbf9f4b0465347763a7ff981dd3d336094_1200.png"
-        },
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Bourbon vanilla",
-          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
-        },
-        {
-          "n": "Elemi resin",
-          "img": "https://media.parfumo.com/notes_png/01/01_46c07f9231d7ab795732eca7cdeaf67be97ed109_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Praliné",
-          "img": "https://media.parfumo.com/notes_png/60/60_9820ba7b4c4df80f2d81fdd1a0f43e0e66f2b66c_1200.png"
-        },
-        {
-          "n": "Ambrox",
-          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
-        },
-        {
-          "n": "Gaiac wood",
-          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        }
-      ]
-    },
-    "about": "Warm cinnamon and orange blossom open with a soft, spiced sweetness, brightened by bergamot. Bourbon vanilla takes over the heart, smooth and creamy, with a little lift from elemi resin. Praline and gaiac wood make the dry down rich and cozy. A crowd pleasing scent for fall and winter evenings."
-  },
-  {
     "id": "bal-dafrique",
-    "want": 78,
+    "want": 80,
     "onlist": false,
     "fragrance": "Bal d'Afrique",
     "house": "Byredo",
@@ -8100,7 +8041,7 @@
   },
   {
     "id": "bal-dafrique-absolu",
-    "want": 79,
+    "want": 81,
     "onlist": false,
     "fragrance": "Bal d'Afrique Absolu",
     "house": "Byredo",
@@ -8230,7 +8171,7 @@
   },
   {
     "id": "br540-extrait",
-    "want": 80,
+    "want": 82,
     "onlist": false,
     "fragrance": "Baccarat Rouge 540 Extrait",
     "house": "Maison Francis Kurkdjian",
@@ -8359,158 +8300,5 @@
       ]
     },
     "about": "Saffron and bitter almond open with a rich, glowing warmth. Jasmine adds a soft floral touch over a smooth, airy amber woods accord. Cedar and cashmeran make it deep and long lasting. A luxurious evening scent for any season."
-  },
-  {
-    "id": "lira",
-    "want": 81,
-    "onlist": true,
-    "fragrance": "Lira",
-    "house": "Xerjoff",
-    "size": "100 ml",
-    "site": "Olfactory Factory LLC",
-    "price": 115,
-    "retail": 330,
-    "bottle": "Tester with cap",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 13",
-    "link": "https://www.olfactoryfactoryllc.com/products/xerjoff-lira?variant=40704124158011",
-    "note": "",
-    "fid": 11801,
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.11801.webp",
-    "options": [
-      {
-        "site": "AuraFragrance",
-        "price": 139.98,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.aurafragrance.com/products/lira-casamorati-xerjoff-unisex-edp?variant=39520081215551",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 167.25,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://fragflex.com/products/xerjofflira-woman?variant=44780056707129",
-        "status": "In stock"
-      },
-      {
-        "site": "Scents Angel",
-        "price": 184,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.scentsangel.com/products/xerjoff-lira?variant=40370137923735",
-        "status": "In stock"
-      },
-      {
-        "site": "Parfums Raffy",
-        "price": 330,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://parfumsraffy.com/products/xerjoff-casamorati-lira?variant=47378967560424",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 119.52,
-        "size": "100 ml",
-        "bottle": "Tester with cap",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/xerjofflira-woman?variant=44780056739897",
-        "status": "Sold out"
-      },
-      {
-        "site": "Olfactory Factory LLC",
-        "price": 129,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/xerjoff-lira?variant=40704124190779",
-        "status": "Sold out"
-      },
-      {
-        "site": "FragranceLord",
-        "price": 129,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragrancelord.com/products/xerjoff-casamorati-1888-lira-eau-de-parfum-spray?variant=49251930013994",
-        "status": "Sold out"
-      },
-      {
-        "site": "Arvella Fragrance",
-        "price": 202,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://arvellafragrance.com/products/xerjoff-casamorati-lira-edp-3-4-oz-100ml?variant=45167082569919",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "Dillard's",
-    "retailLink": "https://www.dillards.com/p/xerjoff-casamorati-lira-eau-de-parfum/520756733",
-    "fragUrl": "https://www.fragrantica.com/perfume/Casamorati-1888/Lira-11801.html",
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/casamorati/lira-eau-de-parfum",
-    "notes": {
-      "top": [
-        {
-          "n": "Blood orange",
-          "img": "https://media.parfumo.com/notes_png/3c/3c_985cedd632981c1e477c717932792f031faf4d09_1200.png"
-        },
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Lavender",
-          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Cinnamon",
-          "img": "https://media.parfumo.com/notes_png/30/30_f70ab2e7b86ea3671e8088aeb933462918bc58b8_1200.png"
-        },
-        {
-          "n": "Jasmine",
-          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
-        },
-        {
-          "n": "Licorice",
-          "img": "https://media.parfumo.com/notes_png/ef/ef_42754e4ccd814bae4dd3536fda4efc7a21dabf49_1200.png"
-        },
-        {
-          "n": "Bulgarian rose",
-          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Caramel",
-          "img": "https://media.parfumo.com/notes_png/ef/ef_adaf1d8a46565b44605e7d0bc7ba809212243cf1_1200.png"
-        },
-        {
-          "n": "Vanilla",
-          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        }
-      ]
-    },
-    "accords": [
-      "Sweet",
-      "Gourmand",
-      "Citrus",
-      "Creamy",
-      "Spicy"
-    ],
-    "about": "Bright and juicy at first, with blood orange and bergamot over a soft touch of lavender. Cinnamon and licorice warm it up, with jasmine and rose keeping the heart pretty rather than heavy. It settles into a creamy caramel and vanilla base with a clean musk, like a citrus dessert that lingers on the skin. Cozy for fall and winter, and sweet enough for a date night."
   }
 ]

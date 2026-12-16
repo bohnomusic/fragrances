@@ -800,6 +800,8 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const img = (src, c, alt) => { const i = el('img', c); i.src = src; i.alt = alt || ''; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.remove(); return i; };
   const ext = (href, c, x) => { const a = el('a', c, x); a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
   const kind = (r) => (+r.price > 0 && r.stock === 'ok') ? (+r.retail > 0 && +r.price >= +r.retail ? 'full' : 'disc') : (+r.price > 0 && r.stock === 'warn') ? 'unconf' : (+r.price > 0 ? 'sold' : 'retail');
+  const isLV = (r) => /louis vuitton/i.test((r && r.house) || '');
+  const LVNOTE = 'Louis Vuitton does not sell to discount sites, so there are no deals here. Buy it in a Louis Vuitton store or on louisvuitton.com.';
   const saving = (r) => +r.retail > +r.price && +r.price > 0 ? +r.retail - +r.price : 0;
   const sizeNum = (v) => { const m = String(v || '').match(/[\d.]+/); return m ? +m[0] : null; };
   const byWant = (a, b) => (+a.want || 1e9) - (+b.want || 1e9);
@@ -895,13 +897,13 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     if (k === 'disc') { num.className = 'num ok'; num.append(document.createTextNode(money(r.price)), el('small', null, 'save ' + money(Math.round(saving(r))))); lbl.append(pill(k), document.createTextNode(Math.round(saving(r) / r.retail * 100) + '% off retail at ' + r.site)); }
     else if (k === 'full') { num.textContent = money(r.price); lbl.append(pill(k), document.createTextNode('Same as retail at ' + r.site)); }
     else if (+r.price > 0) { num.textContent = money(r.price); lbl.append(pill(k), document.createTextNode(k === 'unconf' ? 'Last seen at ' + r.site : 'Last discount price')); }
-    else { num.textContent = '—'; lbl.append(pill(k), document.createTextNode('Not found at a discount site yet')); }
+    else { num.textContent = '—'; lbl.append(pill(k), document.createTextNode(isLV(r) ? 'Only sold by Louis Vuitton' : 'Not found at a discount site yet')); }
     const rv = $('dRet'); rv.textContent = +r.retail > 0 ? money(r.retail) : 'Not known'; rv.className = 'v' + (!inStock && +r.retail > 0 ? ' blue' : '');
     $('dRetBtn').replaceChildren(okUrl(r.retailLink) ? ext(r.retailLink, 'rbtn', 'Buy at ' + (r.retailSite || 'retail') + ' ↗') : '');
     $('dChecked').textContent = r.checked ? 'Checked ' + r.checked : '';
     const box = $('dRows'); box.replaceChildren();
     const L = listings(r);
-    if (!L.length) box.append(el('div', 'dnote', 'No discount site carries this one yet.'));
+    if (!L.length) box.append(el('div', 'dnote' + (isLV(r) ? ' lvn' : ''), isLV(r) ? LVNOTE : 'No discount site carries this one yet.'));
     L.forEach((o, n) => {
       const best = n === 0 && o.stock === 'ok';
       const a = ext(o.link, 'srow glass hov' + (best ? ' best' : ''));
@@ -967,7 +969,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     $('dRet').closest('.retailbox').hidden = true; $('dRetBtn').replaceChildren();
     $('dChecked').textContent = buy.checked ? 'Checked ' + buy.checked : '';
     const box = $('dRows'); box.replaceChildren();
-    if (!rows.length) box.append(el('div', 'dnote', 'No discount site carries this one right now.'));
+    if (!rows.length) box.append(el('div', 'dnote' + (isLV(o) ? ' lvn' : ''), isLV(o) ? LVNOTE : 'No discount site carries this one right now.'));
     rows.forEach((x, n) => {
       const top = n === 0 && x.stock === 'ok', a = ext(x.link, 'srow glass hov' + (top ? ' best' : ''));
       const left = el('div'), sn = el('div', 'sn'); if (SICON[x.site]) sn.append(img(SICON[x.site])); sn.append(document.createTextNode(x.site));
