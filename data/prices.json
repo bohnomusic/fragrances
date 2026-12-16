@@ -180,7 +180,7 @@
   },
   {
     "id": "speed-legends",
-    "want": 3,
+    "want": 5,
     "onlist": true,
     "fragrance": "Speed Legends",
     "house": "Ex Nihilo",
@@ -327,7 +327,7 @@
   },
   {
     "id": "carlisle",
-    "want": 5,
+    "want": 6,
     "onlist": true,
     "fragrance": "Carlisle",
     "house": "Parfums de Marly",
@@ -502,7 +502,7 @@
   },
   {
     "id": "ormonde-man",
-    "want": 6,
+    "want": 7,
     "onlist": true,
     "fragrance": "Ormonde Man Parfum",
     "house": "Ormonde Jayne",
@@ -613,7 +613,7 @@
   },
   {
     "id": "lhomme-ideal-cologne-forte",
-    "want": 7,
+    "want": 8,
     "onlist": true,
     "fragrance": "L'Homme Idéal Cologne Forte",
     "house": "Guerlain",
@@ -668,7 +668,7 @@
   },
   {
     "id": "sages-rose",
-    "want": 8,
+    "want": 9,
     "onlist": true,
     "fragrance": "Sage's Rose",
     "house": "Tsu Lange Yor",
@@ -747,7 +747,7 @@
   },
   {
     "id": "amyris-homme",
-    "want": 9,
+    "want": 10,
     "onlist": true,
     "fragrance": "Amyris Homme EDT",
     "house": "Maison Francis Kurkdjian",
@@ -856,7 +856,7 @@
   },
   {
     "id": "nashi-toro",
-    "want": 10,
+    "want": 11,
     "onlist": true,
     "fragrance": "Nashi Toro",
     "house": "ānti",
@@ -935,7 +935,7 @@
   },
   {
     "id": "torino22",
-    "want": 11,
+    "want": 12,
     "onlist": true,
     "fragrance": "Torino22",
     "house": "Xerjoff",
@@ -1079,7 +1079,7 @@
   },
   {
     "id": "hibiscus-mahajad",
-    "want": 12,
+    "want": 13,
     "onlist": true,
     "fragrance": "Hibiscus Mahajád",
     "house": "Maison Crivelli",
@@ -1213,7 +1213,7 @@
   },
   {
     "id": "wake-up-world",
-    "want": 13,
+    "want": 14,
     "onlist": true,
     "fragrance": "Wake Up World",
     "house": "Parle Moi de Parfum",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "les-dieux-aux-bains",
-    "want": 14,
+    "want": 15,
     "onlist": true,
     "fragrance": "Les Dieux aux Bains",
     "house": "Hellenist",
@@ -1365,7 +1365,7 @@
   },
   {
     "id": "arabians-tonka",
-    "want": 15,
+    "want": 16,
     "onlist": true,
     "fragrance": "Arabians Tonka",
     "house": "Montale",
@@ -1553,7 +1553,7 @@
   },
   {
     "id": "liwa",
-    "want": 16,
+    "want": 17,
     "onlist": true,
     "fragrance": "Liwa Extrait",
     "house": "Widian",
@@ -1659,7 +1659,7 @@
   },
   {
     "id": "vibrato",
-    "want": 17,
+    "want": 3,
     "onlist": true,
     "fragrance": "Vibrato",
     "house": "Sospiro",
@@ -3042,7 +3042,7 @@
   },
   {
     "id": "town-country",
-    "want": 32,
+    "want": 33,
     "onlist": true,
     "fragrance": "Town & Country",
     "house": "Clive Christian",
@@ -3211,7 +3211,7 @@
   },
   {
     "id": "clive-1872-men",
-    "want": 33,
+    "want": 34,
     "onlist": true,
     "fragrance": "1872 For Men",
     "house": "Clive Christian",
@@ -3415,7 +3415,7 @@
   },
   {
     "id": "loewe-7-cobalt",
-    "want": 34,
+    "want": 35,
     "onlist": true,
     "fragrance": "Loewe 7 Cobalt",
     "house": "Loewe",
@@ -3488,7 +3488,7 @@
   },
   {
     "id": "reserve-exclusif",
-    "want": 35,
+    "want": 36,
     "onlist": true,
     "fragrance": "Reserve Exclusif",
     "house": "Vivamor Parfums",
@@ -3559,7 +3559,7 @@
   },
   {
     "id": "plum-in-cognac",
-    "want": 36,
+    "want": 37,
     "onlist": true,
     "fragrance": "Plum in Cognac",
     "house": "Scents of Wood",
@@ -3658,7 +3658,7 @@
   },
   {
     "id": "cape-heartache",
-    "want": 37,
+    "want": 38,
     "onlist": true,
     "fragrance": "Cape Heartache",
     "house": "Imaginary Authors",
@@ -3731,7 +3731,7 @@
   },
   {
     "id": "edge-of-eden",
-    "want": 38,
+    "want": 39,
     "onlist": true,
     "fragrance": "Edge of Eden Extrait",
     "house": "Day Three",
@@ -3818,7 +3818,7 @@
   },
   {
     "id": "african-rooibos",
-    "want": 39,
+    "want": 40,
     "onlist": true,
     "fragrance": "African Rooibos",
     "house": "Chris Collins",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "grand-soir",
-    "want": 40,
+    "want": 41,
     "onlist": true,
     "fragrance": "Grand Soir",
     "house": "Maison Francis Kurkdjian",
@@ -4016,7 +4016,7 @@
   },
   {
     "id": "beau-de-jour",
-    "want": 41,
+    "want": 42,
     "onlist": true,
     "fragrance": "Beau de Jour EDP",
     "house": "Tom Ford",
@@ -4142,7 +4142,7 @@
   },
   {
     "id": "fall-of-phaeton",
-    "want": 42,
+    "want": 43,
     "onlist": true,
     "fragrance": "Fall of Phaeton",
     "house": "Argos",
@@ -4248,7 +4248,7 @@
   },
   {
     "id": "einstein-quantum",
-    "want": 43,
+    "want": 44,
     "onlist": true,
     "fragrance": "Albert Einstein Quantum",
     "house": "Atralia",
@@ -4331,7 +4331,7 @@
   },
   {
     "id": "chemin-damande",
-    "want": 44,
+    "want": 45,
     "onlist": true,
     "fragrance": "Chemin d'Amande",
     "house": "Une Nuit Nomade",
@@ -4388,7 +4388,7 @@
   },
   {
     "id": "desired-earth",
-    "want": 45,
+    "want": 46,
     "onlist": true,
     "fragrance": "Desired Earth",
     "house": "The Harmonist",
@@ -4491,7 +4491,7 @@
   },
   {
     "id": "ani",
-    "want": 46,
+    "want": 47,
     "onlist": true,
     "fragrance": "Ani",
     "house": "Nishane",
@@ -4650,7 +4650,7 @@
   },
   {
     "id": "game-of-spades-wildcard",
-    "want": 47,
+    "want": 48,
     "onlist": true,
     "fragrance": "Game of Spades Wildcard",
     "house": "Jo Milano",
@@ -4780,7 +4780,7 @@
   },
   {
     "id": "blazing-mr-sam",
-    "want": 48,
+    "want": 49,
     "onlist": true,
     "fragrance": "The Blazing Mr Sam",
     "house": "Penhaligon's",
@@ -4857,7 +4857,7 @@
   },
   {
     "id": "torino24",
-    "want": 49,
+    "want": 50,
     "onlist": true,
     "fragrance": "Torino24",
     "house": "Xerjoff",
@@ -5000,7 +5000,7 @@
   },
   {
     "id": "every-storm-a-serenade",
-    "want": 50,
+    "want": 51,
     "onlist": true,
     "fragrance": "Every Storm a Serenade",
     "house": "Imaginary Authors",
@@ -5059,7 +5059,7 @@
   },
   {
     "id": "lustre",
-    "want": 51,
+    "want": 52,
     "onlist": true,
     "fragrance": "Lustre",
     "house": "Amouage",
@@ -5196,7 +5196,7 @@
   },
   {
     "id": "montri",
-    "want": 52,
+    "want": 53,
     "onlist": true,
     "fragrance": "Montri",
     "house": "Parfums Dusita",
@@ -5312,7 +5312,7 @@
   },
   {
     "id": "reef-33",
-    "want": 53,
+    "want": 54,
     "onlist": true,
     "fragrance": "Reef 33",
     "house": "Reef Perfumes",
@@ -5391,7 +5391,7 @@
   },
   {
     "id": "tonka-kumaru",
-    "want": 54,
+    "want": 55,
     "onlist": true,
     "fragrance": "Tonka Kumaru",
     "house": "Atelier Materi",
@@ -5470,7 +5470,7 @@
   },
   {
     "id": "leau-dissey-ph",
-    "want": 55,
+    "want": 56,
     "onlist": true,
     "fragrance": "L'Eau d'Issey Pour Homme EDT",
     "house": "Issey Miyake",
@@ -5600,7 +5600,7 @@
   },
   {
     "id": "tygar",
-    "want": 56,
+    "want": 57,
     "onlist": true,
     "fragrance": "Tygar",
     "house": "Bvlgari",
@@ -5675,7 +5675,7 @@
   },
   {
     "id": "blue-sapphire",
-    "want": 57,
+    "want": 58,
     "onlist": true,
     "fragrance": "Blue Sapphire",
     "house": "Boadicea the Victorious",
@@ -5804,7 +5804,7 @@
   },
   {
     "id": "blue-sapphire-supercharged",
-    "want": 58,
+    "want": 59,
     "onlist": true,
     "fragrance": "Blue Sapphire Supercharged",
     "house": "Boadicea the Victorious",
@@ -5924,7 +5924,7 @@
   },
   {
     "id": "onyx-silver",
-    "want": 59,
+    "want": 60,
     "onlist": true,
     "fragrance": "Onyx Silver",
     "house": "Khadlaj",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "adg-profondo-edp",
-    "want": 60,
+    "want": 61,
     "onlist": true,
     "fragrance": "Acqua di Giò Profondo EDP (2024)",
     "house": "Giorgio Armani",
@@ -6140,7 +6140,7 @@
   },
   {
     "id": "earl-grey-cucumber",
-    "want": 61,
+    "want": 62,
     "onlist": true,
     "fragrance": "Earl Grey & Cucumber",
     "house": "Jo Malone",
@@ -6209,7 +6209,7 @@
   },
   {
     "id": "mimosa-cardamom",
-    "want": 62,
+    "want": 63,
     "onlist": true,
     "fragrance": "Mimosa & Cardamom",
     "house": "Jo Malone",
@@ -6314,7 +6314,7 @@
   },
   {
     "id": "pasha-parfum",
-    "want": 63,
+    "want": 64,
     "onlist": true,
     "fragrance": "Pasha de Cartier Parfum",
     "house": "Cartier",
@@ -6393,7 +6393,7 @@
   },
   {
     "id": "brunello-cucinelli-ph",
-    "want": 64,
+    "want": 65,
     "onlist": true,
     "fragrance": "Brunello Cucinelli Pour Homme",
     "house": "Brunello Cucinelli",
@@ -6478,7 +6478,7 @@
   },
   {
     "id": "y-elixir",
-    "want": 65,
+    "want": 66,
     "onlist": true,
     "fragrance": "Y Elixir",
     "house": "Yves Saint Laurent",
@@ -6584,7 +6584,7 @@
   },
   {
     "id": "lucius",
-    "want": 66,
+    "want": 67,
     "onlist": true,
     "fragrance": "Lucius",
     "house": "Fragrance du Bois",
@@ -6683,7 +6683,7 @@
   },
   {
     "id": "mystic-bliss",
-    "want": 67,
+    "want": 68,
     "onlist": true,
     "fragrance": "Mystic Bliss",
     "house": "Goldfield & Banks",
@@ -6832,7 +6832,7 @@
   },
   {
     "id": "african-leather",
-    "want": 68,
+    "want": 69,
     "onlist": true,
     "fragrance": "African Leather",
     "house": "Memo Paris",
@@ -6984,7 +6984,7 @@
   },
   {
     "id": "adg-absolu",
-    "want": 69,
+    "want": 70,
     "onlist": true,
     "fragrance": "Acqua di Giò Absolu",
     "house": "Giorgio Armani",
@@ -7099,7 +7099,7 @@
   },
   {
     "id": "perfect-life",
-    "want": 70,
+    "want": 71,
     "onlist": true,
     "fragrance": "Perfect Life",
     "house": "Bujairami",
@@ -7150,7 +7150,7 @@
   },
   {
     "id": "terre-dhermes",
-    "want": 71,
+    "want": 72,
     "onlist": true,
     "fragrance": "Terre d'Hermès EDT",
     "house": "Hermès",
@@ -7298,7 +7298,7 @@
   },
   {
     "id": "explorer-extreme",
-    "want": 72,
+    "want": 73,
     "onlist": true,
     "fragrance": "Explorer Extreme",
     "house": "Montblanc",
@@ -7420,7 +7420,7 @@
   },
   {
     "id": "explorer-infinite",
-    "want": 73,
+    "want": 32,
     "onlist": true,
     "fragrance": "Explorer Infinite",
     "house": "Montblanc",
