@@ -25,7 +25,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - index.html is the whole site (plain JavaScript, one file, no build step).
 - CNAME, .nojekyll, assets/paul.jpg.
 - extension/ is the Chrome extension (see Checklists, step 4). Paul's copy lives on his Mac and is loaded unpacked, so after changing it send him a new zip and have him click the reload arrow on chrome://extensions.
-- data/prices.json (81 fragrances, Lira added Dec 13 2026), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
+- data/prices.json (81 fragrances, Lira added Dec 13 2026, full price and size check Dec 20 2026), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (49 owned bottles from Paul's Fragrantica "Perfumes I Have" shelf).
 
 ## What is live now (Dec 12 2026)
 - Header "Bohno's Wantlist".
@@ -142,6 +142,16 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - A listing at a checked store that the search did not find again is kept as Not confirmed (or stays Sold out if it already was).
 - Owned bottles have their own pages at #/o/<fid> (renderOwnedDetail, Dec 13 2026). Same layout as a wantlist fragrance but no retail box and no gift box, back link goes to Already own, the big number is the lowest in-stock price to buy again. Already own cards open these pages and show Buy again from $X. Bottles Paul moved over with I own this still open #/f/<id>.
 - Owned bottles get price checks too. data/owned.json entries carry buy {size, checked, listings} (the most common full bottle size across stores, prefer 100 ml).
+
+### Size rule and the Dec 20 2026 full check (repeat this way)
+- Paul's rule Dec 20 2026. Every wantlist fragrance shows the BIGGEST full bottle the brand makes. A size counts when at least two stores list it, or the old data already had it (one store alone can be a mislabel, Dec 20 skipped Torino22 and Torino24 100 ml, Explorer Infinite and Explorer Extreme 200 ml, Y Elixir 100 ml, Pasha Parfum 150 ml, all seen only at AuraFragrance or Olfactory Factory). No refills, sets, samples or decants. Clones ("Inspired by", Bujairami versions of other brands) never count.
+- Retail for a new size is the Parfums Raffy price (Raffy sells at retail), else the median of the stores' compare-at prices when two or more stores give one, else Not known.
+- Scripts in tools/. shopify-check.js (15 Shopify stores plus Venba, uses the store's normal /search page and /search/suggest.json, then /products/HANDLE.js). store-check-ld.js (FragranceNet with a hidden same-site frame for search and JSON-LD ProductGroup for sizes, FragranceX .item-lhs rows). store-check-generic.js (eDiscountPerfumes). Each fills window.__BW, saved per store in localStorage bwcheck, then window.bwPick(targets) gives one line per fragrance. The browser allows about 9 tabs at once, so run stores in batches of 8.
+- Venba Fragrance (Paul's favorite). Its /search/suggest.json and /products.json answer 403, but its normal shop search page /search?type=product&q= and /products/HANDLE.js work. Use mode html with about 1 second between requests (about 6 minutes for the list). Never get around the 403 endpoints.
+- FragranceNet prices are stored as the price with coupon (about 35 percent off) when the rendered product page shows Price with Coupon, read in a hidden frame per listing. The raw page only has the regular price.
+- Gift Express, BeautyLiv and The Perfume Spot. Their search did not give links to the script, so only their known listing pages were rechecked (JSON-LD). Jomashop and Perfume.com pages have no JSON-LD, their old listings stay as Not confirmed when the size still matches. MaxAroma answers 403 to the browser, leave it.
+- Known wrong matches to drop. Nishane Ani X (not Ani), Ormonde Woman, Clive Christian 1872 for Women and 1872 Basil, Speed Legends Le Mans Classic, any listing far under the others (a $39.99 Terre d'Hermes 200 ml at Beauty House).
+- Still found nowhere on Dec 20 2026 (kept as before). Sage's Rose, Wake Up World, Lust Oud Delice, Soie Malaquais, African Rooibos.
 
 ### Before every push
 - Local test with python3 -m http.server and Playwright, no page errors.
