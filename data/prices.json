@@ -1940,114 +1940,210 @@
     "about": "Saffron and bergamot open with a bold, warm sparkle. Oud, rose and leather make the heart rich and a little dark. Tonka and cane sugar sweeten the base with amber and musk. Strong and long lasting, best for cold nights."
   },
   {
-    "id": "liwa",
+    "id": "decision",
     "want": 19,
     "onlist": true,
-    "fragrance": "Liwa Extrait",
-    "house": "Widian",
-    "size": "50 ml",
-    "site": "Venba Fragrance",
-    "price": 295.0,
-    "retail": 295,
+    "fragrance": "Decision",
+    "house": "Amouage",
+    "size": "100 ml",
+    "site": "Olfactory Factory LLC",
+    "price": 379.0,
+    "retail": 395,
     "bottle": "Boxed",
     "status": "In stock",
     "stock": "ok",
-    "checked": "Dec 20",
-    "link": "https://www.venbafragrance.com/products/widian-liwa-extrait-1-7-oz?variant=46334964957406",
+    "checked": "Dec 21",
+    "link": "https://www.olfactoryfactoryllc.com/products/amouage-decision?variant=42526431281211",
     "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.44112.webp",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.103892.webp",
     "options": [
       {
-        "site": "Olfactory Factory LLC",
-        "price": 129.0,
-        "size": "50 ml",
+        "site": "ZGO Perfumery",
+        "price": 395.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://zgoperfumery.com/products/amouage-decision-eau-de-parfum?variant=51268145217839",
+        "status": "In stock"
+      },
+      {
+        "site": "eDiscountPerfumes",
+        "price": 351.99,
+        "size": "100 ml",
         "bottle": "Tester with cap",
         "stock": "bad",
-        "link": "https://www.olfactoryfactoryllc.com/products/widian-velvet-collection-liwa-50ml?variant=41841731829819",
+        "link": "https://ediscountperfumes.com/amouage-decision-3-4-oz-eau-de-parfum-spray-for-men-brand-new-tester-w-cap/",
         "status": "Sold out"
       },
       {
-        "site": "AuraFragrance",
-        "price": 189.98,
-        "size": "50 ml",
+        "site": "Fragrance Flex",
+        "price": 374.43,
+        "size": "100 ml",
         "bottle": "Boxed",
         "stock": "bad",
-        "link": "https://www.aurafragrance.com/products/liwa-widian-sapphire-collection-unisex-parfum",
+        "link": "https://fragflex.com/products/amouagedecision-man?variant=45279595757625",
+        "status": "Sold out"
+      },
+      {
+        "site": "Venba Fragrance",
+        "price": 379.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.venbafragrance.com/products/amouage-decision-edp?variant=48392168997086",
+        "status": "Sold out"
+      },
+      {
+        "site": "Parfums Raffy",
+        "price": 395.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://parfumsraffy.com/products/amouage-decision?variant=47761593860328",
         "status": "Sold out"
       }
     ],
     "retailSite": "",
     "retailLink": "",
-    "fid": 44112,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Widian/liwa-extrait-de-parfum",
+    "fid": 103892,
+    "fragUrl": "https://www.fragrantica.com/perfume/Amouage/Decision-103892.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Amouage/decision",
     "accords": [
-      "Oriental",
       "Spicy",
-      "Sweet",
       "Woody",
-      "Floral"
+      "Smoky",
+      "Resinous",
+      "Fresh"
     ],
     "notes": {
       "top": [
         {
-          "n": "Saffron",
-          "img": "https://media.parfumo.com/notes_png/ba/ba_1940048892689612dd5a157038c42b448395501d_1200.png"
-        },
-        {
-          "n": "Artemisia",
-          "img": "https://media.parfumo.com/notes_png/dc/dc_2adb35bf75b264d1b544054f84f1d85269d474de_1200.png"
+          "n": "Pink pepper",
+          "img": "https://media.parfumo.com/notes_png/fb/fb_d8f4a8ec9391c455de9dad870411ddf1bacf074f_1200.png"
         },
         {
           "n": "Bergamot",
           "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
         },
         {
-          "n": "Jasmine",
-          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+          "n": "Cardamom",
+          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
         }
       ],
       "mid": [
         {
-          "n": "Amberwood",
-          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+          "n": "Frankincense",
+          "img": "https://media.parfumo.com/notes_png/90/90_87bd8850f13417f9218ff7061e6ec8bc5a141da0_1200.png"
         },
         {
-          "n": "Geranium",
-          "img": "https://media.parfumo.com/notes_png/0b/0b_52ac66c87ceef9014846e5d3c56ef248d76e45c4_1200.png"
+          "n": "Juniper berry",
+          "img": "https://media.parfumo.com/notes_png/22/22_30f004af8c5e505c0cd01e0c88031f30025fbdce_1200.png"
         },
         {
-          "n": "White blossoms",
-          "img": "https://media.parfumo.com/notes_png/e0/e0_5895b0a0e46a8a44b344b70a0f06f8ff50e7524f_1200.png"
+          "n": "Myrrh",
+          "img": "https://media.parfumo.com/notes_png/e7/e7_90df9248dc86863bcf070b9efe332e2a2a68097b_1200.png"
         }
       ],
       "base": [
         {
-          "n": "Cedarwood",
-          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+          "n": "Atlas cedar",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_0c859edc14648ab5d70d47699582f2c8e9479c6b_1200.png"
         },
         {
-          "n": "Oud",
-          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
+          "n": "Vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
         },
         {
           "n": "Patchouli",
           "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
-        },
-        {
-          "n": "Sandalwood",
-          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
-        },
-        {
-          "n": "Vetiver",
-          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
         }
       ]
     },
-    "about": "Rich saffron and jasmine open with a golden, slightly herbal warmth from artemisia. Amberwood and white florals keep the heart smooth and glowing. Oud, sandalwood and patchouli give it a deep, luxurious base. A statement scent for cool evenings and special occasions."
+    "about": "Pink pepper, bergamot and cardamom give it a bright, peppery start. Frankincense, juniper berry and myrrh bring a cool, smoky incense heart. Cedar, vanilla and patchouli settle it into a dry, woody base with a soft sweet edge. A sharp incense scent for cool days and evenings out."
+  },
+  {
+    "id": "velour",
+    "want": 20,
+    "onlist": true,
+    "fragrance": "Velour",
+    "house": "27.9 Fragrance",
+    "size": "50 ml",
+    "site": "Venba Fragrance",
+    "price": 170.0,
+    "retail": null,
+    "bottle": "Boxed",
+    "status": "Sold out",
+    "stock": "bad",
+    "checked": "Dec 21",
+    "link": "https://www.venbafragrance.com/products/27-9-velour-edp?variant=48639278973150",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.128972.webp",
+    "options": [],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 128972,
+    "fragUrl": "https://www.fragrantica.com/perfume/27-9/Velour-128972.html",
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/27-9-fragrance/velour-1",
+    "accords": [
+      "Sweet",
+      "Gourmand",
+      "Spicy",
+      "Synthetic",
+      "Oriental"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Caramelized almond",
+          "img": "https://media.parfumo.com/notes_png/25/25_7c9d7a38f060533d89681dd3abeaa708e9260236_1200.png"
+        },
+        {
+          "n": "Cardamom",
+          "img": "https://media.parfumo.com/notes_png/c2/c2_e07abcb98aa68613178b62061adbce276d9a73c1_1200.png"
+        },
+        {
+          "n": "Sri Lankan cinnamon",
+          "img": "https://media.parfumo.com/notes_png/30/30_f70ab2e7b86ea3671e8088aeb933462918bc58b8_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Black rose",
+          "img": "https://media.parfumo.com/notes_png/78/78_9d154e71df2a41d7d916e0fa7069cfd405f11d0e_1200.png"
+        },
+        {
+          "n": "Cognac",
+          "img": "https://media.parfumo.com/notes_png/fd/fd_45c9592ace4983d56e696e824c6aae52e93603ac_1200.png"
+        },
+        {
+          "n": "Spanish cistus",
+          "img": "https://media.parfumo.com/notes_png/68/68_a948cb255e44040541f58ae15e5891a106923d6d_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Ambrox Super",
+          "img": "https://media.parfumo.com/notes_png/c8/c8_7186688cc842283c354c8b067a6cc9f4032c9369_1200.png"
+        },
+        {
+          "n": "Australian sandalwood",
+          "img": "https://media.parfumo.com/notes_png/68/68_0e1b18b39f7d76dad8507423479b60872dd2a97e_1200.png"
+        },
+        {
+          "n": "Bourbon vanilla",
+          "img": "https://media.parfumo.com/notes_png/20/20_e4919c28876ee350587aa495191905c26d0a16a9_1200.png"
+        },
+        {
+          "n": "Tonka bean",
+          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
+        }
+      ]
+    },
+    "about": "Caramelized almond with cardamom and cinnamon opens warm and sweet. Cognac and black rose add depth, with a touch of resinous cistus. Vanilla, sandalwood, tonka and ambrox give it a soft, creamy dry down that sits close. A cozy gourmand for fall and winter nights."
   },
   {
     "id": "royal-reflection",
-    "want": 20,
+    "want": 21,
     "onlist": true,
     "fragrance": "Royal Reflection",
     "house": "Day Three",
@@ -2098,7 +2194,7 @@
   },
   {
     "id": "afternoon-swim",
-    "want": 21,
+    "want": 22,
     "onlist": true,
     "fragrance": "Afternoon Swim",
     "house": "Louis Vuitton",
@@ -2154,7 +2250,7 @@
   },
   {
     "id": "limmensite",
-    "want": 22,
+    "want": 23,
     "onlist": true,
     "fragrance": "L'Immensité",
     "house": "Louis Vuitton",
@@ -2214,7 +2310,7 @@
   },
   {
     "id": "lust-oud-delice",
-    "want": 23,
+    "want": 24,
     "onlist": true,
     "fragrance": "Lust Oud Delice",
     "house": "Chris Collins",
@@ -2289,7 +2385,7 @@
   },
   {
     "id": "atomic-rose",
-    "want": 24,
+    "want": 25,
     "onlist": true,
     "fragrance": "Atomic Rose",
     "house": "Initio",
@@ -2453,7 +2549,7 @@
   },
   {
     "id": "juakm-hedonistic",
-    "want": 25,
+    "want": 26,
     "onlist": true,
     "fragrance": "Jump Up And Kiss Me Hedonistic",
     "house": "Clive Christian",
@@ -2628,7 +2724,7 @@
   },
   {
     "id": "steorra",
-    "want": 26,
+    "want": 27,
     "onlist": true,
     "fragrance": "Above Us, Steorra",
     "house": "Aesop",
@@ -2703,7 +2799,7 @@
   },
   {
     "id": "marrakech-intense",
-    "want": 27,
+    "want": 28,
     "onlist": true,
     "fragrance": "Marrakech Intense",
     "house": "Aesop",
@@ -2788,7 +2884,7 @@
   },
   {
     "id": "attrape-reves",
-    "want": 28,
+    "want": 29,
     "onlist": true,
     "fragrance": "Attrape-Rêves",
     "house": "Louis Vuitton",
@@ -2852,7 +2948,7 @@
   },
   {
     "id": "white-incense",
-    "want": 29,
+    "want": 30,
     "onlist": true,
     "fragrance": "White Incense",
     "house": "Precious Liquid",
@@ -2911,7 +3007,7 @@
   },
   {
     "id": "soie-malaquais",
-    "want": 30,
+    "want": 31,
     "onlist": true,
     "fragrance": "Soie Malaquais",
     "house": "Dries Van Noten",
@@ -2978,7 +3074,7 @@
   },
   {
     "id": "dark-is-night",
-    "want": 31,
+    "want": 32,
     "onlist": true,
     "fragrance": "Dark is Night",
     "house": "Henry Rose",
@@ -3037,7 +3133,7 @@
   },
   {
     "id": "juniper-oud",
-    "want": 32,
+    "want": 33,
     "onlist": true,
     "fragrance": "Juniper Oud",
     "house": "Precious Liquid",
@@ -3114,7 +3210,7 @@
   },
   {
     "id": "oud-roses-auric",
-    "want": 33,
+    "want": 34,
     "onlist": true,
     "fragrance": "Oud & Roses Auric",
     "house": "Ahmed Al Maghribi",
@@ -3212,121 +3308,6 @@
     "about": "Saffron, pepper and orange open with a rich, spiced glow over soft leather. Rose, immortelle and powdery orris make the heart lush and honeyed. Oud, incense and vanilla leave a smoky, luxurious trail. A bold pick for winter nights."
   },
   {
-    "id": "oud-roses",
-    "want": 34,
-    "onlist": true,
-    "fragrance": "Oud & Roses",
-    "house": "Ahmed Al Maghribi",
-    "size": "60 ml",
-    "site": "Gift Express",
-    "price": 39.95,
-    "retail": 85,
-    "bottle": "Boxed",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 20",
-    "link": "https://www.giftexpress.com/oud-and-roses-gxp-14861.html",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.66616.webp",
-    "options": [
-      {
-        "site": "FragranceX",
-        "price": 63.16,
-        "size": "60 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.fragrancex.com/products/ahmed-al-maghribi/ahmed-al-maghribi-oud-and-roses-perfume",
-        "status": "In stock"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 45.34,
-        "size": "60 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/ahmedalmaghribioudroses-woman?variant=44778284449849",
-        "status": "Sold out"
-      },
-      {
-        "site": "FragranceNet",
-        "price": 91.99,
-        "size": "60 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.fragrancenet.com/fragrances/ahmed-al-maghribi/ahmed-al-maghribi-oud-and-roses/eau-de-parfum",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 66616,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/oud-roses-eau-de-parfum",
-    "accords": [
-      "Floral",
-      "Woody",
-      "Oriental",
-      "Spicy",
-      "Sweet"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Lavender",
-          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
-        },
-        {
-          "n": "Lemon",
-          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
-        },
-        {
-          "n": "Peony",
-          "img": "https://media.parfumo.com/notes_png/85/85_95a4b4694f0106eb00b50b336f7ceae6678492bf_1200.png"
-        },
-        {
-          "n": "Turkish rose",
-          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Frankincense",
-          "img": "https://media.parfumo.com/notes_png/90/90_87bd8850f13417f9218ff7061e6ec8bc5a141da0_1200.png"
-        },
-        {
-          "n": "Sandalwood",
-          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
-        },
-        {
-          "n": "White blossoms",
-          "img": "https://media.parfumo.com/notes_png/e0/e0_5895b0a0e46a8a44b344b70a0f06f8ff50e7524f_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Oud",
-          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
-        },
-        {
-          "n": "Amber",
-          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
-        },
-        {
-          "n": "Gaiac wood",
-          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        },
-        {
-          "n": "Oakmoss",
-          "img": "https://media.parfumo.com/notes_png/25/25_13a7b2d617b89bd3cad484bb4edd58ebf005a95f_1200.png"
-        }
-      ]
-    },
-    "about": "Fresh lemon and lavender meet peony and rose for a bright floral start. Frankincense and sandalwood add a soft, warm heart. Oud, amber and oakmoss give it a rich but smooth base. A classic rose and oud for evenings."
-  },
-  {
     "id": "apricot-in-cognac",
     "want": 35,
     "onlist": true,
@@ -3408,8 +3389,253 @@
     "about": "Juicy apricot soaked in warm cognac, brightened by orange and tangerine. Orange blossom and a nutty touch of roasted sesame add depth. Benzoin and sandalwood give it a smooth, glowing finish. A cozy fall and holiday scent."
   },
   {
-    "id": "blonde-amber",
+    "id": "liwa",
     "want": 36,
+    "onlist": true,
+    "fragrance": "Liwa Extrait",
+    "house": "Widian",
+    "size": "50 ml",
+    "site": "Venba Fragrance",
+    "price": 295.0,
+    "retail": 295,
+    "bottle": "Boxed",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 20",
+    "link": "https://www.venbafragrance.com/products/widian-liwa-extrait-1-7-oz?variant=46334964957406",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.44112.webp",
+    "options": [
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 129.0,
+        "size": "50 ml",
+        "bottle": "Tester with cap",
+        "stock": "bad",
+        "link": "https://www.olfactoryfactoryllc.com/products/widian-velvet-collection-liwa-50ml?variant=41841731829819",
+        "status": "Sold out"
+      },
+      {
+        "site": "AuraFragrance",
+        "price": 189.98,
+        "size": "50 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.aurafragrance.com/products/liwa-widian-sapphire-collection-unisex-parfum",
+        "status": "Sold out"
+      }
+    ],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 44112,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Widian/liwa-extrait-de-parfum",
+    "accords": [
+      "Oriental",
+      "Spicy",
+      "Sweet",
+      "Woody",
+      "Floral"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Saffron",
+          "img": "https://media.parfumo.com/notes_png/ba/ba_1940048892689612dd5a157038c42b448395501d_1200.png"
+        },
+        {
+          "n": "Artemisia",
+          "img": "https://media.parfumo.com/notes_png/dc/dc_2adb35bf75b264d1b544054f84f1d85269d474de_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Jasmine",
+          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Amberwood",
+          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+        },
+        {
+          "n": "Geranium",
+          "img": "https://media.parfumo.com/notes_png/0b/0b_52ac66c87ceef9014846e5d3c56ef248d76e45c4_1200.png"
+        },
+        {
+          "n": "White blossoms",
+          "img": "https://media.parfumo.com/notes_png/e0/e0_5895b0a0e46a8a44b344b70a0f06f8ff50e7524f_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Oud",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
+        },
+        {
+          "n": "Patchouli",
+          "img": "https://media.parfumo.com/notes_png/15/15_216f5a044e0c7318aa155a56a5e5ab342d32046e_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "about": "Rich saffron and jasmine open with a golden, slightly herbal warmth from artemisia. Amberwood and white florals keep the heart smooth and glowing. Oud, sandalwood and patchouli give it a deep, luxurious base. A statement scent for cool evenings and special occasions."
+  },
+  {
+    "id": "bal-dafrique-absolu",
+    "want": 37,
+    "onlist": true,
+    "fragrance": "Bal d'Afrique Absolu",
+    "house": "Byredo",
+    "size": "100 ml",
+    "site": "Aromatrail",
+    "price": 345.0,
+    "retail": 400,
+    "bottle": "Tester with cap",
+    "status": "In stock",
+    "stock": "ok",
+    "checked": "Dec 20",
+    "link": "https://www.aromatrail.com/products/byredo-bal-dafrique-absolu-de-parfum?variant=67918191952096",
+    "note": "",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.108421.webp",
+    "options": [
+      {
+        "site": "Olfactory Factory LLC",
+        "price": 365.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.olfactoryfactoryllc.com/products/byredo-parfums-absolu-collection-bal-dafrique?variant=42443154260027",
+        "status": "In stock"
+      },
+      {
+        "site": "ZGO Perfumery",
+        "price": 400.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://zgoperfumery.com/products/byredo-bal-dafrique-absolu-de-parfum?variant=57944757666095",
+        "status": "In stock"
+      },
+      {
+        "site": "FragranceX",
+        "price": 481.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "ok",
+        "link": "https://www.fragrancex.com/products/byredo/byredo-bal-d-afrique-absolu-perfume",
+        "status": "In stock"
+      },
+      {
+        "site": "Beauty House",
+        "price": 299.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://beautyhouse.com/products/byredo-bal-dafrique-absolu-de-parfum-for-everyone?variant=53848370151605",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Nevaeh",
+        "price": 355.0,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragrance-nevaeh.com/products/pre-order-byredo-bal-dafrique-absolu-copy?variant=67720953889075",
+        "status": "Sold out"
+      },
+      {
+        "site": "Fragrance Flex",
+        "price": 359.54,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://fragflex.com/products/byredobaldafriqueabsolu-man?variant=45229585334329",
+        "status": "Sold out"
+      },
+      {
+        "site": "Venba Fragrance",
+        "price": 379.99,
+        "size": "100 ml",
+        "bottle": "Boxed",
+        "stock": "bad",
+        "link": "https://www.venbafragrance.com/products/sample-byredo-parfums-bal-dafrique-absolu-de-parfum?variant=48018059559134",
+        "status": "Sold out"
+      }
+    ],
+    "retailSite": "",
+    "retailLink": "",
+    "fid": 108421,
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Byredo/bal-d-afrique-absolu-de-parfum",
+    "accords": [
+      "Sweet",
+      "Fruity",
+      "Citrus",
+      "Fresh",
+      "Floral"
+    ],
+    "notes": {
+      "top": [
+        {
+          "n": "Blackcurrant",
+          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
+        },
+        {
+          "n": "Bergamot",
+          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
+        },
+        {
+          "n": "Lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Praliné",
+          "img": "https://media.parfumo.com/notes_png/60/60_9820ba7b4c4df80f2d81fdd1a0f43e0e66f2b66c_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Violet",
+          "img": "https://media.parfumo.com/notes_png/62/62_f78041730536d4be02fc8f77bfc9a09c1283d06b_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Black amber",
+          "img": "https://media.parfumo.com/notes_png/26/26_4df357dd1d0b1a8bc2205534cadd01d7acac5be1_1200.png"
+        },
+        {
+          "n": "Cedarwood",
+          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
+        },
+        {
+          "n": "Vetiver",
+          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
+        }
+      ]
+    },
+    "about": "Juicy blackcurrant, bergamot and lemon open with a bright sparkle. Praline and violet make the heart sweeter and softer than the original. Black amber, cedar and vetiver give it a deeper, warmer base. A richer take for fall and winter."
+  },
+  {
+    "id": "blonde-amber",
+    "want": 38,
     "onlist": true,
     "fragrance": "Blonde Amber",
     "house": "Clive Christian",
@@ -3563,7 +3789,7 @@
   },
   {
     "id": "explorer-infinite",
-    "want": 37,
+    "want": 39,
     "onlist": true,
     "fragrance": "Explorer Infinite",
     "house": "Montblanc",
@@ -3654,7 +3880,7 @@
   },
   {
     "id": "town-country",
-    "want": 38,
+    "want": 40,
     "onlist": true,
     "fragrance": "Town & Country",
     "house": "Clive Christian",
@@ -3841,7 +4067,7 @@
   },
   {
     "id": "clive-1872-men",
-    "want": 39,
+    "want": 41,
     "onlist": true,
     "fragrance": "1872 For Men",
     "house": "Clive Christian",
@@ -4045,7 +4271,7 @@
   },
   {
     "id": "loewe-7-cobalt",
-    "want": 40,
+    "want": 42,
     "onlist": true,
     "fragrance": "Loewe 7 Cobalt",
     "house": "Loewe",
@@ -4136,7 +4362,7 @@
   },
   {
     "id": "reserve-exclusif",
-    "want": 41,
+    "want": 43,
     "onlist": true,
     "fragrance": "Reserve Exclusif",
     "house": "Vivamor Parfums",
@@ -4207,7 +4433,7 @@
   },
   {
     "id": "orage",
-    "want": 42,
+    "want": 44,
     "onlist": true,
     "fragrance": "Orage",
     "house": "Louis Vuitton",
@@ -4263,7 +4489,7 @@
   },
   {
     "id": "plum-in-cognac",
-    "want": 43,
+    "want": 45,
     "onlist": true,
     "fragrance": "Plum in Cognac",
     "house": "Scents of Wood",
@@ -4362,7 +4588,7 @@
   },
   {
     "id": "cape-heartache",
-    "want": 44,
+    "want": 46,
     "onlist": true,
     "fragrance": "Cape Heartache",
     "house": "Imaginary Authors",
@@ -4435,7 +4661,7 @@
   },
   {
     "id": "edge-of-eden",
-    "want": 45,
+    "want": 47,
     "onlist": true,
     "fragrance": "Edge of Eden Extrait",
     "house": "Day Three",
@@ -4522,7 +4748,7 @@
   },
   {
     "id": "african-rooibos",
-    "want": 46,
+    "want": 48,
     "onlist": true,
     "fragrance": "African Rooibos",
     "house": "Chris Collins",
@@ -4593,7 +4819,7 @@
   },
   {
     "id": "grand-soir",
-    "want": 47,
+    "want": 49,
     "onlist": true,
     "fragrance": "Grand Soir",
     "house": "Maison Francis Kurkdjian",
@@ -4711,7 +4937,7 @@
   },
   {
     "id": "beau-de-jour",
-    "want": 48,
+    "want": 50,
     "onlist": true,
     "fragrance": "Beau de Jour EDP",
     "house": "Tom Ford",
@@ -4855,7 +5081,7 @@
   },
   {
     "id": "fall-of-phaeton",
-    "want": 49,
+    "want": 51,
     "onlist": true,
     "fragrance": "Fall of Phaeton",
     "house": "Argos",
@@ -4961,7 +5187,7 @@
   },
   {
     "id": "einstein-quantum",
-    "want": 50,
+    "want": 52,
     "onlist": true,
     "fragrance": "Albert Einstein Quantum",
     "house": "Atralia",
@@ -5044,7 +5270,7 @@
   },
   {
     "id": "chemin-damande",
-    "want": 51,
+    "want": 53,
     "onlist": true,
     "fragrance": "Chemin d'Amande",
     "house": "Une Nuit Nomade",
@@ -5101,7 +5327,7 @@
   },
   {
     "id": "desired-earth",
-    "want": 52,
+    "want": 54,
     "onlist": true,
     "fragrance": "Desired Earth",
     "house": "The Harmonist",
@@ -5213,7 +5439,7 @@
   },
   {
     "id": "ani",
-    "want": 53,
+    "want": 55,
     "onlist": true,
     "fragrance": "Ani",
     "house": "Nishane",
@@ -5390,7 +5616,7 @@
   },
   {
     "id": "game-of-spades-wildcard",
-    "want": 54,
+    "want": 56,
     "onlist": true,
     "fragrance": "Game of Spades Wildcard",
     "house": "Jo Milano",
@@ -5475,7 +5701,7 @@
   },
   {
     "id": "blazing-mr-sam",
-    "want": 55,
+    "want": 57,
     "onlist": true,
     "fragrance": "The Blazing Mr Sam",
     "house": "Penhaligon's",
@@ -5570,7 +5796,7 @@
   },
   {
     "id": "torino24",
-    "want": 56,
+    "want": 58,
     "onlist": true,
     "fragrance": "Torino24",
     "house": "Xerjoff",
@@ -5731,7 +5957,7 @@
   },
   {
     "id": "every-storm-a-serenade",
-    "want": 57,
+    "want": 59,
     "onlist": true,
     "fragrance": "Every Storm a Serenade",
     "house": "Imaginary Authors",
@@ -5790,7 +6016,7 @@
   },
   {
     "id": "lustre",
-    "want": 58,
+    "want": 60,
     "onlist": true,
     "fragrance": "Lustre",
     "house": "Amouage",
@@ -5954,7 +6180,7 @@
   },
   {
     "id": "montri",
-    "want": 59,
+    "want": 61,
     "onlist": true,
     "fragrance": "Montri",
     "house": "Parfums Dusita",
@@ -6070,7 +6296,7 @@
   },
   {
     "id": "reef-33",
-    "want": 60,
+    "want": 62,
     "onlist": true,
     "fragrance": "Reef 33",
     "house": "Reef Perfumes",
@@ -6167,7 +6393,7 @@
   },
   {
     "id": "tonka-kumaru",
-    "want": 61,
+    "want": 63,
     "onlist": true,
     "fragrance": "Tonka Kumaru",
     "house": "Atelier Materi",
@@ -6256,7 +6482,7 @@
   },
   {
     "id": "leau-dissey-ph",
-    "want": 62,
+    "want": 64,
     "onlist": true,
     "fragrance": "L'Eau d'Issey Pour Homme EDT",
     "house": "Issey Miyake",
@@ -6368,7 +6594,7 @@
   },
   {
     "id": "tygar",
-    "want": 63,
+    "want": 65,
     "onlist": true,
     "fragrance": "Tygar",
     "house": "Bvlgari",
@@ -6461,7 +6687,7 @@
   },
   {
     "id": "blue-sapphire",
-    "want": 64,
+    "want": 66,
     "onlist": true,
     "fragrance": "Blue Sapphire",
     "house": "Boadicea the Victorious",
@@ -6608,7 +6834,7 @@
   },
   {
     "id": "blue-sapphire-supercharged",
-    "want": 65,
+    "want": 67,
     "onlist": true,
     "fragrance": "Blue Sapphire Supercharged",
     "house": "Boadicea the Victorious",
@@ -6737,7 +6963,7 @@
   },
   {
     "id": "onyx-silver",
-    "want": 66,
+    "want": 68,
     "onlist": true,
     "fragrance": "Onyx Silver",
     "house": "Khadlaj",
@@ -6822,7 +7048,7 @@
   },
   {
     "id": "adg-profondo-edp",
-    "want": 67,
+    "want": 69,
     "onlist": true,
     "fragrance": "Acqua di Giò Profondo EDP (2024)",
     "house": "Giorgio Armani",
@@ -6953,7 +7179,7 @@
   },
   {
     "id": "earl-grey-cucumber",
-    "want": 68,
+    "want": 70,
     "onlist": true,
     "fragrance": "Earl Grey & Cucumber",
     "house": "Jo Malone",
@@ -7049,7 +7275,7 @@
   },
   {
     "id": "mimosa-cardamom",
-    "want": 69,
+    "want": 71,
     "onlist": true,
     "fragrance": "Mimosa & Cardamom",
     "house": "Jo Malone",
@@ -7190,7 +7416,7 @@
   },
   {
     "id": "pasha-parfum",
-    "want": 70,
+    "want": 72,
     "onlist": true,
     "fragrance": "Pasha de Cartier Parfum",
     "house": "Cartier",
@@ -7314,7 +7540,7 @@
   },
   {
     "id": "brunello-cucinelli-ph",
-    "want": 71,
+    "want": 73,
     "onlist": true,
     "fragrance": "Brunello Cucinelli Pour Homme",
     "house": "Brunello Cucinelli",
@@ -7399,7 +7625,7 @@
   },
   {
     "id": "y-elixir",
-    "want": 72,
+    "want": 74,
     "onlist": true,
     "fragrance": "Y Elixir",
     "house": "Yves Saint Laurent",
@@ -7532,7 +7758,7 @@
   },
   {
     "id": "lucius",
-    "want": 73,
+    "want": 75,
     "onlist": true,
     "fragrance": "Lucius",
     "house": "Fragrance du Bois",
@@ -7640,7 +7866,7 @@
   },
   {
     "id": "mystic-bliss",
-    "want": 74,
+    "want": 76,
     "onlist": true,
     "fragrance": "Mystic Bliss",
     "house": "Goldfield & Banks",
@@ -7798,7 +8024,7 @@
   },
   {
     "id": "african-leather",
-    "want": 75,
+    "want": 77,
     "onlist": true,
     "fragrance": "African Leather",
     "house": "Memo Paris",
@@ -7923,7 +8149,7 @@
   },
   {
     "id": "adg-absolu",
-    "want": 76,
+    "want": 78,
     "onlist": true,
     "fragrance": "Acqua di Giò Absolu",
     "house": "Giorgio Armani",
@@ -8011,7 +8237,7 @@
   },
   {
     "id": "perfect-life",
-    "want": 77,
+    "want": 79,
     "onlist": true,
     "fragrance": "Perfect Life",
     "house": "Bujairami",
@@ -8062,7 +8288,7 @@
   },
   {
     "id": "terre-dhermes",
-    "want": 78,
+    "want": 80,
     "onlist": true,
     "fragrance": "Terre d'Hermès EDT",
     "house": "Hermès",
@@ -8210,7 +8436,7 @@
   },
   {
     "id": "explorer-extreme",
-    "want": 79,
+    "want": 81,
     "onlist": true,
     "fragrance": "Explorer Extreme",
     "house": "Montblanc",
@@ -8358,147 +8584,8 @@
     "about": "Bergamot and sage open fresh and aromatic. A warm amber woods heart with patchouli adds depth. Vetiver and soft leather give it a stronger, darker finish. A versatile evening scent."
   },
   {
-    "id": "bal-dafrique-absolu",
-    "want": 80,
-    "onlist": false,
-    "fragrance": "Bal d'Afrique Absolu",
-    "house": "Byredo",
-    "size": "100 ml",
-    "site": "Aromatrail",
-    "price": 345.0,
-    "retail": 400,
-    "bottle": "Tester with cap",
-    "status": "In stock",
-    "stock": "ok",
-    "checked": "Dec 20",
-    "link": "https://www.aromatrail.com/products/byredo-bal-dafrique-absolu-de-parfum?variant=67918191952096",
-    "note": "",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.108421.webp",
-    "options": [
-      {
-        "site": "Olfactory Factory LLC",
-        "price": 365.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.olfactoryfactoryllc.com/products/byredo-parfums-absolu-collection-bal-dafrique?variant=42443154260027",
-        "status": "In stock"
-      },
-      {
-        "site": "ZGO Perfumery",
-        "price": 400.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://zgoperfumery.com/products/byredo-bal-dafrique-absolu-de-parfum?variant=57944757666095",
-        "status": "In stock"
-      },
-      {
-        "site": "FragranceX",
-        "price": 481.99,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "ok",
-        "link": "https://www.fragrancex.com/products/byredo/byredo-bal-d-afrique-absolu-perfume",
-        "status": "In stock"
-      },
-      {
-        "site": "Beauty House",
-        "price": 299.99,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://beautyhouse.com/products/byredo-bal-dafrique-absolu-de-parfum-for-everyone?variant=53848370151605",
-        "status": "Sold out"
-      },
-      {
-        "site": "Fragrance Nevaeh",
-        "price": 355.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragrance-nevaeh.com/products/pre-order-byredo-bal-dafrique-absolu-copy?variant=67720953889075",
-        "status": "Sold out"
-      },
-      {
-        "site": "Fragrance Flex",
-        "price": 359.54,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://fragflex.com/products/byredobaldafriqueabsolu-man?variant=45229585334329",
-        "status": "Sold out"
-      },
-      {
-        "site": "Venba Fragrance",
-        "price": 379.99,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.venbafragrance.com/products/sample-byredo-parfums-bal-dafrique-absolu-de-parfum?variant=48018059559134",
-        "status": "Sold out"
-      }
-    ],
-    "retailSite": "",
-    "retailLink": "",
-    "fid": 108421,
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Byredo/bal-d-afrique-absolu-de-parfum",
-    "accords": [
-      "Sweet",
-      "Fruity",
-      "Citrus",
-      "Fresh",
-      "Floral"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Blackcurrant",
-          "img": "https://media.parfumo.com/notes_png/cc/cc_808ab0bce86c81ca32372d6b5bc580aa175a7dbb_1200.png"
-        },
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Lemon",
-          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Praliné",
-          "img": "https://media.parfumo.com/notes_png/60/60_9820ba7b4c4df80f2d81fdd1a0f43e0e66f2b66c_1200.png"
-        },
-        {
-          "n": "Musk",
-          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
-        },
-        {
-          "n": "Violet",
-          "img": "https://media.parfumo.com/notes_png/62/62_f78041730536d4be02fc8f77bfc9a09c1283d06b_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Black amber",
-          "img": "https://media.parfumo.com/notes_png/26/26_4df357dd1d0b1a8bc2205534cadd01d7acac5be1_1200.png"
-        },
-        {
-          "n": "Cedarwood",
-          "img": "https://media.parfumo.com/notes_png/58/58_e9b965c0c7b7efc501676986f5ee5507de92fb56_1200.png"
-        },
-        {
-          "n": "Vetiver",
-          "img": "https://media.parfumo.com/notes_png/db/db_7f1298c4b9d0d979d6a932d38e56ee2f3223955a_1200.png"
-        }
-      ]
-    },
-    "about": "Juicy blackcurrant, bergamot and lemon open with a bright sparkle. Praline and violet make the heart sweeter and softer than the original. Black amber, cedar and vetiver give it a deeper, warmer base. A richer take for fall and winter."
-  },
-  {
     "id": "br540-extrait",
-    "want": 81,
+    "want": 82,
     "onlist": false,
     "fragrance": "Baccarat Rouge 540 Extrait",
     "house": "Maison Francis Kurkdjian",

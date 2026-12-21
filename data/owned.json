@@ -3562,97 +3562,6 @@
     }
   },
   {
-    "fid": 74214,
-    "house": "Nikos",
-    "fragrance": "Sculpture Parfum",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.74214.webp",
-    "link": "https://www.fragrantica.com/perfume/Nikos/Sculpture-Parfum-74214.html",
-    "buy": {
-      "size": "100 ml",
-      "checked": "Dec 13",
-      "listings": [
-        {
-          "site": "Arvella Fragrance",
-          "price": 61.0,
-          "size": "100 ml",
-          "bottle": "Boxed",
-          "stock": "bad",
-          "link": "https://arvellafragrance.com/products/sculpture?variant=45959500005567",
-          "status": "Sold out"
-        }
-      ]
-    },
-    "parfumoUrl": "https://www.parfumo.com/Perfumes/Nikos/sculpture-parfum",
-    "accords": [
-      "Fresh",
-      "Floral",
-      "Sweet",
-      "Citrus",
-      "Creamy"
-    ],
-    "notes": {
-      "top": [
-        {
-          "n": "Orange blossom",
-          "img": "https://media.parfumo.com/notes_png/77/77_b9e4b4fbf9f4b0465347763a7ff981dd3d336094_1200.png"
-        },
-        {
-          "n": "Lemon",
-          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
-        },
-        {
-          "n": "Bergamot",
-          "img": "https://media.parfumo.com/notes_png/ab/ab_4bf90f62ca74630b24f6a16079bdee257c7f677b_1200.png"
-        },
-        {
-          "n": "Coriander",
-          "img": "https://media.parfumo.com/notes_png/87/87_7e10bbe6f70958e076611458958abab7d9cb4d42_1200.png"
-        },
-        {
-          "n": "Mandarin orange",
-          "img": "https://media.parfumo.com/notes_png/ae/ae_9b7fd01555999ad5a2df40a64603b631d65b5c72_1200.png"
-        }
-      ],
-      "mid": [
-        {
-          "n": "Jasmine",
-          "img": "https://media.parfumo.com/notes_png/c6/c6_14db80bf2760dc8f65770553588401c383e109de_1200.png"
-        },
-        {
-          "n": "Lily of the valley",
-          "img": "https://media.parfumo.com/notes_png/8a/8a_59e27854eb884d5c8728b2f2ce78da19561d50a5_1200.png"
-        },
-        {
-          "n": "Lavender",
-          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
-        },
-        {
-          "n": "Geranium",
-          "img": "https://media.parfumo.com/notes_png/0b/0b_52ac66c87ceef9014846e5d3c56ef248d76e45c4_1200.png"
-        }
-      ],
-      "base": [
-        {
-          "n": "Benzoin",
-          "img": "https://media.parfumo.com/notes_png/14/14_08a482d3f932d40a6b057ec6bcb0aaae3ffaa248_1200.png"
-        },
-        {
-          "n": "Tonka bean",
-          "img": "https://media.parfumo.com/notes_png/86/86_ab6a97837b05a04c95ebd91df2ecdaeab269a6c2_1200.png"
-        },
-        {
-          "n": "Amber",
-          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
-        },
-        {
-          "n": "Cedar",
-          "img": "https://media.parfumo.com/notes_png/9d/9d_0c859edc14648ab5d70d47699582f2c8e9479c6b_1200.png"
-        }
-      ]
-    },
-    "about": "Orange blossom and bright citrus open fresh and clean. Jasmine, lavender and lily of the valley make the heart soft and floral. Benzoin, tonka and amber leave a creamy, warm finish. A polished everyday scent."
-  },
-  {
     "fid": 62311,
     "house": "Dolce & Gabbana",
     "fragrance": "K by Dolce & Gabbana Eau de Parfum",
@@ -3872,126 +3781,117 @@
     }
   },
   {
-    "fid": 94713,
-    "house": "French Avenue",
-    "fragrance": "Liquid Brun",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.94713.webp",
-    "link": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-94713.html",
+    "fid": 66616,
+    "house": "Ahmed Al Maghribi",
+    "fragrance": "Oud & Roses",
+    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.66616.webp",
+    "link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Oud-Roses-66616.html",
     "buy": {
-      "size": "100 ml",
-      "checked": "Dec 13",
+      "size": "60 ml",
+      "checked": "Dec 20",
       "listings": [
         {
-          "site": "Beauty House",
-          "price": 29.89,
-          "size": "100 ml",
-          "bottle": "Boxed",
-          "stock": "ok",
-          "link": "https://beautyhouse.com/products/french-avenue-liquid-brun-eau-de-parfum-for-men?variant=52214426435765",
-          "status": "In stock"
-        },
-        {
-          "site": "AuraFragrance",
-          "price": 29.98,
-          "size": "101 ml",
-          "bottle": "Boxed",
-          "stock": "ok",
-          "link": "https://www.aurafragrance.com/products/liquid-brun-french-avenue-for-men-edp?variant=43059791953983",
-          "status": "In stock"
-        },
-        {
-          "site": "Arvella Fragrance",
-          "price": 39.0,
-          "size": "100 ml",
-          "bottle": "Boxed",
-          "stock": "ok",
-          "link": "https://arvellafragrance.com/products/french-avenue-liquid-brun-edp-3-4-oz-100ml?variant=45167069233343",
-          "status": "In stock"
-        },
-        {
-          "site": "Fragrance Market",
+          "site": "Gift Express",
           "price": 39.95,
-          "size": "101 ml",
+          "size": "60 ml",
           "bottle": "Boxed",
           "stock": "ok",
-          "link": "https://fragrancemarket.com/products/liquid-brun-eau-de-parfum?variant=47713357758642",
+          "link": "https://www.giftexpress.com/oud-and-roses-gxp-14861.html",
           "status": "In stock"
         },
         {
-          "site": "FragranceLord",
-          "price": 45.0,
-          "size": "100 ml",
+          "site": "FragranceX",
+          "price": 63.16,
+          "size": "60 ml",
+          "bottle": "Boxed",
+          "stock": "ok",
+          "link": "https://www.fragrancex.com/products/ahmed-al-maghribi/ahmed-al-maghribi-oud-and-roses-perfume",
+          "status": "In stock"
+        },
+        {
+          "site": "Fragrance Flex",
+          "price": 45.34,
+          "size": "60 ml",
           "bottle": "Boxed",
           "stock": "bad",
-          "link": "https://fragrancelord.com/products/french-avenue-liquid-brun-eau-de-parfum-spray?variant=50665588293930",
+          "link": "https://fragflex.com/products/ahmedalmaghribioudroses-woman?variant=44778284449849",
+          "status": "Sold out"
+        },
+        {
+          "site": "FragranceNet",
+          "price": 91.99,
+          "size": "60 ml",
+          "bottle": "Boxed",
+          "stock": "bad",
+          "link": "https://www.fragrancenet.com/fragrances/ahmed-al-maghribi/ahmed-al-maghribi-oud-and-roses/eau-de-parfum",
           "status": "Sold out"
         }
       ]
-    }
-  },
-  {
-    "fid": 120872,
-    "house": "French Avenue",
-    "fragrance": "Obsidian",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120872.webp",
-    "link": "https://www.fragrantica.com/perfume/French-Avenue/Obsidian-120872.html"
-  },
-  {
-    "fid": 125036,
-    "house": "French Avenue",
-    "fragrance": "Ripple",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.125036.webp",
-    "link": "https://www.fragrantica.com/perfume/French-Avenue/Ripple-125036.html",
-    "buy": {
-      "size": "100 ml",
-      "checked": "Dec 13",
-      "listings": [
+    },
+    "parfumoUrl": "https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/oud-roses-eau-de-parfum",
+    "accords": [
+      "Floral",
+      "Woody",
+      "Oriental",
+      "Spicy",
+      "Sweet"
+    ],
+    "notes": {
+      "top": [
         {
-          "site": "Fragrance Flex",
-          "price": 31.27,
-          "size": "100 ml",
-          "bottle": "Boxed",
-          "stock": "ok",
-          "link": "https://fragflex.com/products/frenchavenueripple-man?variant=45508177854521",
-          "status": "In stock"
+          "n": "Lavender",
+          "img": "https://media.parfumo.com/notes_png/36/36_af525c9de3ee0c8fbf8a7c92b18b44691256f323_1200.png"
+        },
+        {
+          "n": "Lemon",
+          "img": "https://media.parfumo.com/notes_png/1d/1d_8c7c9c1bbff92d21da37478d5d90aeef4838f3ff_1200.png"
+        },
+        {
+          "n": "Peony",
+          "img": "https://media.parfumo.com/notes_png/85/85_95a4b4694f0106eb00b50b336f7ceae6678492bf_1200.png"
+        },
+        {
+          "n": "Turkish rose",
+          "img": "https://media.parfumo.com/notes_png/01/01_f0ba974af53093ef835f5646ac212c769d408c4b_1200.png"
+        }
+      ],
+      "mid": [
+        {
+          "n": "Frankincense",
+          "img": "https://media.parfumo.com/notes_png/90/90_87bd8850f13417f9218ff7061e6ec8bc5a141da0_1200.png"
+        },
+        {
+          "n": "Sandalwood",
+          "img": "https://media.parfumo.com/notes_png/26/26_bd99f72e655bca3fc7a81d27891c4237bc33d68a_1200.png"
+        },
+        {
+          "n": "White blossoms",
+          "img": "https://media.parfumo.com/notes_png/e0/e0_5895b0a0e46a8a44b344b70a0f06f8ff50e7524f_1200.png"
+        }
+      ],
+      "base": [
+        {
+          "n": "Oud",
+          "img": "https://media.parfumo.com/notes_png/9d/9d_e44e8bc503747338aa3085df7b926f6189b33eaa_1200.png"
+        },
+        {
+          "n": "Amber",
+          "img": "https://media.parfumo.com/notes_png/13/13_2a7ce02a17d01fd8065354e774c4cb2c7197fc1c_1200.png"
+        },
+        {
+          "n": "Gaiac wood",
+          "img": "https://media.parfumo.com/notes_png/28/28_fda2ba6cd59b1b1e7a19c1f35cd55e7deb7e0b11_1200.png"
+        },
+        {
+          "n": "Musk",
+          "img": "https://media.parfumo.com/notes_png/9b/9b_5defe06fd0240a8472dddf9cd126f430a07cc270_1200.png"
+        },
+        {
+          "n": "Oakmoss",
+          "img": "https://media.parfumo.com/notes_png/25/25_13a7b2d617b89bd3cad484bb4edd58ebf005a95f_1200.png"
         }
       ]
-    }
-  },
-  {
-    "fid": 40420,
-    "house": "Imaginary Authors",
-    "fragrance": "Slow Explosions",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.40420.webp",
-    "link": "https://www.fragrantica.com/perfume/Imaginary-Authors/Slow-Explosions-40420.html",
-    "buy": {
-      "size": "50 ml",
-      "checked": "Dec 13",
-      "listings": [
-        {
-          "site": "Olfactory Factory LLC",
-          "price": 89.0,
-          "size": "50 ml",
-          "bottle": "Boxed",
-          "stock": "ok",
-          "link": "https://www.olfactoryfactoryllc.com/products/imaginary-authors-slow-explosions?variant=40703932301371",
-          "status": "In stock"
-        }
-      ]
-    }
-  },
-  {
-    "fid": 136556,
-    "house": "Ahmed Al Maghribi",
-    "fragrance": "Ghaf",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.136556.webp",
-    "link": "https://www.fragrantica.com/perfume/Ahmed-Al-Maghribi/Ghaf-136556.html"
-  },
-  {
-    "fid": 88798,
-    "house": "Arabiyat Prestige",
-    "fragrance": "Blueberry Musk",
-    "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.88798.webp",
-    "link": "https://www.fragrantica.com/perfume/Arabiyat-Prestige/Blueberry-Musk-88798.html"
+    },
+    "about": "Fresh lemon and lavender meet peony and rose for a bright floral start. Frankincense and sandalwood add a soft, warm heart. Oud, amber and oakmoss give it a rich but smooth base. A classic rose and oud for evenings."
   }
 ]
