@@ -1,55 +1,7 @@
 [
 {
-"id": "s01",
-"rank": 1,
-"name": "Venba Fragrance",
-"url": "https://www.venbafragrance.com",
-"type": "Discounter",
-"core": true,
-"trust": "Trusted",
-"group": "Your list",
-"note": "Strong niche prices",
-"icon": "https://www.venbafragrance.com/cdn/shop/files/Favicon_Original_48x48.png?v=1613524799"
-},
-{
-"id": "s02",
-"rank": 2,
-"name": "Arvella Fragrance",
-"url": "https://arvellafragrance.com",
-"type": "Discounter",
-"core": true,
-"trust": "Trusted",
-"group": "Your list",
-"note": "",
-"icon": "https://arvellafragrance.com/cdn/shop/files/Arvella_a_LOGO.png?crop=center&height=180&v=1792478576&width=180"
-},
-{
-"id": "s03",
-"rank": 3,
-"name": "Fragrance Nevaeh",
-"url": "https://fragrance-nevaeh.com",
-"type": "Discounter",
-"core": true,
-"trust": "Trusted",
-"group": "Your list",
-"note": "Lots of pre-orders, 1 to 4 week shipping",
-"icon": "https://fragrance-nevaeh.com/cdn/shop/files/FRAGRANCE_NEVAEH_LOGO_1_.pdf_1.png?crop=center&height=180&v=1729825385&width=180"
-},
-{
-"id": "s04",
-"rank": 4,
-"name": "FragranceLord",
-"url": "https://fragrancelord.com",
-"type": "Discounter",
-"core": true,
-"trust": "Trusted",
-"group": "Your list",
-"note": "Online US store since 2017",
-"icon": "https://fragrancelord.com/cdn/shop/files/Fragrance_Lord_Logo.jpg?crop=center&height=32&v=1705599604&width=32"
-},
-{
 "id": "s05",
-"rank": 5,
+"rank": 1,
 "name": "Olfactory Factory LLC",
 "url": "https://www.olfactoryfactoryllc.com",
 "type": "Discounter",
@@ -60,8 +12,20 @@
 "icon": "https://www.google.com/s2/favicons?sz=64&domain=olfactoryfactoryllc.com"
 },
 {
+"id": "s01",
+"rank": 2,
+"name": "Venba Fragrance",
+"url": "https://www.venbafragrance.com",
+"type": "Discounter",
+"core": true,
+"trust": "Trusted",
+"group": "Your list",
+"note": "Strong niche prices",
+"icon": "https://www.venbafragrance.com/cdn/shop/files/Favicon_Original_48x48.png?v=1613524799"
+},
+{
 "id": "s06",
-"rank": 6,
+"rank": 3,
 "name": "FragranceNet",
 "url": "https://www.fragrancenet.com",
 "type": "Discounter",
@@ -73,7 +37,7 @@
 },
 {
 "id": "s07",
-"rank": 7,
+"rank": 4,
 "name": "AuraFragrance",
 "url": "https://www.aurafragrance.com",
 "type": "Discounter",
@@ -82,6 +46,42 @@
 "group": "Your list",
 "note": "Store overstock, niche",
 "icon": "https://www.aurafragrance.com/cdn/shop/files/favicon_41c1266f-c555-4c69-aa98-6613c7db8198_32x32.png?v=1614729592"
+},
+{
+"id": "s02",
+"rank": 5,
+"name": "Arvella Fragrance",
+"url": "https://arvellafragrance.com",
+"type": "Discounter",
+"core": true,
+"trust": "Trusted",
+"group": "Your list",
+"note": "",
+"icon": "https://arvellafragrance.com/cdn/shop/files/Arvella_a_LOGO.png?crop=center&height=180&v=1792478576&width=180"
+},
+{
+"id": "s03",
+"rank": 6,
+"name": "Fragrance Nevaeh",
+"url": "https://fragrance-nevaeh.com",
+"type": "Discounter",
+"core": true,
+"trust": "Trusted",
+"group": "Your list",
+"note": "Lots of pre-orders, 1 to 4 week shipping",
+"icon": "https://fragrance-nevaeh.com/cdn/shop/files/FRAGRANCE_NEVAEH_LOGO_1_.pdf_1.png?crop=center&height=180&v=1729825385&width=180"
+},
+{
+"id": "s04",
+"rank": 7,
+"name": "FragranceLord",
+"url": "https://fragrancelord.com",
+"type": "Discounter",
+"core": true,
+"trust": "Trusted",
+"group": "Your list",
+"note": "Online US store since 2017",
+"icon": "https://fragrancelord.com/cdn/shop/files/Fragrance_Lord_Logo.jpg?crop=center&height=32&v=1705599604&width=32"
 },
 {
 "id": "s08",
