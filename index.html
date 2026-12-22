@@ -1164,7 +1164,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function ownList() {
     const seen = new Set(), all = [];
     (OV.mine || []).concat(O.map((o) => Object.assign({}, o))).forEach((o) => { const k = 'o-' + o.fid; if (o.fid && !seen.has(k)) { seen.add(k); all.push(Object.assign({key: k}, o)); } });
-    const ord = (OV.order || {}).owned || [];
+    const ord = ordOf('owned');
     if (!ord.length) return all;
     const pos = (k) => { const i = ord.indexOf(k); return i < 0 ? -1 : i; };
     const fresh = all.filter((o) => pos(o.key) < 0), kept = all.filter((o) => pos(o.key) >= 0).sort((a, b) => pos(a.key) - pos(b.key));
@@ -1190,7 +1190,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     $('dlgL').hidden = true;
     openDlg('Add to Already own', 'Add ' + r.fragrance + ' to the top of your Already own list? It comes off your wantlist.', [['No', '', closeDlg], ['Yes, I own it', '', () => {
       OV.mine = (OV.mine || []).filter((m) => m.id !== r.id); OV.mine.unshift({id: r.id, fid: r.fid, house: r.house, fragrance: r.fragrance, img: r.img, at: Math.floor(Date.now() / 1000)});
-      OV.order = OV.order || {}; const k = 'o-' + r.fid; OV.order.owned = [k].concat((OV.order.owned || ownList().map((o) => o.key)).filter((x) => x !== k));
+      OV.order = OV.order || {}; const k = 'o-' + r.fid; OV.order.owned = [k].concat(ownList().map((o) => o.key).filter((x) => x !== k));
       OV.stars = stars().filter((i) => i !== 'f-' + r.id && i !== r.id); saveOV(); closeDlg(); renderAll(); renderOwned(); location.hash = '#/owned';
     }]]);
   }
@@ -1330,8 +1330,11 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   const OVDOC = FSU + '/site/ov';
   const FBV = '10.14.1', FBCFG = {apiKey: 'AIzaSyDmkURgYFGE_9V4dv3u03IXJutinYTJXAE', authDomain: 'paul-fragrance-wantlist.firebaseapp.com', projectId: 'paul-fragrance-wantlist', appId: '1:1069753173103:web:8726ecb9e1c6b44862399a'};
   let fbUser = null, saveT = null, syncMsg = '';
+  /* Order from data/order.json (Claude writes it from Paul's Fragrantica lists) wins when it is newer than the order last saved on the site. */
+  let OVAT = 0, DORD = null;
+  const ordOf = (k) => { const mine = Math.max(OVAT, +OV.orderAt || 0); return DORD && DORD[k] && Date.parse(DORD.at) >= mine ? DORD[k] : ((OV.order || {})[k] || []); };
   async function loadOVRemote() {
-    try { const r = await fetch(OVDOC, {cache: 'no-store'}); if (!r.ok) return null; const j = await r.json(); const v = j.fields && j.fields.json && j.fields.json.stringValue; return v ? JSON.parse(v) : null; } catch (e) { return null; }
+    try { const r = await fetch(OVDOC, {cache: 'no-store'}); if (!r.ok) return null; const j = await r.json(); const v = j.fields && j.fields.json && j.fields.json.stringValue; OVAT = Date.parse(j.fields && j.fields.at && j.fields.at.timestampValue) || 0; return v ? JSON.parse(v) : null; } catch (e) { return null; }
   }
   async function pushOV() {
     if (!fbUser) return;
@@ -1342,7 +1345,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
       setSync(r.ok ? 'Saved on every device' : 'Could not save. This Google account is not allowed to edit');
     } catch (e) { setSync('Could not save. Check your connection'); }
   }
-  const saveOV = () => { try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (fbUser) { clearTimeout(saveT); saveT = setTimeout(pushOV, 500); } };
+  const saveOV = () => { OV.orderAt = Date.now(); try { localStorage.setItem(PV, JSON.stringify(OV)); } catch (e) {} if (fbUser) { clearTimeout(saveT); saveT = setTimeout(pushOV, 500); } };
   function setSync(m) { syncMsg = m; const e = $('authMsg'); if (e) e.textContent = m; const bad = /Could not|did not|could not/.test(m); ['authD', 'authM'].forEach((id) => { const b = $(id); if (b) b.classList.toggle('err', bad); }); const t = $('authDT'); if (t && fbUser) t.textContent = m === 'Saving' ? 'Saving' : bad ? 'Not saved' : 'Signed in'; }
   function renderAuth() {
     const d = $('authD'), m = $('authM'); if (!d) return;
@@ -1493,7 +1496,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   function applyOrder() {
     if (!P.length) return;
     P.forEach((r) => { if (!(r.id in WANT0)) WANT0[r.id] = r.want; });
-    const ord = ((OV.order || {}).fragrances || []).map((i) => i.replace(/^f-/, ''));
+    const ord = ordOf('fragrances').map((i) => i.replace(/^f-/, ''));
     if (!ord.length) { P.forEach((r) => { r.want = WANT0[r.id]; }); return; }
     const rest = P.filter((r) => !ord.includes(r.id)).sort((a, b) => (+WANT0[a.id] || 1e9) - (+WANT0[b.id] || 1e9));
     let n = 1; ord.forEach((id) => { const r = P.find((x) => x.id === id); if (r) r.want = n++; }); rest.forEach((r) => { r.want = n++; });
@@ -1881,7 +1884,7 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   $('ogrid').dataset.list = 'owned';
   $('grid').dataset.list = 'fragrances'; sortable($('grid')); sortable($('ogrid'));
   if (!OWNER) document.body.classList.add('visitor'); else renderAuth();
-  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => []), loadCats(), loadItemsRemote()]).then(([p, s, rr, oo, bb, it, cl, ri]) => {
+  Promise.all([get('data/prices.json'), get('data/sites.json'), get('data/retailers.json'), get('data/owned.json').catch(() => []), loadBought(), get('data/items.json').catch(() => []), loadCats(), loadItemsRemote(), get('data/order.json').then((d) => { DORD = d; }).catch(() => {})]).then(([p, s, rr, oo, bb, it, cl, ri]) => {
     if (cl) applyCats(cl);
     if (ri && ri.length) { ITEMS = ri; ITEMSRC = 'firestore'; } else ITEMS = it || [];
     if (fbUser) seedItems(); P = p; S = s; R = rr; O = oo; $('cOwned').textContent = O.length; S.forEach((x) => { if (x.icon) SICON[x.name] = x.icon; });
