@@ -25,7 +25,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - index.html is the whole site (plain JavaScript, one file, no build step).
 - CNAME, .nojekyll, assets/paul.jpg.
 - extension/ is the Chrome extension (see Checklists, step 4). Paul's copy lives on his Mac and is loaded unpacked, so after changing it send him a new zip and have him click the reload arrow on chrome://extensions.
-- data/prices.json (82 fragrances, 81 on Paul's Fragrantica want list plus Baccarat Rouge 540 Extrait off list, synced Dec 22 2026), data/sites.json (25 discount sites with icons), data/retailers.json (14 retail sites with icons), data/owned.json (44 owned bottles, matches Paul's Fragrantica "Perfumes I Have" shelf as of Dec 21 2026).
+- data/prices.json (82 fragrances, 81 on Paul's Fragrantica want list plus Baccarat Rouge 540 Extrait off list, synced Dec 22 2026), data/sites.json (24 discount sites with icons, Jomashop removed Dec 22 2026), data/retailers.json (14 retail sites with icons), data/owned.json (44 owned bottles, matches Paul's Fragrantica "Perfumes I Have" shelf as of Dec 21 2026).
 
 ## What is live now (Dec 12 2026)
 - Header "Bohno's Wantlist".
@@ -142,7 +142,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Built-in browser, one store at a time. Open the store's home page, then run fetch inside the page (same site, so no blocking) against Shopify /search/suggest.json?q=NAME&resources[type]=product and /products/HANDLE.js for title matches. Matching happens in the page, only the best match per fragrance per store comes back (keeps the data small). Variant ids are sent in base 36 because long number strings get hidden by the browser tool.
 - Strict match. Brand word in the title or vendor, size within 8 percent of the wantlist size, no samples, decants, travel, sets or body products, no flankers (Elixir, Intense, Absolu, Extreme, Supercharged and similar unless in our name), concentration must agree (EDT, EDP, Parfum, Extrait), plain testers dropped (testers only with cap), knockoff brands like Bujairami dropped.
 - Stores that answered (15). FragranceLord, Arvella Fragrance, Fragrance Nevaeh, Olfactory Factory LLC, AuraFragrance, Fragrance Flex, ZGO Perfumery, Beauty House, Aromatrail, Perfumania, ForeverLux, Fragrance Market, Parfums Raffy, Scents Angel, Beauty Encounter.
-- Stores that could not be checked this way (kept their last prices). Venba Fragrance (blocks the search with 403, do not get around it), eDiscountPerfumes, Gift Express, The Perfume Spot, BeautyLiv (not Shopify search), plus FragranceNet, FragranceX, MaxAroma, Jomashop, Perfume.com.
+- Stores that could not be checked this way (kept their last prices). Venba Fragrance (blocks the search with 403, do not get around it), eDiscountPerfumes, Gift Express, The Perfume Spot, BeautyLiv (not Shopify search), plus FragranceNet, FragranceX, MaxAroma, Perfume.com.
 - A listing at a checked store that the search did not find again is kept as Not confirmed (or stays Sold out if it already was).
 - Owned bottles have their own pages at #/o/<fid> (renderOwnedDetail, Dec 13 2026). Same layout as a wantlist fragrance but no retail box and no gift box, back link goes to Already own, the big number is the lowest in-stock price to buy again. Already own cards open these pages and show Buy again from $X. Bottles Paul moved over with I own this still open #/f/<id>.
 - Owned bottles get price checks too. data/owned.json entries carry buy {size, checked, listings} (the most common full bottle size across stores, prefer 100 ml).
@@ -153,7 +153,7 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Scripts in tools/. shopify-check.js (15 Shopify stores plus Venba, uses the store's normal /search page and /search/suggest.json, then /products/HANDLE.js). store-check-ld.js (FragranceNet with a hidden same-site frame for search and JSON-LD ProductGroup for sizes, FragranceX .item-lhs rows). store-check-generic.js (eDiscountPerfumes). Each fills window.__BW, saved per store in localStorage bwcheck, then window.bwPick(targets) gives one line per fragrance. The browser allows about 9 tabs at once, so run stores in batches of 8.
 - Venba Fragrance (Paul's favorite). Its /search/suggest.json and /products.json answer 403, but its normal shop search page /search?type=product&q= and /products/HANDLE.js work. Use mode html with about 1 second between requests (about 6 minutes for the list). Never get around the 403 endpoints.
 - FragranceNet prices are stored as the price with coupon (about 35 percent off) when the rendered product page shows Price with Coupon, read in a hidden frame per listing. The raw page only has the regular price.
-- Gift Express, BeautyLiv and The Perfume Spot. Their search did not give links to the script, so only their known listing pages were rechecked (JSON-LD). Jomashop and Perfume.com pages have no JSON-LD, their old listings stay as Not confirmed when the size still matches. MaxAroma answers 403 to the browser, leave it.
+- Gift Express, BeautyLiv and The Perfume Spot. Their search did not give links to the script, so only their known listing pages were rechecked (JSON-LD). Perfume.com pages have no JSON-LD, their old listings stay as Not confirmed when the size still matches. MaxAroma answers 403 to the browser, leave it.
 - FragranceX showed a Cloudflare verify page on Dec 22 2026. Do not click it, skip FragranceX that day.
 - Known wrong matches to drop. Used bottles (Aromatrail lists some with -used in the address). Nishane Ani X (not Ani), Ormonde Woman, Clive Christian 1872 for Women and 1872 Basil, Speed Legends Le Mans Classic, any listing far under the others (a $39.99 Terre d'Hermes 200 ml at Beauty House).
 - Still found nowhere on Dec 20 2026 (kept as before). Sage's Rose, Wake Up World, Lust Oud Delice, Soie Malaquais, African Rooibos.
@@ -183,10 +183,11 @@ Note: this project is public on GitHub and GitHub Pages serves this file too. Ne
 - Which sub-pages do Tech, Books, Clothes and Home Things get?
 
 ## Fragrance data notes
+- Never use Jomashop (Paul's rule Dec 22 2026, he does not want to support them). No listings, links, site entry or price checks there, and never add it back.
 - prices.json fields: id, want, onlist, fragrance, house, size, site, price, retail, bottle, status, stock (ok, warn = not confirmed, bad), checked, link, note, fid, img (https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.FID.webp), options, retailSite, retailLink.
 - Haltane and Ingenious Ginger were removed because Paul owns them.
 - Stock checking uses Shopify /search/suggest.json and /products/HANDLE.js per variant, and JSON-LD on other sites. Strict matching (brand, size within 8%, no clones, samples or used, testers only with cap). FragranceNet rate-limits fast requests (429). MaxAroma blocks scripts (403).
-- Fragrance to-dos. A slow pass on Jomashop, FragranceX, Perfume.com and FragranceNet for fragrances short of listings. Retail links for fragrances sold out at discounters. Refresh data/owned.json after Paul updates Fragrantica (https://www.fragrantica.com/@bohno#wardrobe, shelf id wardrobe-shelf-have).
+- Fragrance to-dos. A slow pass on FragranceX, Perfume.com and FragranceNet for fragrances short of listings. Retail links for fragrances sold out at discounters. Refresh data/owned.json after Paul updates Fragrantica (https://www.fragrantica.com/@bohno#wardrobe, shelf id wardrobe-shelf-have).
 
 ## Design
 Dark. Bohno colors blue #5DB1D1, orange #F0531C, mustard #F2B33D, green #5BBF7E. Archivo Expanded caps headlines, Poppins body, mono labels. Skeuomorphic glass cards. Hover is outline only.

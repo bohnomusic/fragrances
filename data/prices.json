@@ -2850,17 +2850,7 @@
     "link": "https://www.fragrancenet.com/fragrances/aesop/aesop-marrakech-intense/eau-de-parfum",
     "note": "FragranceNet 50 ml $162.49 with coupon, low stock",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.9547.webp",
-    "options": [
-      {
-        "site": "Jomashop",
-        "price": 189.5,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://www.jomashop.com/aesop-mens-marrakech-intense-edp-spray-3-4-oz-fragrances-9319944037333.html",
-        "status": "Out of stock"
-      }
-    ],
+    "options": [],
     "retailSite": "",
     "retailLink": "",
     "fid": 9547,
@@ -7053,27 +7043,17 @@
     "fragrance": "Onyx Silver",
     "house": "Khadlaj",
     "size": "100 ml",
-    "site": "Jomashop",
-    "price": 35.99,
+    "site": "Arvella Fragrance",
+    "price": 42.0,
     "retail": null,
     "bottle": "Boxed",
-    "status": "Not confirmed",
-    "stock": "warn",
+    "status": "Sold out",
+    "stock": "bad",
     "checked": "Dec 20",
-    "link": "https://www.jomashop.com/khadlaj-mens-onyx-silver-edp-spray-3-4-oz-fragrances-6298043071161.html",
-    "note": "Arvella $47",
+    "link": "https://arvellafragrance.com/products/unknown-onyx-silver-edp-3-4-oz-100ml?variant=45167190212799",
+    "note": "",
     "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.121869.webp",
-    "options": [
-      {
-        "site": "Arvella Fragrance",
-        "price": 42.0,
-        "size": "100 ml",
-        "bottle": "Boxed",
-        "stock": "bad",
-        "link": "https://arvellafragrance.com/products/unknown-onyx-silver-edp-3-4-oz-100ml?variant=45167190212799",
-        "status": "Sold out"
-      }
-    ],
+    "options": [],
     "retailSite": "",
     "retailLink": "",
     "fid": 121869,

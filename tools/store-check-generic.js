@@ -2,7 +2,7 @@
 // Works on eDiscountPerfumes (search /search-results-page?q=QQ). Paste into one page.evaluate on the store,
 // then window.genStart(CFG, {search:'/search-results-page?q=QQ', gap:800}). Fills window.__BW like tools/shopify-check.js.
 // Gift Express, BeautyLiv and The Perfume Spot pages have JSON-LD but their search did not return links this way,
-// so on Dec 20 2026 only their known listing pages were rechecked. Jomashop and Perfume.com pages have no JSON-LD.
+// so on Dec 20 2026 only their known listing pages were rechecked. Perfume.com pages have no JSON-LD.
 // MaxAroma answers 403 to the browser, do not get around it.
 window.genStart = function (CFG, o) {
   const gap = o.gap || 1200;

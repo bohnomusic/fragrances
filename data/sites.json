@@ -228,20 +228,8 @@
 "icon": "https://fragrancemarket.com/cdn/shop/files/FM_BLK.png?crop=center&height=32&v=1777561433&width=32"
 },
 {
-"id": "s31",
-"rank": 20,
-"name": "Jomashop",
-"url": "https://www.jomashop.com",
-"type": "Discounter",
-"core": true,
-"trust": "Trusted",
-"group": "Added earlier",
-"note": "Can take 2 to 4 weeks to ship",
-"icon": "https://www.jomashop.com/assets/joma/icons/apple-touch-icon.png"
-},
-{
 "id": "s32",
-"rank": 21,
+"rank": 20,
 "name": "Parfums Raffy",
 "url": "https://parfumsraffy.com",
 "type": "Discounter",
@@ -253,7 +241,7 @@
 },
 {
 "id": "s33",
-"rank": 22,
+"rank": 21,
 "name": "Scents Angel",
 "url": "https://www.scentsangel.com",
 "type": "Discounter",
@@ -265,7 +253,7 @@
 },
 {
 "id": "s34",
-"rank": 23,
+"rank": 22,
 "name": "BeautyLiv",
 "url": "https://beautyliv.com",
 "type": "Discounter",
@@ -277,7 +265,7 @@
 },
 {
 "id": "s35",
-"rank": 24,
+"rank": 23,
 "name": "Beauty Encounter",
 "url": "https://www.beautyencounter.com",
 "type": "Discounter",
@@ -289,7 +277,7 @@
 },
 {
 "id": "s36",
-"rank": 25,
+"rank": 24,
 "name": "Perfume.com",
 "url": "https://www.perfume.com",
 "type": "Discounter",
