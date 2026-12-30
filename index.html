@@ -478,12 +478,14 @@ tbody tr.sxrow:hover td{background:none}
 .sxp span{font-size:12px;color:var(--muted)}
 .sxm{display:none;margin-left:auto}
 @media (max-width:720px){.sxm{display:inline-block}}
-.sxlo{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.2);font-size:13px}
+.sxlo{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.2);font-size:13px}
 .sxlo .sxlt{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .sxlo b{color:var(--fg);font-weight:600}
+.sxll{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.sxbest{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#08160e;background:var(--green);padding:5px 10px;border-radius:999px;font-weight:600}
 .sxlo .sxls{color:var(--fg)}
 .dbtn.sxb{min-height:36px;padding:7px 16px;font-size:13px}
-@media (max-width:720px){.sxl{position:sticky;left:0;width:calc(100vw - 64px)}.sxi{grid-template-columns:38px minmax(0,1fr) auto;gap:10px}.sxlo{grid-column:1/-1;grid-row:2;justify-content:flex-start}.sxi .sxb{display:none}}
+@media (max-width:720px){.sxl{position:sticky;left:0;width:calc(100vw - 64px)}.sxi{grid-template-columns:38px minmax(0,1fr) auto;gap:10px}.sxlo{grid-column:1/-1;grid-row:2;align-items:flex-start}.sxll{justify-content:flex-start}.sxi .sxb{display:none}}
 .deal{display:grid;grid-template-columns:44px 54px minmax(0,1fr) 150px auto;gap:18px;align-items:center;padding:14px 20px;text-decoration:none}
 .deal .dr{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:20px;color:var(--mustard)}
 .deal img{width:54px;height:66px;object-fit:contain}
@@ -1143,10 +1145,17 @@ tbody tr.sxrow:hover td{background:none}
       const nm = el('div', 'sxn'); nm.append(el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'sub', ['#' + r.want, o.size || r.size, o.bottle].filter(Boolean).join(' · ')));
       const pr = el('div', 'sxp'); pr.append(el('b', null, money(o.price)));
       if (+r.retail > o.price) pr.append(el('span', null, 'save ' + money(Math.round(r.retail - o.price)) + ' · retail ' + money(r.retail)));
-      const low = listings(r).reduce((m, x) => (!m || x.price < m.price ? x : m), null);
+      const LL = listings(r), mn = (A) => A.reduce((m, x) => (!m || x.price < m.price ? x : m), null);
+      const low = mn(LL), lowIn = mn(LL.filter((x) => x.stock === 'ok'));
+      const here = (x) => x && x.site === name && x.price === o.price;
       const lw = el('div', 'sxlo');
-      if (low && low.site === name && low.price === o.price) lw.append(el('span', 'sxlt', 'Lowest price anywhere'), el('span', 'pill ok', 'In stock'));
-      else if (low) lw.append(el('span', 'sxlt', 'Lowest'), el('b', null, money(low.price)), el('span', 'sxls', low.site), pill(low.stock === 'ok' ? 'disc' : low.stock === 'warn' ? 'unconf' : 'sold'));
+      const line = (lab, x, withPill) => { const d = el('div', 'sxll'); d.append(el('span', 'sxlt', lab), el('b', null, money(x.price)), el('span', 'sxls', x.site)); if (withPill) d.append(pill(x.stock === 'ok' ? 'disc' : x.stock === 'warn' ? 'unconf' : 'sold')); return d; };
+      if (here(low)) lw.append(el('div', 'sxbest', 'Lowest price anywhere and in stock here'));
+      else {
+        if (low) lw.append(line('Lowest', low, true));
+        if (here(lowIn)) lw.append(el('div', 'sxbest', 'Lowest in stock price is here'));
+        else if (lowIn) lw.append(line('Lowest in stock', lowIn, false));
+      }
       const buy = el('span', 'dbtn sxb', 'Buy'); buy.onclick = (e) => { e.preventDefault(); e.stopPropagation(); window.open(o.link, '_blank', 'noopener'); };
       a.append(okUrl(r.img) ? img(r.img, null, r.fragrance) : el('span'), nm, lw, pr, buy);
       box.append(a);
