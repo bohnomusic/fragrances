@@ -459,6 +459,27 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .sub{font-family:var(--mono);color:var(--muted);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;font-weight:400}
 
 .deals{display:flex;flex-direction:column;gap:12px}
+.strow .sxc{white-space:nowrap}
+.sxcnt{display:inline-block;min-width:30px;padding:3px 9px;border-radius:999px;background:rgba(91,191,126,.16);color:var(--green);font-family:var(--mono);font-size:13px;text-align:center}
+.sxcnt.z{background:rgba(255,255,255,.05);color:var(--muted)}
+.sxch{display:inline-flex;vertical-align:middle;margin-left:8px;color:var(--muted)}
+.sxch svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}
+.strow.open .sxch svg{transform:rotate(180deg)}
+.strow.open td{background:rgba(93,177,209,.07)}
+tbody tr.sxrow{cursor:default}
+tbody tr.sxrow:hover td{background:none}
+.sxrow>td{padding:6px 10px 16px}
+.sxl{display:grid;gap:8px}
+.sxe{padding:14px 16px;color:var(--muted);font-size:14px}
+.sxi{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:16px;align-items:center;padding:10px 16px;text-decoration:none;color:var(--fg)}
+.sxi img{width:44px;height:54px;object-fit:contain}
+.sxp{text-align:right}
+.sxp b{display:block;font-family:var(--wide);font-stretch:125%;font-size:19px;color:var(--blue)}
+.sxp span{font-size:12px;color:var(--muted)}
+.sxm{display:none;margin-left:auto}
+@media (max-width:720px){.sxm{display:inline-block}}
+.dbtn.sxb{min-height:36px;padding:7px 16px;font-size:13px}
+@media (max-width:720px){.sxl{position:sticky;left:0;width:calc(100vw - 64px)}.sxi{grid-template-columns:38px minmax(0,1fr) auto;gap:10px}.sxi .sxb{display:none}}
 .deal{display:grid;grid-template-columns:44px 54px minmax(0,1fr) 150px auto;gap:18px;align-items:center;padding:14px 20px;text-decoration:none}
 .deal .dr{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:20px;color:var(--mustard)}
 .deal img{width:54px;height:66px;object-fit:contain}
@@ -714,9 +735,9 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
     </section>
 
     <section class="page" id="p-sites" hidden>
-      <div class="phead"><div><h1>Discount sites</h1><p>Ranked in order. Most trusted and loved at the top.</p></div></div>
+      <div class="phead"><div><h1>Discount sites</h1><p>Ranked in order. Most trusted and loved at the top. Click a site to see what it has in stock from the wantlist.</p></div></div>
       <div class="tpanel glass"><div class="wrap"><table>
-        <thead><tr><th class="num" data-t="sites" data-k="rank" data-type="rank">#</th><th data-t="sites" data-k="name" data-type="text">Site</th><th data-t="sites" data-k="type" data-type="text">Type</th><th data-t="sites" data-k="core" data-type="num">Checked every time</th><th data-t="sites" data-k="trust" data-type="text">Trust</th><th data-t="sites" data-k="note" data-type="text">Notes</th></tr></thead>
+        <thead><tr><th class="num" data-t="sites" data-k="rank" data-type="rank">#</th><th data-t="sites" data-k="name" data-type="text">Site</th><th data-t="sites" data-k="type" data-type="text">Type</th><th class="num" data-t="sites" data-k="instock" data-type="num">In stock from the list</th><th data-t="sites" data-k="core" data-type="num">Checked every time</th><th data-t="sites" data-k="trust" data-type="text">Trust</th><th data-t="sites" data-k="note" data-type="text">Notes</th></tr></thead>
         <tbody id="siterows"></tbody></table></div></div>
     </section>
 
@@ -1107,16 +1128,37 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
   }
   function favImg(src) { if (!(src && /^(https:\/\/|data:image\/)/.test(src))) return el('span', 'fav0'); const i = el('img', 'fav'); i.src = src; i.alt = ''; i.loading = 'lazy'; i.referrerPolicy = 'no-referrer'; i.onerror = () => i.replaceWith(el('span', 'fav0')); return i; }
   function siteName(td, r) { const nm = el('div', 'nm'); nm.append(favImg(r.icon)); const tx = el('div'); if (okUrl(r.url)) tx.append(stop(ext(r.url, null, r.name)), el('div', 'sub', r.url.replace(/^https:\/\/(www\.)?/, ''))); else tx.textContent = r.name; nm.append(tx); td.append(nm); }
+  function siteStock(name) {
+    return live().map((r) => { const L = listings(r).filter((o) => o.site === name && o.stock === 'ok'); return L.length ? {r, o: L[0]} : null; }).filter(Boolean).sort((a, b) => a.r.want - b.r.want);
+  }
+  function siteDrop(name) {
+    const box = el('div', 'sxl'), L = siteStock(name);
+    if (!L.length) { box.append(el('div', 'sxe', 'Nothing from the wantlist is in stock here right now.')); return box; }
+    L.forEach(({r, o}) => {
+      const a = el('a', 'sxi glass hov'); a.href = '#/f/' + r.id;
+      const nm = el('div', 'sxn'); nm.append(el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'sub', ['#' + r.want, o.size || r.size, o.bottle].filter(Boolean).join(' · ')));
+      const pr = el('div', 'sxp'); pr.append(el('b', null, money(o.price)));
+      if (+r.retail > o.price) pr.append(el('span', null, 'save ' + money(Math.round(r.retail - o.price)) + ' · retail ' + money(r.retail)));
+      const buy = el('span', 'dbtn sxb', 'Buy'); buy.onclick = (e) => { e.preventDefault(); e.stopPropagation(); window.open(o.link, '_blank', 'noopener'); };
+      a.append(okUrl(r.img) ? img(r.img, null, r.fragrance) : el('span'), nm, pr, buy);
+      box.append(a);
+    });
+    return box;
+  }
   function renderSites() {
     const tb = $('siterows'); tb.replaceChildren();
-    sortBy([...S].sort((a, b) => a.rank - b.rank), 'sites', {rank: (r) => +r.rank, core: (r) => (r.core ? 1 : 0)}).forEach((r) => {
-      const tr = tb.insertRow(); if (okUrl(r.url)) tr.onclick = () => window.open(r.url, '_blank', 'noopener');
+    const cnt = {}; S.forEach((r) => { cnt[r.name] = siteStock(r.name).length; });
+    sortBy([...S].sort((a, b) => a.rank - b.rank), 'sites', {rank: (r) => +r.rank, core: (r) => (r.core ? 1 : 0), instock: (r) => cnt[r.name]}).forEach((r) => {
+      const tr = tb.insertRow(); tr.className = 'strow' + (st.siteOpen === r.name ? ' open' : '');
       const k = tr.insertCell(); k.className = 'num mono'; k.textContent = r.rank;
-      const s = tr.insertCell(); s.className = 'strong'; siteName(s, r);
+      const s = tr.insertCell(); s.className = 'strong'; siteName(s, r); s.querySelector('.nm').append(el('span', 'sxcnt sxm' + (cnt[r.name] ? '' : ' z'), String(cnt[r.name])));
       tr.insertCell().textContent = r.type || '';
+      const ic = tr.insertCell(); ic.className = 'num sxc'; const cb = el('span', 'sxcnt' + (cnt[r.name] ? '' : ' z'), String(cnt[r.name])); const ch = el('span', 'sxch'); ch.innerHTML = '<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>'; ic.append(cb, ch);
       const c = tr.insertCell(); c.style.color = 'var(--blue)'; c.textContent = r.core ? '✓' : '';
       tr.insertCell().append(el('span', 'pill ' + (r.trust === 'Trusted' ? 'trust' : 'warn'), r.trust || ''));
       const n = tr.insertCell(); n.className = 'note'; n.textContent = r.note || '';
+      tr.onclick = () => { st.siteOpen = st.siteOpen === r.name ? null : r.name; renderSites(); };
+      if (st.siteOpen === r.name) { const xr = tb.insertRow(); xr.className = 'sxrow'; const td = xr.insertCell(); td.colSpan = 7; td.append(siteDrop(r.name)); }
     });
   }
   function renderRetail() {
