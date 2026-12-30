@@ -482,6 +482,7 @@ tbody tr.sxrow:hover td{background:none}
 .sxlo .sxlt{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .sxlo b{color:var(--fg);font-weight:600}
 .sxll{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.sxrt,.sxrt span{color:var(--muted)}
 .sxbest{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#08160e;background:var(--green);padding:5px 10px;border-radius:999px;font-weight:600}
 .sxlo .sxls{color:var(--fg)}
 .dbtn.sxb{min-height:36px;padding:7px 16px;font-size:13px}
@@ -1144,7 +1145,7 @@ tbody tr.sxrow:hover td{background:none}
       const a = el('a', 'sxi glass hov'); a.href = '#/f/' + r.id;
       const nm = el('div', 'sxn'); nm.append(el('div', 'house', r.house), el('div', 'fname', r.fragrance), el('div', 'sub', ['#' + r.want, o.size || r.size, o.bottle].filter(Boolean).join(' · ')));
       const pr = el('div', 'sxp'); pr.append(el('b', null, money(o.price)));
-      if (+r.retail > o.price) pr.append(el('span', null, 'save ' + money(Math.round(r.retail - o.price)) + ' · retail ' + money(r.retail)));
+      if (+r.retail > o.price) pr.append(el('span', null, 'save ' + money(Math.round(r.retail - o.price)) + ' off retail'));
       const LL = listings(r), mn = (A) => A.reduce((m, x) => (!m || x.price < m.price ? x : m), null);
       const low = mn(LL), lowIn = mn(LL.filter((x) => x.stock === 'ok'));
       const here = (x) => x && x.site === name && x.price === o.price;
@@ -1156,6 +1157,7 @@ tbody tr.sxrow:hover td{background:none}
         if (here(lowIn)) lw.append(el('div', 'sxbest', 'Lowest in stock price is here'));
         else if (lowIn) lw.append(line('Lowest in stock', lowIn, false));
       }
+      const rt = el('div', 'sxll sxrt'); rt.append(el('span', 'sxlt', 'Retail'), el('span', null, +r.retail > 0 ? money(r.retail) : 'Not known')); lw.append(rt);
       const buy = el('span', 'dbtn sxb', 'Buy'); buy.onclick = (e) => { e.preventDefault(); e.stopPropagation(); window.open(o.link, '_blank', 'noopener'); };
       a.append(okUrl(r.img) ? img(r.img, null, r.fragrance) : el('span'), nm, lw, pr, buy);
       box.append(a);
