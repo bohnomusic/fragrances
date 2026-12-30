@@ -459,7 +459,6 @@ td a{color:var(--fg);text-decoration:none}td a:hover{color:var(--blue)}
 .sub{font-family:var(--mono);color:var(--muted);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;font-weight:400}
 
 .deals{display:flex;flex-direction:column;gap:12px}
-.supd{color:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:4px 0 10px}
 .strow .sxc{white-space:nowrap}
 .sxcnt{display:inline-block;min-width:30px;padding:3px 9px;border-radius:999px;background:rgba(91,191,126,.16);color:var(--green);font-family:var(--mono);font-size:13px;text-align:center}
 .sxcnt.z{background:rgba(255,255,255,.05);color:var(--muted)}
@@ -743,7 +742,7 @@ tbody tr.sxrow:hover td{background:none}
     </section>
 
     <section class="page" id="p-sites" hidden>
-      <div class="phead"><div><h1>Discount sites</h1><p class="supd" id="sitesUpd"></p><p>Ranked in order. Most trusted and loved at the top. Click a site to see what it has in stock from the wantlist.</p></div></div>
+      <div class="phead"><div><h1>Discount sites</h1><p>Ranked in order. Most trusted and loved at the top. Click a site to see what it has in stock from the wantlist.</p></div></div>
       <div class="tpanel glass"><div class="wrap"><table>
         <thead><tr><th class="num" data-t="sites" data-k="rank" data-type="rank">#</th><th data-t="sites" data-k="name" data-type="text">Site</th><th data-t="sites" data-k="type" data-type="text">Type</th><th class="num" data-t="sites" data-k="instock" data-type="num">In stock from the list</th><th data-t="sites" data-k="core" data-type="num">Checked every time</th><th data-t="sites" data-k="trust" data-type="text">Trust</th><th data-t="sites" data-k="note" data-type="text">Notes</th></tr></thead>
         <tbody id="siterows"></tbody></table></div></div>
@@ -770,7 +769,7 @@ tbody tr.sxrow:hover td{background:none}
     </section>
     <footer class="sfoot glass">
       <div class="sfr"><nav class="sfn" aria-label="Paul elsewhere"><a href="https://www.bohnodesign.com/" target="_blank" rel="noopener">bohnodesign</a><a href="https://hipsvids.tumblr.com/" target="_blank" rel="noopener">HIPS Vids</a><a href="https://www.instagram.com/bohnomusic" target="_blank" rel="noopener">Instagram</a></nav><div class="sfl"><span class="mono">Thanks for stopping by</span></div></div>
-      <div class="sfb mono"><span>© <span id="cyr">2026</span> Bohno's Wantlist</span><a href="#/privacy">Privacy</a><span>Prices change often. Check the store before you buy.</span></div>
+      <div class="sfb mono"><span>© <span id="cyr">2026</span> Bohno's Wantlist</span><a href="#/privacy">Privacy</a><span id="fupd"></span><span>Prices change often. Check the store before you buy.</span></div>
     </footer>
   </main>
 </div>
@@ -868,7 +867,10 @@ tbody tr.sxrow:hover td{background:none}
     const best = disc.filter((r) => +r.retail > 0 && !NO_BIGGEST.includes(r.id)).sort((a, b) => saving(b) - saving(a))[0];
     if (best) { $('sAmt').textContent = money(Math.round(saving(best))); $('sOn').textContent = 'off ' + best.fragrance; $('saveCard').href = '#/f/' + best.id; $('sImg').replaceChildren(okUrl(best.img) ? img(best.img, null, best.fragrance) : ''); }
     const ds = [...new Set(P.map((r) => r.checked).filter((d) => /^\w{3} \d+$/.test(d || '')))].sort();
-    $('upd').textContent = (ds.length ? 'Prices checked ' + ds[ds.length - 1] : '') + (OWNER ? ' · Surprise mode on' : '');
+    const lc = lastChecked(), ld = lc ? 'Stock & price updated ' + String(lc.getMonth() + 1).padStart(2, '0') + '-' + String(lc.getDate()).padStart(2, '0') + '-' + lc.getFullYear() : '';
+    const dd = ld.replace('Stock & price updated ', ''), u = $('upd'); u.replaceChildren();
+    if (ld) { u.append('Stock & price updated '); const sp = el('span', null, dd); sp.style.whiteSpace = 'nowrap'; u.append(sp); }
+    if (OWNER) u.append(el('div', null, 'Surprise mode on')); $('fupd').textContent = ld;
   }
 
   function wishRows() {
@@ -1174,7 +1176,6 @@ tbody tr.sxrow:hover td{background:none}
   }
   function renderSites() {
     const tb = $('siterows'); tb.replaceChildren();
-    const lc = lastChecked(); $('sitesUpd').textContent = lc ? 'Last updated ' + lc.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'}) : '';
     const cnt = {}; S.forEach((r) => { cnt[r.name] = siteStock(r.name).length; });
     sortBy([...S].sort((a, b) => a.rank - b.rank), 'sites', {rank: (r) => +r.rank, core: (r) => (r.core ? 1 : 0), instock: (r) => cnt[r.name]}).forEach((r) => {
       const tr = tb.insertRow(); tr.className = 'strow' + (st.siteOpen === r.name ? ' open' : '');
