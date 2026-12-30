@@ -286,5 +286,17 @@
 "group": "New from research",
 "note": "Same company as FragranceX",
 "icon": "https://www.perfume.com/favicon.ico"
+},
+{
+"id": "s37",
+"rank": 25,
+"name": "Xtrait Perfumery",
+"url": "https://xtraitperfumery.com",
+"type": "Niche boutique",
+"core": true,
+"trust": "Trusted",
+"group": "Your list",
+"note": "Niche boutique in West Hartford CT",
+"icon": "https://www.google.com/s2/favicons?sz=64&domain=xtraitperfumery.com"
 }
 ]
